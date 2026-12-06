@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V050AndroidTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:36:40.488Z" hostname="grok-bot-vm-414098929" time="50.664">
+  <properties/>
+  <testcase name="slowDrawStillTripsTheGuard" classname="com.william.radar.nativeapp.V050AndroidTest" time="13.631"/>
+  <testcase name="slowDealiasOrSrvDoesNotTripTheGuard" classname="com.william.radar.nativeapp.V050AndroidTest" time="29.618"/>
+  <testcase name="failingSmoothDrawFallsBackToClassicForTheSession" classname="com.william.radar.nativeapp.V050AndroidTest" time="2.817"/>
+  <testcase name="smoothIsTheDefaultLook" classname="com.william.radar.nativeapp.V050AndroidTest" time="0.019"/>
+  <testcase name="smoothLoopThenClassicSameReadout" classname="com.william.radar.nativeapp.V050AndroidTest" time="4.573"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

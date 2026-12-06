@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V060Test" tests="35" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:07.793Z" hostname="grok-bot-vm-414098929" time="6.897">
+  <properties/>
+  <testcase name="softInteriorEqualsSharpSmoothAndEdgesFade" classname="com.william.radar.nativeapp.V060Test" time="0.195"/>
+  <testcase name="scrubIndexIsNearestAndClamped" classname="com.william.radar.nativeapp.V060Test" time="0.0"/>
+  <testcase name="sectionVolumePickers" classname="com.william.radar.nativeapp.V060Test" time="0.002"/>
+  <testcase name="softVelocityKeepsFoldsAndRangeFolding" classname="com.william.radar.nativeapp.V060Test" time="0.07"/>
+  <testcase name="windyLoaderFetchesOnceAndReuses" classname="com.william.radar.nativeapp.V060Test" time="0.134"/>
+  <testcase name="radarScopeTimingAndCrossfade" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <testcase name="windyNetworkRunsOnIoDispatcher" classname="com.william.radar.nativeapp.V060Test" time="0.081"/>
+  <testcase name="fieldColoursAndTempImage" classname="com.william.radar.nativeapp.V060Test" time="0.049"/>
+  <testcase name="handoffReleasesThePreviousOnly" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <testcase name="windyLayersOrderColdStartBeforeLevel2" classname="com.william.radar.nativeapp.V060Test" time="0.002"/>
+  <testcase name="softRendererTimedOnFullLayout" classname="com.william.radar.nativeapp.V060Test" time="1.814"/>
+  <testcase name="sectionFetchFallsBackToYesterday" classname="com.william.radar.nativeapp.V060Test" time="0.636"/>
+  <testcase name="windyLayersOrderLevel2OnWithComposite" classname="com.william.radar.nativeapp.V060Test" time="0.0"/>
+  <testcase name="lateRunDoesNotRedownloadTheRunOnScreen" classname="com.william.radar.nativeapp.V060Test" time="0.175"/>
+  <testcase name="realElRenoSupercellSection" classname="com.william.radar.nativeapp.V060Test" time="0.369"/>
+  <testcase name="beamHeightIsFourThirdsEarth" classname="com.william.radar.nativeapp.V060Test" time="0.0"/>
+  <testcase name="realTokcAndKtlxSoftAllProducts" classname="com.william.radar.nativeapp.V060Test" time="1.771"/>
+  <testcase name="windyLayersOrderLevel2Off" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <testcase name="versionIs060" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <testcase name="playerRunsOnceTwoFramesExistEvenWhileLoading" classname="com.william.radar.nativeapp.V060Test" time="0.0"/>
+  <testcase name="sectionDownloadRunsOnIoDispatcher" classname="com.william.radar.nativeapp.V060Test" time="0.617"/>
+  <testcase name="syntheticSectionShowsEchoBelowTopOnly" classname="com.william.radar.nativeapp.V060Test" time="0.154"/>
+  <testcase name="windyLoaderFallbackRetriesEvery15Min" classname="com.william.radar.nativeapp.V060Test" time="0.042"/>
+  <testcase name="smoothChipIsHonest" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <testcase name="crossSectionTapStates" classname="com.william.radar.nativeapp.V060Test" time="0.0"/>
+  <testcase name="hrrrWindIsRotatedFromGridToEarth" classname="com.william.radar.nativeapp.V060Test" time="0.025"/>
+  <testcase name="noFillBetweenTiltsFarApart" classname="com.william.radar.nativeapp.V060Test" time="0.015"/>
+  <testcase name="foldCheckUsesEachTiltPairsNyquist" classname="com.william.radar.nativeapp.V060Test" time="0.029"/>
+  <testcase name="siteChangeReusesTheDecodedGrids" classname="com.william.radar.nativeapp.V060Test" time="0.249"/>
+  <testcase name="inFlightLoadOfOldFieldCannotStoreAfterInvalidate" classname="com.william.radar.nativeapp.V060Test" time="0.131"/>
+  <testcase name="loneGateStillShowsAndHiddenStaysHidden" classname="com.william.radar.nativeapp.V060Test" time="0.136"/>
+  <testcase name="sectionWithoutTiltsIsNull" classname="com.william.radar.nativeapp.V060Test" time="0.107"/>
+  <testcase name="arrowsGeoJsonFromRealHrrr" classname="com.william.radar.nativeapp.V060Test" time="0.046"/>
+  <testcase name="softPixelsStayWithinOneGateOfData" classname="com.william.radar.nativeapp.V060Test" time="0.038"/>
+  <testcase name="opacityPlanTouchesOnlyTheTwoChangingSlots" classname="com.william.radar.nativeapp.V060Test" time="0.001"/>
+  <system-out><![CDATA[soft ring: classic 62846, soft 64131, partial-alpha 1974
+full layout KTLX REF (JVM, warm): Smooth sharp 124 ms, Smooth soft 341 ms
+KTLX echo core: 153 of 153 gates ≥ 40 dBZ at az 0.2°, 124 km
+storm column: ....................##################################################################################################################################..........
+KTLX section REF: 14 tilts, 124 km, drawn 35748/51200
+KTLX section VEL: 14 tilts, 124 km, drawn 35606/51200
+KTLX section VEL: 14 tilts, 124 km, drawn 35606/51200
+KTLX section SW: 14 tilts, 124 km, drawn 32381/51200
+KTLX full parse + 4 sections: 366 ms; 17 cuts; heap used ≈ 353 MB (volume still referenced)
+TOKC REF: classic 24718, soft 25321 (partial alpha 1173), same colour as sharp at 24691 px
+TOKC VEL: classic 43860, soft 44323 (partial alpha 926), same colour as sharp at 42583 px
+TOKC SRV: classic 43860, soft 44323 (partial alpha 926), same colour as sharp at 42583 px
+TOKC SW: classic 42640, soft 43298 (partial alpha 1302), same colour as sharp at 42610 px
+KTLX REF: classic 42563, soft 45452 (partial alpha 6074), same colour as sharp at 42395 px
+KTLX VEL: classic 62100, soft 64063 (partial alpha 3777), same colour as sharp at 61308 px
+KTLX SRV: classic 62100, soft 64063 (partial alpha 3777), same colour as sharp at 61308 px
+KTLX SW: classic 61317, soft 63167 (partial alpha 3471), same colour as sharp at 61242 px
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

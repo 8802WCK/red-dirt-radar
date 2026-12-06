@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.8.0-beta (C3): refreshed by the app when it saves a loop or the storm timer changes; the hourly update only re-reads
+     the cached frame and text (it never downloads anything) so the "old" label stays true. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp" android:minHeight="110dp" android:targetCellWidth="2" android:targetCellHeight="2"
+    android:updatePeriodMillis="3600000" android:initialLayout="@layout/widget_radar" android:previewLayout="@layout/widget_radar"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen" android:description="@string/widget_desc"/>

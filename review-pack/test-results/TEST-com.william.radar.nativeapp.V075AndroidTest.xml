@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V075AndroidTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:28.862Z" hostname="grok-bot-vm-414098929" time="3.496">
+  <properties/>
+  <testcase name="loadingTextNotClippedAt320Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.226"/>
+  <testcase name="loopHintWrapsOnItsOwnLineAt320Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.232"/>
+  <testcase name="loopLastPersistsAndOffRestoresIt" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.053"/>
+  <testcase name="playButtonOffersNoLongPressWithLevelIIOff" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.055"/>
+  <testcase name="playButtonTalkBackLongPressOpensMenuShortTapToggles" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.128"/>
+  <testcase name="popupFits320Font10" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.083"/>
+  <testcase name="popupFits320Font13" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.212"/>
+  <testcase name="popupFits320Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.196"/>
+  <testcase name="popupFits360Font10" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.077"/>
+  <testcase name="popupFits360Font13" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.185"/>
+  <testcase name="popupFits360Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.189"/>
+  <testcase name="popupFits448Font10" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.068"/>
+  <testcase name="popupFits448Font13" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.18"/>
+  <testcase name="popupFits448Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.187"/>
+  <testcase name="popupGrowsA_Font10" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.061"/>
+  <testcase name="popupGrowsB_Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.192"/>
+  <testcase name="popupPickChangesTheCount" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.071"/>
+  <testcase name="popupRowsSpeakFramesAndSelectedState" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.054"/>
+  <testcase name="popupTdwrFits320Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.209"/>
+  <testcase name="popupTdwrFits360Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.209"/>
+  <testcase name="popupTdwrFits448Font15" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.183"/>
+  <testcase name="showClearAirDefaultOffAndPersists" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.041"/>
+  <testcase name="speedChip1ShowsActualFrameMsAt50" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.038"/>
+  <testcase name="speedChipsScrollAt320Font10" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.036"/>
+  <testcase name="speedChipsScrollAt320Font13" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.167"/>
+  <testcase name="speedChipsScrollAt320Font20" classname="com.william.radar.nativeapp.V075AndroidTest" time="0.157"/>
+  <system-out><![CDATA[V075AndroidTest popup 320 dp ×1.0 tdwr=false: 323.0 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 320 dp ×1.3 tdwr=false: 326.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 320 dp ×2.0 tdwr=false: 335.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 360 dp ×1.0 tdwr=false: 323.0 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 360 dp ×1.3 tdwr=false: 326.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 360 dp ×2.0 tdwr=false: 335.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×1.0 tdwr=false: 323.0 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×1.3 tdwr=false: 326.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×2.0 tdwr=false: 335.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×1.0 tdwr=false: 323.0 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×2.0 tdwr=false: 335.66666 × 112.0 dp, rows [48.0]
+V075AndroidTest popup 320 dp ×2.0 tdwr=true: 335.66666 × 216.66667 dp, rows [48.0]
+V075AndroidTest popup 360 dp ×2.0 tdwr=true: 335.66666 × 216.66667 dp, rows [48.0]
+V075AndroidTest popup 448 dp ×1.5 tdwr=true: 329.33334 × 187.33333 dp, rows [48.0]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.ReviewFindingsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:29:24.986Z" hostname="grok-bot-vm-414098929" time="20.0">
+  <properties/>
+  <testcase name="liveVolumeNoExtremes" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="0.953"/>
+  <testcase name="damagedRecordIsSkippedNotFatal" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="2.577"/>
+  <testcase name="bogusLengthRecovers" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="6.839"/>
+  <testcase name="renderedBeamIsWhereTheGeodesicSaysAtAllRanges" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="0.076"/>
+  <testcase name="everyRadialDrawnNoRotation" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="0.614"/>
+  <testcase name="geodesyMatchesPyproj" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="0.001"/>
+  <testcase name="hardStressNoInflation" classname="com.william.radar.nativeapp.ReviewFindingsTest" time="8.94"/>
+  <system-out><![CDATA[LIVE jumps raw 267 app 150, |v|>2Vn 0
+CORRUPT bzip2 damage in record 5 (feed 5945558): radials 6360/6480, warnings 1 'damaged Level II record skipped'
+CORRUPT bzip2 damage in record 5 (feed 997): radials 6360/6480, warnings 1 'damaged Level II record skipped'
+CORRUPT bzip2 damage in record 5 (feed 65536): radials 6360/6480, warnings 1 'damaged Level II record skipped'
+CORRUPT length word 30000000 at record 5 (feed 5945558): radials 6480/6480, warnings 1 'implausible Level II record length 30000000; recovered at the next record'
+CORRUPT length word 30000000 at record 5 (feed 997): radials 6480/6480, warnings 1 'implausible Level II record length 30000000; recovered at the next record'
+CORRUPT length word 4000000 at record 5 (feed 5945558): radials 6480/6480, warnings 1 'Level II record length 4000000 overruns the next record; trimmed'
+CORRUPT length word 4000000 at record 5 (feed 997): radials 6480/6480, warnings 1 'Level II record length 4000000 overruns the next record; trimmed'
+CORRUPT length word 100 at record 5 (feed 5945558): radials 6480/6480, warnings 1 'Level II record length 100 too short; recovered'
+CORRUPT length word 100 at record 5 (feed 997): radials 6360/6480, warnings 2 'corrupt Level II record header; skipped 607 bytes'
+CORRUPT length word 0 at record 5 (feed 5945558): radials 6480/6480, warnings 1 'implausible Level II record length 0; recovered at the next record'
+CORRUPT length word 0 at record 5 (feed 997): radials 6480/6480, warnings 1 'implausible Level II record length 0; recovered at the next record'
+CORRUPT 5000 junk bytes before record 7: radials 6480/6480, warnings 1 'corrupt Level II record header; skipped 5000 bytes'
+BEAM az 90.25 s 50 km: drawn centre off by +0 m (beam width 436 m)
+BEAM az 90.25 s 100 km: drawn centre off by +0 m (beam width 873 m)
+BEAM az 90.25 s 150 km: drawn centre off by +0 m (beam width 1309 m)
+BEAM az 90.25 s 230 km: drawn centre off by -6 m (beam width 2007 m)
+BEAM az 90.25 s 300 km: drawn centre off by +0 m (beam width 2618 m)
+BEAM az 90.25 s 400 km: drawn centre off by -6 m (beam width 3491 m)
+BEAM az 45.25 s 50 km: drawn centre off by +0 m (beam width 436 m)
+BEAM az 45.25 s 100 km: drawn centre off by +0 m (beam width 873 m)
+BEAM az 45.25 s 150 km: drawn centre off by +0 m (beam width 1309 m)
+BEAM az 45.25 s 230 km: drawn centre off by +0 m (beam width 2007 m)
+BEAM az 45.25 s 300 km: drawn centre off by +4 m (beam width 2618 m)
+BEAM az 45.25 s 400 km: drawn centre off by +8 m (beam width 3491 m)
+BEAM az 180.25 s 50 km: drawn centre off by +0 m (beam width 436 m)
+BEAM az 180.25 s 100 km: drawn centre off by +0 m (beam width 873 m)
+BEAM az 180.25 s 150 km: drawn centre off by +0 m (beam width 1309 m)
+BEAM az 180.25 s 230 km: drawn centre off by +0 m (beam width 2007 m)
+BEAM az 180.25 s 300 km: drawn centre off by +0 m (beam width 2618 m)
+BEAM az 180.25 s 400 km: drawn centre off by +0 m (beam width 3491 m)
+AZ REF cut 1 (720 radials): never drawn 0, empty bins 0, mean bin-centre offset -0.0001° (rotation), mean |offset| 0.1206° (ideal 0.125), max 0.217°
+AZ VEL cut 2 (720 radials): never drawn 0, empty bins 0, mean bin-centre offset +0.0170° (rotation), mean |offset| 0.1283° (ideal 0.125), max 0.264°
+AZ REF cut 7 (360 radials): never drawn 0, empty bins 0, mean bin-centre offset -0.0261° (rotation), mean |offset| 0.2500° (ideal 0.250), max 0.506°
+AZ VEL cut 12 (360 radials): never drawn 0, empty bins 0, mean bin-centre offset -0.0141° (rotation), mean |offset| 0.2501° (ideal 0.250), max 0.506°
+GEO az 90.25 s 100.0 km: forward err 0.000 m | fast inverse s 0.00 m err, az -0.00000° err | Vincenty inverse s 0.000 m, az 0.000000°
+GEO az 90.25 s 230.0 km: forward err 0.000 m | fast inverse s -0.00 m err, az -0.00000° err | Vincenty inverse s 0.000 m, az 0.000000°
+GEO az 0.0 s 230.0 km: forward err 0.000 m | fast inverse s 0.00 m err, az 360.00000° err | Vincenty inverse s -0.000 m, az 360.000000°
+GEO az 45.0 s 400.0 km: forward err 0.000 m | fast inverse s 0.03 m err, az 0.00008° err | Vincenty inverse s 0.000 m, az 0.000000°
+GEO az 200.0 s 460.0 km: forward err 0.000 m | fast inverse s -0.06 m err, az 0.00007° err | Vincenty inverse s -0.000 m, az 0.000000°
+GEO az 135.0 s 50.0 km: forward err 0.000 m | fast inverse s 0.00 m err, az -0.00000° err | Vincenty inverse s 0.000 m, az 0.000000°
+GEO az 270.0 s 300.0 km: forward err 0.000 m | fast inverse s -0.00 m err, az 0.00000° err | Vincenty inverse s 0.000 m, az 0.000000°
+GEO beam height 0.5° @230 km 5119 m
+HARD worst inflated 0, worst wrong 105 (of ~650k gates)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074r2Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:43:04.096Z" hostname="grok-bot-vm-414098929" time="83.992">
+  <properties/>
+  <testcase name="playDuringBackfill200Frames" classname="com.william.radar.nativeapp.V074r2Test" time="73.247"/>
+  <testcase name="aheadFrameIsTheNextWhilePlaying" classname="com.william.radar.nativeapp.V074r2Test" time="0.047"/>
+  <testcase name="gateEdgesStayCrisp" classname="com.william.radar.nativeapp.V074r2Test" time="0.03"/>
+  <testcase name="radarOpacityDefaultsAndUserSettingKept" classname="com.william.radar.nativeapp.V074r2Test" time="0.029"/>
+  <testcase name="playDuringBackfill10Frames" classname="com.william.radar.nativeapp.V074r2Test" time="10.595"/>
+  <testcase name="wantedFrameIsTheIndexElseTheNewest" classname="com.william.radar.nativeapp.V074r2Test" time="0.035"/>
+  <system-out><![CDATA[V074r2 Play during backfill, 200-frame loop: 200 frames (190 archive), 150 screen steps, 143 while loading (140 with Play on, advanced off newest: 134), blank steps 0, re-requests 0, 3 s
+V074r2 playback after the load, 200-frame loop: 200 of 200 frames shown in 402 steps, archive slot shown 454 times, blank steps 0
+V074r2 paced pass 1, 200-frame loop at Normal: 200 frames, target 100 ms a frame, newest held 1500 ms; on screen 98–100 ms (frames over 2× target: 0); archive steps 190, served from the decode ahead 189, decodes 191, archive step time median 0.6 ms max 3.9 ms; blanks 0
+V074r2 paced pass 2, 200-frame loop at Normal: 200 frames, target 100 ms a frame, newest held 1500 ms; on screen 96–101 ms (frames over 2× target: 0); archive steps 190, served from the decode ahead 190, decodes 190, archive step time median 0.5 ms max 1.0 ms; blanks 0
+V074r2 Play during backfill, 10-frame loop: 10 frames (0 archive), 25 screen steps, 19 while loading (16 with Play on, advanced off newest: 12), blank steps 0, re-requests 0, 0 s
+V074r2 playback after the load, 10-frame loop: 10 of 10 frames shown in 22 steps, archive slot shown 0 times, blank steps 0
+V074r2 paced pass 1, 10-frame loop at Normal: 10 frames, target 300 ms a frame, newest held 1500 ms; on screen 300–300 ms (frames over 2× target: 0); archive steps 0, served from the decode ahead 0, decodes 0, archive step time median 0.0 ms max 0.0 ms; blanks 0
+V074r2 paced pass 2, 10-frame loop at Normal: 10 frames, target 300 ms a frame, newest held 1500 ms; on screen 299–300 ms (frames over 2× target: 0); archive steps 0, served from the decode ahead 0, decodes 0, archive step time median 0.0 ms max 0.0 ms; blanks 0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

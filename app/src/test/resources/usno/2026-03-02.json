@@ -1,0 +1,63 @@
+{
+  "apiversion": "4.0.1", 
+  "geometry": {
+    "coordinates": [
+      -97.7625, 
+      35.5067
+    ], 
+    "type": "Point"
+  }, 
+  "properties": {
+    "data": {
+      "closestphase": {
+        "day": 3, 
+        "month": 3, 
+        "phase": "Full Moon", 
+        "time": "05:38", 
+        "year": 2026
+      }, 
+      "curphase": "Waxing Gibbous", 
+      "day": 2, 
+      "day_of_week": "Monday", 
+      "fracillum": "99%", 
+      "isdst": false, 
+      "label": null, 
+      "month": 3, 
+      "moondata": [
+        {
+          "phen": "Set", 
+          "time": "06:34"
+        }, 
+        {
+          "phen": "Rise", 
+          "time": "17:54"
+        }
+      ], 
+      "sundata": [
+        {
+          "phen": "Begin Civil Twilight", 
+          "time": "06:34"
+        }, 
+        {
+          "phen": "Rise", 
+          "time": "06:59"
+        }, 
+        {
+          "phen": "Upper Transit", 
+          "time": "12:43"
+        }, 
+        {
+          "phen": "Set", 
+          "time": "18:27"
+        }, 
+        {
+          "phen": "End Civil Twilight", 
+          "time": "18:53"
+        }
+      ], 
+      "tz": -6.0, 
+      "year": 2026
+    }
+  }, 
+  "type": "Feature"
+}

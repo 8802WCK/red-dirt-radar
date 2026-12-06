@@ -1,0 +1,411 @@
+diff -ruN a/PRE-REVIEW-CHECKLIST.md b/PRE-REVIEW-CHECKLIST.md
+--- a/PRE-REVIEW-CHECKLIST.md	2026-11-29 13:47:43.805092629 -0600
++++ b/PRE-REVIEW-CHECKLIST.md	2026-11-29 13:23:54.526591158 -0600
+@@ -18,3 +18,4 @@
+ 16. A default-ON feature that alters what the user sees must be tested on real-data volumes for the safety-critical case (tornado/hail) before review.
+ 17. Layout tests use worst-case real strings, never best-case.
+ 18. Any state or UI that changes while data is loading needs a test of the sequence of states (frame order, counts, slider range, progress bars agree).
++19. Copy/text changes are diffed too (diff old vs new strings).
+diff -ruN a/app/src/main/java/com/william/radar/nativeapp/Controls.kt b/app/src/main/java/com/william/radar/nativeapp/Controls.kt
+--- a/app/src/main/java/com/william/radar/nativeapp/Controls.kt	2026-11-29 13:47:43.809092587 -0600
++++ b/app/src/main/java/com/william/radar/nativeapp/Controls.kt	2026-11-29 13:23:54.534591103 -0600
+@@ -205,9 +205,12 @@
+ const val PLAY_LONG_LABEL = "Choose number of frames"
+ 
+ /** 0.7.8 (Scope 4): quick frame-count control right next to Play in the bottom bar. */
+-fun frameCountBarBtn(loop: Int, onMenu: () -> Unit, menu: @Composable () -> Unit) =
+-    BarBtn(if (loop <= 1) "1f ▾" else "${loop}f ▾", 1.1f, menu = menu, tag = TAG_FRAME_COUNT_BTN,
+-        desc = if (loop <= 1) "Loop frame count: Off, 1 frame" else "Loop frame count: $loop frames", onClick = onMenu)
++fun frameCountBarBtn(loop: Int, onMenu: () -> Unit, tdwr: Boolean = false, menu: @Composable () -> Unit): BarBtn {
++    val shown = if (loop <= 1) 1 else LoopLen.forSite(loop, tdwr)
++    val label = if (shown <= 1) "Off ▾" else "${shown}f ▾"
++    val desc = if (shown <= 1) "Loop frame count: Off, 1 frame" else "Loop frame count: $shown frames"
++    return BarBtn(label, 1.1f, menu = menu, tag = TAG_FRAME_COUNT_BTN, desc = desc, onClick = onMenu)
++}
+ 
+ /** 0.7.5-r3 / 0.7.8: the Settings frame-count chips (Off + 7/14/21/30/50/75) and wrapping hint line.
+  *  Preserves TAG_LOOP_OFF and TAG_LOOP_HINT ("long-press Play") for V075AndroidTest. */
+diff -ruN a/app/src/main/java/com/william/radar/nativeapp/Logic.kt b/app/src/main/java/com/william/radar/nativeapp/Logic.kt
+--- a/app/src/main/java/com/william/radar/nativeapp/Logic.kt	2026-11-29 13:47:43.809092587 -0600
++++ b/app/src/main/java/com/william/radar/nativeapp/Logic.kt	2026-11-29 13:26:51.761287733 -0600
+@@ -65,7 +65,6 @@
+         return if (picked) nearest(sites, fix.lat, fix.lon) else autoSite(sites, cur, fix.lat, fix.lon, lastSwitchMs, nowMs)
+     }
+     /** 0.7.8 (Scope 2): nearest radar to the map center with border hysteresis (keeps manual & GPS-nearest intact). */
+-    enum class SiteAuto { OFF, GPS, MAP }
+     const val MAP_SITE_MIN_KM = 15.0; const val MAP_SITE_FRAC = 0.85; const val MAP_SITE_HOLD_MS = 5_000L
+     fun autoMapSite(sites: List<Site>, cur: Site?, mapLat: Double, mapLon: Double, lastSwitchMs: Long = 0L, nowMs: Long = Long.MAX_VALUE / 2, picked: Boolean = false): Site {
+         val n = nearest(sites, mapLat, mapLon)
+@@ -94,6 +93,8 @@
+         }
+         return displayIdx.coerceIn(0, loadedCount - 1) to loadedCount
+     }
++    /** 0.7.8 (B6): shared header note string for background non-weather filter fill-in. */
++    fun filterLoadingNote(done: Int, total: Int) = "Non-weather filter filling in: $done/$total frames"
+     /** v0.3.6 tap readout: the value under the finger, then every layer there (deduplicated, top first). */
+     fun tapReadout(sample: String?, here: List<String>): String? {
+         val h = here.distinct().filter { it.isNotBlank() }
+diff -ruN a/app/src/main/java/com/william/radar/nativeapp/MainActivity.kt b/app/src/main/java/com/william/radar/nativeapp/MainActivity.kt
+--- a/app/src/main/java/com/william/radar/nativeapp/MainActivity.kt	2026-11-29 13:47:43.809092587 -0600
++++ b/app/src/main/java/com/william/radar/nativeapp/MainActivity.kt	2026-11-29 13:27:55.588771085 -0600
+@@ -391,18 +391,9 @@
+     // v0.7.4: clear-air VCPs only, never under a TDWR, one scan of grace on the archive fallback (Claude 0.7.3 review)
+     val compFresh = Logic.compL2Fresh(l2On, vm.l2Frame?.scan, now, vm.l2Archive, vm.loopGridStep)
+     val compShown = Logic.compVisible(showComp, compFresh, vm.l2Frame?.vcp, Logic.tdwr(site))
+-    // frames are uploaded once when they enter the loop; stepping only switches which one is visible
+-    var uploadSeq by remember { mutableIntStateOf(0) }
+-    LaunchedEffect(rm, l2Frames, l2On) {
+-        mc.uploadLoop(vm, l2Frames, l2On, l2Wanted?.key)
+-        if (l2On && l2Wanted != null && !l2Wanted.isLite && mapShownKey != l2Wanted.key) uploadSeq++
+-    }
+     LaunchedEffect(rm, l2Shown?.smooth, l2Shown?.prod) { mc.coreFilter(l2Shown?.smooth == true, l2Shown?.prod ?: L2.REF) }   // v0.5.0
+-    // 0.7.8 (Scope 0): do NOT key on l2Frames so backfill prepends never cancel an in-flight archive frame decode
+-    LaunchedEffect(rm, l2Wanted?.key, l2On, playing, uploadSeq) {
+-        if (rm == null) return@LaunchedEffect
+-        mapShownKey = mc.showL2Frame(if (l2On) l2Wanted else null, if (l2On) player.ahead(l2Frames, l2Scans, playing) else null)
+-    }
++    // 0.7.8-r2 (Scope 0 / B5): shared display wiring exercised directly by both RadarScreen and V078AndroidTest
++    L2DisplayEffect(mc, vm, l2On, l2Frames, l2Wanted, if (l2On) player.ahead(l2Frames, l2Scans, playing) else null, playing, mapShownKey) { mapShownKey = it }
+     // r1 (second 0.7.4 review, LOW 11): Level II off frees the archive pixels/bitmap and the map's streaming texture
+     LaunchedEffect(rm, l2On) { if (rm != null && !l2On) mc.releaseLite() }
+     // v0.3.7.2: ring only for REF short-range (not TDWR VEL/SRV/SW, not high NEXRAD tilts)
+@@ -502,7 +493,7 @@
+         val latestT = if (l2On && l2Shown != null) l2Frames.last().scan else vm.compValid
+         // v0.4.0: index from the key the map is actually showing so the yellow time and the N/M counter stay together
+         val (hdrIdx, hdrCount) = if (l2On) Logic.uiHeaderFrame(displayIdx.coerceAtLeast(0), l2Frames.size, vm.l2Loading?.second) else 0 to 1
+-        if (l2On) vm.l2FilterLoading?.let { (fd, ft) -> notes += "Non-weather filter filling in: $fd/$ft frames" to 0xFF9AD0FF }
++        if (l2On) vm.l2FilterLoading?.let { (fd, ft) -> notes += Logic.filterLoadingNote(fd, ft) to 0xFF9AD0FF }
+         l2Shown?.let { f -> Logic.shortRangeNote(f.prod, f.cut, f.rangeKm, tdwrSite)?.let { notes += it to 0xFF9AD0FF } }
+         val modeSuffix = when { autoMap -> " · map auto"; autoSite -> " · nearest site (auto)"; else -> "" }
+         HeaderState(Logic.icao(site), "${site.name}, ${site.state}$modeSuffix",
+@@ -544,7 +535,7 @@
+                 vm.log.add("map center site → ${n.id}")
+             }
+         }
+-        val mapCand = if (!autoMap) Logic.mapNearestCandidate(sites, site, mapCenter.first, mapCenter.second) else null
++        val mapCand = remember(mapCenter, site.id, autoMap) { if (!autoMap) Logic.mapNearestCandidate(sites, site, mapCenter.first, mapCenter.second) else null }
+         if (mapCand != null) {
+             val candIcao = Logic.icao(mapCand)
+             Box(
+@@ -552,12 +543,24 @@
+                     .defaultMinSize(minHeight = 48.dp)
+                     .testTag("mapNearestBtn")
+                     .clip(RoundedCornerShape(50)).background(Color(0xD9123A5A))
+-                    .clickable { pickMapNearest() }
++                    .clickable(role = Role.Button) { pickMapNearest() }
+                     .semantics { contentDescription = "Switch to nearest radar to map center, $candIcao" }
+                     .padding(horizontal = 14.dp, vertical = 8.dp),
+                 contentAlignment = Alignment.Center
+             ) {
+-                Text("⌖ $candIcao", fontSize = 13.sp, color = Color(0xFF7FD4FF), fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
++                Row(Modifier.clearAndSetSemantics {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
++                    androidx.compose.foundation.Canvas(Modifier.size(14.dp)) {
++                        val c = Color(0xFF7FD4FF); val sw = 1.4.dp.toPx(); val r = size.minDimension * 0.32f
++                        drawCircle(c, radius = r, style = androidx.compose.ui.graphics.drawscope.Stroke(sw))
++                        drawCircle(c, radius = 1.6.dp.toPx())
++                        val cx = size.width / 2f; val cy = size.height / 2f; val o = size.minDimension * 0.48f; val i = r
++                        drawLine(c, androidx.compose.ui.geometry.Offset(cx, cy - o), androidx.compose.ui.geometry.Offset(cx, cy - i), sw)
++                        drawLine(c, androidx.compose.ui.geometry.Offset(cx, cy + i), androidx.compose.ui.geometry.Offset(cx, cy + o), sw)
++                        drawLine(c, androidx.compose.ui.geometry.Offset(cx - o, cy), androidx.compose.ui.geometry.Offset(cx - i, cy), sw)
++                        drawLine(c, androidx.compose.ui.geometry.Offset(cx + i, cy), androidx.compose.ui.geometry.Offset(cx + o, cy), sw)
++                    }
++                    Text(candIcao, fontSize = 13.sp, color = Color(0xFF7FD4FF), fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
++                }
+             }
+         }
+         if (Logic.Tracks.pillVisible(trackMode, loopPlaying)) TracksPill(trackMode, showStorms,
+@@ -616,9 +619,8 @@
+             if (l2On && l2Shown != null) Legend(L2.TABLES[l2Shown.prod], l2Shown, if (l2Shown.prod == L2.P_SRV) vm.motion else null, l2Dealias, L2.floorFor(l2Shown.prod, Logic.sigClearAir(l2Shown.sig)), l2Shown.prod == L2.REF && Logic.sigNonWeather(l2Shown.sig))
+             // r1 (Claude minor): BottomBar keeps the weighted 0.7.2 layout when labels fit and scrolls instead of clipping
+             BottomBar(buildList {
+-                add(playBarBtn(playing, l2On, { playing = !playing }, { loopMenu = true }) {
+-                    if (!l2On) LoopCountMenu(false, {}, l2Loop, false) {} })
+-                if (l2On) add(frameCountBarBtn(l2Loop, { loopMenu = true }) {
++                add(playBarBtn(playing, l2On, { playing = !playing }, { loopMenu = true }) {})
++                if (l2On) add(frameCountBarBtn(l2Loop, { loopMenu = true }, tdwr = L2.isTdwr(Logic.icao(site))) {
+                     LoopCountMenu(loopMenu, { loopMenu = false }, l2Loop, L2.isTdwr(Logic.icao(site))) { l2Loop = it; if (it > 1) l2LoopLast = it } })
+                 add(BarBtn(if (follow) "◉" else "◎", 1f, active = follow) {
+                     if (!hasLoc) permL.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
+@@ -716,12 +718,18 @@
+                     versionName = appVersion(ctx),
+                     onShareReport = {
+                         val body = buildString {
+-                            appendLine("Red Dirt Radar ${appVersion(ctx)} diagnostic report")
+-                            appendLine("site=${Logic.icao(site)} autoGps=$autoSite autoMap=$autoMap l2=$l2On prod=${L2.TABLES[l2Prod].name} tilt=$l2Tilt loop=$l2Loop")
+-                            appendLine("alertsOn=$warnOn svrFfw=$warnSvr hasLoc=$hasLoc bgLoc=${AlertBg.hasBackgroundLocation(ctx)} ignoreBattery=$ignoreBatt tornadoDnd=${AlertBg.tornadoBypassesDnd(ctx)} stormBlocked=$stormBlocked stormErr=${stormErr.ifEmpty { "none" }} lastPoll=${if (Prefs.lastPollAt(prefs) == 0L) "never" else Logic.ct(Prefs.lastPollAt(prefs))}")
+-                            appendLine("places=${places.joinToString { "${it.name}(${"%.3f".format(java.util.Locale.US, it.lat)},${"%.3f".format(java.util.Locale.US, it.lon)})" }.ifEmpty { "none" }}")
++                            appendLine("Red Dirt Radar ${appVersion(ctx)} (vc ${BuildConfig.VERSION_CODE})")
++                            appendLine("Site ${Logic.icao(site)} · autoGps=$autoSite autoMap=$autoMap l2=$l2On · ${L2.TABLES[l2Prod].name} · tilt=$l2Tilt · loop $l2Loop · tdwrScans=$tdwrScans")
++                            appendLine("Time ${Logic.ct(System.currentTimeMillis())}")
++                            appendLine("Device ${android.os.Build.MODEL} · Android ${android.os.Build.VERSION.RELEASE}")
++                            appendLine("step=${vm.loopGridStep} ms · compValid=${vm.compValid?.let { Logic.ct(it) } ?: "null"} · keep=$compKeep")
++                            appendLine("frames (${l2Frames.size}): " + l2Frames.joinToString { Logic.ct(it.scan).removeSuffix(" CT") + "#${it.cut.elNum}/${it.rangeKm.toInt()}km" })
++                            appendLine("alertsOn=$warnOn svrFfw=$warnSvr hasLoc=$hasLoc bgLoc=${AlertBg.hasBackgroundLocation(ctx)} lastPoll=${if (Prefs.lastPollAt(prefs) == 0L) "never" else Logic.ct(Prefs.lastPollAt(prefs))}")
++                            appendLine("places=${places.joinToString { it.name }.ifEmpty { "none" }}")
+                             vm.diagLines().forEach { appendLine(it) }
+                             vm.diagExtraLines().forEach { appendLine(it) }
++                            appendLine("interference filter=${if (spikeFilter) "on" else "off"} · crossfade=${if (l2Fade) "on" else "off"} · tornado DND override=${if (dndOk) "on" else "off"} · battery exempt=$ignoreBatt${if (stormBlocked) " (blocked)" else ""}")
++                            if (stormErr.isNotEmpty()) appendLine("storm mode start failure: $stormErr")
+                             mc.map?.orderReport()?.takeIf { it.isNotEmpty() }?.let { appendLine(it) }
+                             appendLine(gpuLine)
+                             appendLine("radar look=${if (smoothWant) "Smooth" + (if (softWant) " soft" else " sharp") else "Classic"} · $renderNote")
+@@ -873,3 +881,30 @@
+ 
+ /** 0.7.6-r2 (Claude #12): key resets loop player on site change, L2 off/on, or Loop Off/On transition. */
+ internal fun l2LoopResetKey(icao: String, l2On: Boolean, l2Loop: Int): Any = Triple(icao, l2On, l2Loop > 1)
++
++/** 0.7.8-r2 (B5): Level II loop upload + frame display effect shared by RadarScreen and V078AndroidTest.
++ *  Does NOT key showL2Frame on l2Frames so backfill prepends never cancel an in-flight archive decode. */
++@Composable
++internal fun L2DisplayEffect(
++    mc: MapController,
++    sink: LoopSink,
++    l2On: Boolean,
++    l2Frames: List<RadarVm.L2Frame>,
++    l2Wanted: RadarVm.L2Frame?,
++    ahead: RadarVm.L2Frame?,
++    playing: Boolean,
++    mapShownKey: String?,
++    onShown: (String?) -> Unit
++) {
++    val latestAhead by rememberUpdatedState(ahead)
++    var uploadSeq by remember { mutableIntStateOf(0) }
++    LaunchedEffect(mc.map, l2Frames, l2On) {
++        mc.uploadLoop(sink, l2Frames, l2On, l2Wanted?.key)
++        if (l2On && l2Wanted != null && !l2Wanted.isLite && mapShownKey != l2Wanted.key) uploadSeq++
++    }
++    // 0.7.8 (Scope 0): do NOT key on l2Frames so backfill prepends never cancel an in-flight archive frame decode
++    LaunchedEffect(mc.map, l2Wanted?.key, l2On, playing, uploadSeq) {
++        if (mc.map == null) return@LaunchedEffect
++        onShown(mc.showL2Frame(if (l2On) l2Wanted else null, if (l2On) latestAhead else null))
++    }
++}
+diff -ruN a/app/src/main/java/com/william/radar/nativeapp/RadarVm.kt b/app/src/main/java/com/william/radar/nativeapp/RadarVm.kt
+--- a/app/src/main/java/com/william/radar/nativeapp/RadarVm.kt	2026-11-29 13:47:43.809092587 -0600
++++ b/app/src/main/java/com/william/radar/nativeapp/RadarVm.kt	2026-11-29 13:27:08.805151920 -0600
+@@ -80,7 +80,7 @@
+     /** 0.7.8 (Scope 1): background non-weather filter fill-in progress (filtered, total) while a long REF loop plays. */
+     var l2FilterLoading by mutableStateOf<Pair<Int, Int>?>(null); private set
+     /** 0.7.8 (Scope 1): loops >= this many frames start playing immediately with archive frames unfiltered, then fill behind. */
+-    internal var fastStartMinFrames = 21
++    internal var fastStartMinFrames = Int.MAX_VALUE   // 0.7.8-r2 (Claude B1-B3): fast-start deferred to 0.7.9
+     @Volatile private var fastStartDeferNw = false
+     var motionAuto by mutableStateOf<L2.Motion?>(null); private set
+     private var motionAutoAt = 0L; private var motionAutoKey = ""
+diff -ruN a/app/src/main/java/com/william/radar/nativeapp/SettingsSheet.kt b/app/src/main/java/com/william/radar/nativeapp/SettingsSheet.kt
+--- a/app/src/main/java/com/william/radar/nativeapp/SettingsSheet.kt	2026-11-29 13:47:43.813092545 -0600
++++ b/app/src/main/java/com/william/radar/nativeapp/SettingsSheet.kt	2026-11-29 13:23:54.534591103 -0600
+@@ -1,7 +1,5 @@
+ package com.william.radar.nativeapp
+ 
+-import android.Manifest
+-import android.content.Intent
+ import android.os.Build
+ import androidx.compose.foundation.background
+ import androidx.compose.foundation.clickable
+@@ -20,6 +18,8 @@
+ import androidx.compose.ui.draw.clip
+ import androidx.compose.ui.graphics.Color
+ import androidx.compose.ui.platform.testTag
++import androidx.compose.ui.semantics.Role
++import androidx.compose.ui.semantics.clearAndSetSemantics
+ import androidx.compose.ui.semantics.stateDescription
+ import androidx.compose.ui.semantics.semantics
+ import androidx.compose.ui.text.font.FontWeight
+@@ -53,8 +53,8 @@
+         Row(
+             Modifier.fillMaxWidth().testTag(tag)
+                 .semantics { stateDescription = if (expanded) "Expanded" else "Collapsed" }
+-                .clickable(onClick = onToggle)
+-                .heightIn(min = 46.dp)
++                .clickable(role = Role.Button, onClick = onToggle)
++                .heightIn(min = 48.dp)
+                 .padding(horizontal = 12.dp, vertical = 8.dp),
+             verticalAlignment = Alignment.CenterVertically
+         ) {
+@@ -64,7 +64,7 @@
+                     Text(summary, fontSize = 11.5.sp, color = Color(0xFF9AA4B8), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                 }
+             }
+-            Text(if (expanded) "▾" else "▸", fontSize = 14.sp, color = Color(0xFF9AA4B8), modifier = Modifier.padding(start = 8.dp))
++            Text(if (expanded) "▾" else "▸", fontSize = 14.sp, color = Color(0xFF9AA4B8), modifier = Modifier.padding(start = 8.dp).clearAndSetSemantics {})
+         }
+         if (expanded) {
+             Column(Modifier.fillMaxWidth().padding(start = 12.dp, end = 12.dp, bottom = 10.dp), content = content)
+@@ -248,7 +248,7 @@
+                 Toggle("Dealias velocity (VEL/SRV)", l2Dealias, onL2Dealias)
+                 Toggle("Show clear-air (< 15 dBZ)", showClearAir, onShowClearAir)
+                 Toggle("Hide non-weather echoes", hideNonWeather, onHideNonWeather)
+-                Text("Dual-pol CC filter; >=40 dBZ cores & nearby gates stay shown.", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
++                Text("Masks birds, bugs, and ground clutter with dual-pol CC (also hides insect fine lines and outflow boundaries). Echoes ≥40 dBZ and nearby gates stay shown; tap a hidden spot for its raw value.", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
+ 
+                 Text("Radar look", fontSize = 12.sp, color = Color(0xFF9AA4B8))
+                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+@@ -311,6 +311,7 @@
+                 Toggle("Past tracks (30 min)", trackPast, onTrackPast)
+                 if (stormInfo.isNotEmpty()) Text(stormInfo, fontSize = 11.5.sp, color = Color(0xFFB8C2D6))
+                 if (stormSig.isNotEmpty()) Text("Tracked: " + stormSig.joinToString(" · ") { (id, why) -> "$id (${why.joinToString(", ")})" }, fontSize = 11.5.sp, color = Color(0xFFB8C2D6))
++                Text("White ring + line = NWS SCIT straight-line forecast with ticks at 15/30/45 min (an estimate, not a warning). Red dot = TVS, orange = ETVS (algorithm detections, not confirmed tornadoes), yellow ring = mesocyclone (strength rank ≥ 5). Tap a storm for its motion. Products older than 20 min are not drawn.", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
+             }
+         }
+ 
+@@ -330,6 +331,7 @@
+                     if (!ignoreBatt) Btn("Battery", Modifier.weight(1f), onClick = onBatterySettings)
+                     Btn("Tornado sound", Modifier.weight(1f), onClick = onDndSettings)
+                 }
++                Text("Tornado warnings ring as an alarm. Turn on Override Do Not Disturb there once, or a 3 a.m. tornado warning may stay silent in Bedtime mode. Checks every 15 min when quiet, ~1 min near a warning or tornado watch.", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
+             }
+             for (pl in places) {
+                 Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
+@@ -362,7 +364,7 @@
+                 }
+                 Text(windyStatus.ifEmpty { "HRRR arrows + forecast hour slider (+1..+18 h)." }, fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
+             }
+-            Text("3D storm view appears automatically after tapping a tornado warning or TVS.", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
++            Text("3D storm view: tap a storm inside a Tornado Warning, or within 10 km of an NWS TVS, and a \"3D\" button appears. Downloads one full volume only when pressed (NEXRAD ~5–15 MB, TDWR ~3 MB).", fontSize = 11.5.sp, color = Color(0xFF9AA4B8))
+         }
+ 
+         SettingsSection("Diagnostics & About", "v$versionName", openAbout, TAG_SEC_ABOUT, { openAbout = !openAbout }) {
+@@ -371,5 +373,6 @@
+             Spacer(Modifier.height(6.dp))
+             Btn("Share diagnostic report", Modifier.fillMaxWidth(), onClick = onShareReport)
+         }
++        Text("Not an official warning source.", fontSize = 11.sp, color = Color(0xFF9AA4B8), modifier = Modifier.padding(top = 4.dp, bottom = 4.dp))
+     }
+ }
+diff -ruN a/app/src/test/java/com/william/radar/nativeapp/V074r3Test.kt b/app/src/test/java/com/william/radar/nativeapp/V074r3Test.kt
+--- a/app/src/test/java/com/william/radar/nativeapp/V074r3Test.kt	2026-11-29 13:47:43.809092587 -0600
++++ b/app/src/test/java/com/william/radar/nativeapp/V074r3Test.kt	2026-11-29 13:25:37.121862320 -0600
+@@ -137,7 +137,7 @@
+     @Test fun unpauseOnAnArchiveFrameStartsDecodeAheadAtOnce() = runBlocking {
+         val src = java.io.File("src/main/java/com/william/radar/nativeapp/MainActivity.kt").readText()
+         assertTrue("the showL2Frame effect is keyed on playing",
+-            Regex("""LaunchedEffect\(rm, l2Wanted\?\.key, l2On, playing, uploadSeq\)""").containsMatchIn(src))
++            Regex("""LaunchedEffect\((rm|mc\.map), l2Wanted\?\.key, l2On, playing, uploadSeq\)""").containsMatchIn(src))
+         val port = Port(); val mc = mapWith(port)
+         val a = liteFrame(); val b = liteFrame(); val d = detailFrame(); port.uploadedKeys = setOf(d.key)
+         val frs = listOf(a, b, d)
+diff -ruN a/app/src/test/java/com/william/radar/nativeapp/V078AndroidTest.kt b/app/src/test/java/com/william/radar/nativeapp/V078AndroidTest.kt
+--- a/app/src/test/java/com/william/radar/nativeapp/V078AndroidTest.kt	2026-11-29 13:47:43.813092545 -0600
++++ b/app/src/test/java/com/william/radar/nativeapp/V078AndroidTest.kt	2026-11-29 13:27:35.264937936 -0600
+@@ -97,15 +97,7 @@
+             LoopPlayerEffect(st, scans, playing, frames.size >= 2, true, 300L, Logic.Loop.STEP_MS, loading != null)
+             val l2IdxNow = st.idxNow(scans)
+             val l2Wanted = st.wanted(frames, scans)
+-            var uploadSeq by remember { mutableIntStateOf(0) }
+-            LaunchedEffect(mc.map, frames) {
+-                mc.uploadLoop(sink, frames, true, l2Wanted?.key)
+-                if (l2Wanted != null && !l2Wanted.isLite && mapShownKey != l2Wanted.key) uploadSeq++
+-            }
+-            // Key WITHOUT frames so prepends do not cancel showL2Frame on archive frames!
+-            LaunchedEffect(mc.map, l2Wanted?.key, playing, uploadSeq) {
+-                mapShownKey = mc.showL2Frame(l2Wanted, st.ahead(frames, scans, playing))
+-            }
++            L2DisplayEffect(mc, sink, true, frames, l2Wanted, st.ahead(frames, scans, playing), playing, mapShownKey) { mapShownKey = it }
+             val displayIdx = AlertWatch.uiFrameIndex(keys, mapShownKey, if (l2IdxNow in frames.indices) l2IdxNow else frames.lastIndex)
+             val l2Shown = frames[displayIdx]
+             val (hdrIdx, hdrCount) = Logic.uiHeaderFrame(displayIdx, frames.size, loading?.second)
+@@ -218,6 +210,7 @@
+         // Radar expanded by default; other 4 collapsed
+         assertEquals("Expanded", rule.onNodeWithTag(TAG_SEC_RADAR).fetchSemanticsNode().config[SemanticsProperties.StateDescription])
+         assertEquals("Collapsed", rule.onNodeWithTag(TAG_SEC_MAP).fetchSemanticsNode().config[SemanticsProperties.StateDescription])
++        rule.onNodeWithText("Not an official warning source.").assertExists()
+         assertEquals("Collapsed", rule.onNodeWithTag(TAG_SEC_ALERTS).fetchSemanticsNode().config[SemanticsProperties.StateDescription])
+         assertEquals("Collapsed", rule.onNodeWithTag(TAG_SEC_DATA).fetchSemanticsNode().config[SemanticsProperties.StateDescription])
+         assertEquals("Collapsed", rule.onNodeWithTag(TAG_SEC_ABOUT).fetchSemanticsNode().config[SemanticsProperties.StateDescription])
+@@ -274,7 +267,7 @@
+         val hdr = HeaderState(
+             "KTLX", "Oklahoma City, OK", "REF 0.5°", staleScan, staleScan,
+             199, 200, 0, emptyList(), 0, 0, emptyList(),
+-            listOf("cleaning clutter 32/200" to 0L, "non-weather hidden" to 0L),
++            listOf(Logic.filterLoadingNote(32, 200) to 0xFF9AD0FFL, "non-weather hidden" to 0L),
+             now, null
+         )
+         rule.setContent {
+@@ -290,5 +283,66 @@
+         val countNode = rule.onNodeWithTag(TAG_HEADER_COUNT, useUnmergedTree = true).fetchSemanticsNode()
+         assertEquals("200/200", countNode.config[SemanticsProperties.Text].joinToString(""))
+         assertFalse("200/200 does not clip at 320dp x 2.0", clipped(layouts(countNode).first()))
++        val realNote = Logic.filterLoadingNote(32, 200)
++        val noteNode = rule.onNodeWithText(realNote, useUnmergedTree = true).fetchSemanticsNode()
++        assertFalse("real filter note does not clip at 320dp x 2.0", clipped(layouts(noteNode).first()))
++    }
++
++    /** B5: appending/prepending frames while archive frame 1/14 is mid-decode does NOT cancel showL2Frame. */
++    @Test fun scope0_backfillPrependDuringSlowArchiveDecodeCompletesNotCancelled() {
++        val all14 = fakeFrames14()
++        val host = V045MapSeamTest.FakeHost()
++        val port = V045MapSeamTest.FakePort()
++        val sink = V045MapSeamTest.FakeSink()
++        val decodeStarted = java.util.concurrent.CountDownLatch(1)
++        val allowFinish = java.util.concurrent.CountDownLatch(1)
++        val dispatchCount = java.util.concurrent.atomic.AtomicInteger(0)
++        val gateExec = java.util.concurrent.Executors.newSingleThreadExecutor { r -> Thread(r, "v078-slow-decode") }
++        val gatedDisp = object : kotlinx.coroutines.CoroutineDispatcher() {
++            override fun dispatch(context: kotlin.coroutines.CoroutineContext, block: Runnable) {
++                dispatchCount.incrementAndGet()
++                gateExec.execute {
++                    decodeStarted.countDown()
++                    allowFinish.await(5, java.util.concurrent.TimeUnit.SECONDS)
++                    block.run()
++                }
++            }
++        }
++        val mc = MapController(host, gatedDisp)
++        mc.start(35.333, -97.278, {}, {}, {})
++        host.onReady!!(port)
++
++        var frames by mutableStateOf(all14.subList(2, 14)) // 12 frames: index 0 is archive lite frame all14[2], newest is all14[13]
++        var playing by mutableStateOf(false)
++        var mapShownKey by mutableStateOf<String?>(null)
++        val st = LoopPlayerState()
++        try {
++            rule.mainClock.autoAdvance = false
++            rule.setContent {
++                val scans = remember(frames) { frames.map { it.scan } }
++                LoopPlayerEffect(st, scans, playing, frames.size >= 2, true, 300L, Logic.Loop.STEP_MS, false)
++                val l2Wanted = st.wanted(frames, scans)
++                L2DisplayEffect(mc, sink, true, frames, l2Wanted, st.ahead(frames, scans, playing), playing, mapShownKey) { mapShownKey = it }
++            }
++            rule.mainClock.advanceTimeBy(16); rule.waitForIdle()
++            // Scrub to archive lite frame all14[2] (index 0 of 12); its lite decode starts and blocks on allowFinish
++            st.scrubTo(0, frames.map { it.scan })
++            Snapshot.sendApplyNotifications(); rule.mainClock.advanceTimeBy(16); rule.waitForIdle()
++            assertTrue("archive frame decode started", decodeStarted.await(3, java.util.concurrent.TimeUnit.SECONDS))
++            assertNotEquals("decode still in flight", all14[2].key, mapShownKey)
++
++            // Prepend older backfill frames (12 -> 14) while archive frame all14[2] is still mid-decode!
++            frames = all14
++            Snapshot.sendApplyNotifications(); rule.mainClock.advanceTimeBy(16); rule.waitForIdle()
++
++            // Release decode; if L2DisplayEffect was keyed on l2Frames, the in-flight decode would have been cancelled and restarted!
++            allowFinish.countDown()
++            assertTrue("in-flight archive decode finished without cancellation",
++                TestIdle.until(5_000, 10, { rule.mainClock.advanceTimeBy(16); rule.waitForIdle() }) { mapShownKey == all14[2].key })
++            assertEquals("in-flight decode ran exactly once (never cancelled by backfill prepend)", 1, dispatchCount.get())
++        } finally {
++            allowFinish.countDown()
++            gateExec.shutdownNow()
++        }
+     }
+ }
+diff -ruN a/app/src/test/java/com/william/radar/nativeapp/V078Test.kt b/app/src/test/java/com/william/radar/nativeapp/V078Test.kt
+--- a/app/src/test/java/com/william/radar/nativeapp/V078Test.kt	2026-11-29 13:47:43.813092545 -0600
++++ b/app/src/test/java/com/william/radar/nativeapp/V078Test.kt	2026-11-29 13:23:54.534591103 -0600
+@@ -22,6 +22,7 @@
+         assertEquals("0.7.8", BuildConfig.VERSION_NAME)
+         val parts = BuildConfig.VERSION_NAME.split('.').take(3).map { it.toInt() }
+         assertEquals(listOf(0, 7, 8), parts)
++        assertEquals("0.7.8-r2 ships with Scope 1 fast-start disabled", Int.MAX_VALUE, RadarVm().fastStartMinFrames)
+     }
+ 
+     @Test fun scope0_loadingSequenceMonotonicAndLoadingMatchesPublishedFrames() {
+@@ -93,7 +94,7 @@
+                 }
+             }) { vm.l2Frames.size >= 14 && vm.l2Loading == null }
+             assertTrue("Phase 1 settled", phase1)
+-            assertTrue("Phase 1 started loop with filtered detail + fast unfiltered archive", sawFastStartUnfilteredArchive || vm.l2Frames.filter { it.isLite }.all { it.nonWeather })
++            assertTrue("Phase 1 started loop with filtered detail + fast unfiltered archive", sawFastStartUnfilteredArchive)
+             assertTrue("Phase 1 chronological", vm.l2Frames.map { it.scan }.zipWithNext().all { (a, b) -> a < b })
+             assertTrue("Detail frames ALWAYS safety-filtered immediately in Phase 1", vm.l2Frames.filter { !it.isLite }.all { it.nonWeather })
+ 

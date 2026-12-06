@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V070AndroidTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:17.714Z" hostname="grok-bot-vm-414098929" time="1.805">
+  <properties/>
+  <testcase name="storm3dOnDemandReusesTheVolumeAndClears" classname="com.william.radar.nativeapp.V070AndroidTest" time="0.731"/>
+  <testcase name="windyForecastHourAndPointWind" classname="com.william.radar.nativeapp.V070AndroidTest" time="0.232"/>
+  <testcase name="lightDataReachesThePollTheBudgetAndTheReport" classname="com.william.radar.nativeapp.V070AndroidTest" time="0.838"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

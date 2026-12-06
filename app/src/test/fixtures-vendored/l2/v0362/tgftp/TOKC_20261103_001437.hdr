@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Date: Tue, 03 Nov 2026 00:49:41 GMT
+Server: Apache
+Set-Cookie: session=expiry=1793667581598087;Max-Age=600;path=/; HttpOnly; Secure;
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Content-Security-Policy: script-src 'self'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000
+Cache-Control: no-cache, private
+Last-Modified: Tue, 03 Nov 2026 00:16:31 GMT
+Accept-Ranges: bytes
+Content-Length: 576016
+Set-Cookie: session=expiry=1793667581598087;Max-Age=600;path=/; HttpOnly; Secure;
+Content-Type: application/x-bzip2
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+

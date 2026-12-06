@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V031Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:20.304Z" hostname="grok-bot-vm-414098929" time="5.396">
+  <properties/>
+  <testcase name="radarLimitFollowsScanCadence" classname="com.william.radar.nativeapp.V031Test" time="0.001"/>
+  <testcase name="nexradSplitCutsMerge" classname="com.william.radar.nativeapp.V031Test" time="2.087"/>
+  <testcase name="sweepsNearKeepsRepeatsAndMergesSplitCuts" classname="com.william.radar.nativeapp.V031Test" time="0.002"/>
+  <testcase name="healthDot" classname="com.william.radar.nativeapp.V031Test" time="0.001"/>
+  <testcase name="warningsAtMyLocation" classname="com.william.radar.nativeapp.V031Test" time="0.002"/>
+  <testcase name="tdwrLoopUsesEveryScan" classname="com.william.radar.nativeapp.V031Test" time="3.303"/>
+  <system-out><![CDATA[V031 KTLX 0.5° cuts [1:[REF, RHO, ZDR]@9:40 PM CT, 2:[REF, SW, VEL]@9:40 PM CT, 5:[REF, RHO, ZDR]@9:41 PM CT, 6:[REF, SW, VEL]@9:42 PM CT, 11:[REF, RHO, ZDR]@9:43 PM CT, 12:[REF, SW, VEL]@9:43 PM CT, 17:[REF, RHO, ZDR]@9:45 PM CT, 18:[REF, SW, VEL]@9:45 PM CT] → scans [1@9:40 PM CT, 5@9:41 PM CT, 11@9:43 PM CT, 17@9:45 PM CT]
+V031 loop: 8 frames 11:58 PM CT, 12:04 AM CT, 12:10 AM CT, 12:16 AM CT, 12:22 AM CT, 12:28 AM CT, 12:34 AM CT, 12:40 AM CT · hist files 6
+V031 cadence 6.0 min, span 41.983333333333334 min, scans per file [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

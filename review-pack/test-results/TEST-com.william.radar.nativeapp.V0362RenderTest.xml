@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0362RenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:59.820Z" hostname="grok-bot-vm-414098929" time="0.769">
+  <properties/>
+  <testcase name="frame5BeforeAfter" classname="com.william.radar.nativeapp.V0362RenderTest" time="0.769"/>
+  <system-out><![CDATA[frame 5 render: /workspace/radar/l2-verify/v0362/frame5_compare.png
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

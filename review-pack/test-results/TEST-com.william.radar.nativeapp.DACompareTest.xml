@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.DACompareTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:28:28.545Z" hostname="grok-bot-vm-414098929" time="12.072">
+  <properties/>
+  <testcase name="compare" classname="com.william.radar.nativeapp.DACompareTest" time="12.072"/>
+  <system-out><![CDATA[CMP 20130531_224223 jumps app 329 L1 329 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -97/105 L1 -97/105
+CMP 20130531_224659 jumps app 239 L1 239 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -102/102 L1 -102/102
+CMP 20130531_225137 jumps app 247 L1 247 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -98/106 L1 -98/106
+CMP 20130531_225611 jumps app 269 L1 269 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -95/90 L1 -95/90
+CMP 20130531_230048 jumps app 263 L1 263 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -83/84 L1 -83/84
+CMP 20130531_230523 jumps app 312 L1 312 | |v|>2Vn app 1 L1 1 | gates differing 0 | min/max app -111/107 L1 -111/107
+CMP 20130531_230957 jumps app 293 L1 293 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -89/106 L1 -89/106
+CMP 20130531_231434 jumps app 308 L1 308 | |v|>2Vn app 2 L1 2 | gates differing 0 | min/max app -121/108 L1 -121/108
+CMP 20130531_231911 jumps app 295 L1 295 | |v|>2Vn app 1 L1 1 | gates differing 0 | min/max app -80/117 L1 -80/117
+CMP 20130531_232345 jumps app 334 L1 334 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -102/107 L1 -102/107
+CMP 20130531_232823 jumps app 311 L1 311 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -77/101 L1 -77/101
+CMP 20130531_233259 jumps app 242 L1 242 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -88/89 L1 -88/89
+CMP 20130531_233734 jumps app 282 L1 282 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -104/109 L1 -104/109
+CMP 20130531_234209 jumps app 297 L1 297 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -82/95 L1 -82/95
+CMP 20130531_234645 jumps app 321 L1 321 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -86/98 L1 -86/98
+CMP 20130531_235120 jumps app 453 L1 453 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -98/102 L1 -98/102
+CMP 20130520_195941 jumps app 206 L1 206 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -88/81 L1 -88/81
+CMP 20130520_200356 jumps app 206 L1 206 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -90/99 L1 -90/99
+CMP 20130520_200811 jumps app 193 L1 193 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -87/89 L1 -87/89
+CMP 20130520_201229 jumps app 195 L1 195 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -88/81 L1 -88/81
+CMP 20130520_201643 jumps app 326 L1 326 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -94/82 L1 -94/82
+CMP 20130520_202058 jumps app 224 L1 224 | |v|>2Vn app 0 L1 0 | gates differing 0 | min/max app -97/87 L1 -97/87
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

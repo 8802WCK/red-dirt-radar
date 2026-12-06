@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V045AndroidTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:36:39.725Z" hostname="grok-bot-vm-414098929" time="0.134">
+  <properties/>
+  <testcase name="gpuProbeOnRobolectricIsNotSuitableNotACrash" classname="com.william.radar.nativeapp.V045AndroidTest" time="0.056"/>
+  <testcase name="noticeStillPostedWhenTheWriteFails" classname="com.william.radar.nativeapp.V045AndroidTest" time="0.016"/>
+  <testcase name="warningNoticePolish" classname="com.william.radar.nativeapp.V045AndroidTest" time="0.035"/>
+  <testcase name="pollResultIsCommittedBeforeAnyNotice" classname="com.william.radar.nativeapp.V045AndroidTest" time="0.022"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

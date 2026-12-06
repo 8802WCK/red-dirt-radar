@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V060AndroidTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:37:34.912Z" hostname="grok-bot-vm-414098929" time="92.875">
+  <properties/>
+  <testcase name="reRequestKeptWhenTheDrawThrows" classname="com.william.radar.nativeapp.V060AndroidTest" time="4.635"/>
+  <testcase name="betaPrefsDefaultOff" classname="com.william.radar.nativeapp.V060AndroidTest" time="0.019"/>
+  <testcase name="windyFieldBitmapsRecycledSafely" classname="com.william.radar.nativeapp.V060AndroidTest" time="0.085"/>
+  <testcase name="crossSectionClearedWhen3dTurnedOff" classname="com.william.radar.nativeapp.V060AndroidTest" time="1.492"/>
+  <testcase name="reRequestKeptWhenThePassHasNoFrames" classname="com.william.radar.nativeapp.V060AndroidTest" time="0.322"/>
+  <testcase name="clearDuringParseDoesNotKeepTheVolume" classname="com.william.radar.nativeapp.V060AndroidTest" time="4.406"/>
+  <testcase name="normalReRequestRedrawsOnce" classname="com.william.radar.nativeapp.V060AndroidTest" time="4.459"/>
+  <testcase name="crossSectionJobReusesTheVolume" classname="com.william.radar.nativeapp.V060AndroidTest" time="1.449"/>
+  <testcase name="reRequestKeptWhenSrvHasNoStormMotion" classname="com.william.radar.nativeapp.V060AndroidTest" time="1.897"/>
+  <testcase name="softEdgesThroughTheVmAndBackToSharp" classname="com.william.radar.nativeapp.V060AndroidTest" time="6.128"/>
+  <testcase name="softFailureFallsBackToClassicHonestly" classname="com.william.radar.nativeapp.V060AndroidTest" time="3.013"/>
+  <testcase name="releasedFramesRedrawnByTheRunningPassNotAfterTheLock" classname="com.william.radar.nativeapp.V060AndroidTest" time="64.72"/>
+  <testcase name="windyOnLoadsOffClearsAndStopsTheBudget" classname="com.william.radar.nativeapp.V060AndroidTest" time="0.245"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

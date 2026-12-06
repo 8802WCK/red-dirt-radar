@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V075Test" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:32.360Z" hostname="grok-bot-vm-414098929" time="0.005">
+  <properties/>
+  <testcase name="playStartsOnceTwoFramesExistEvenWhileLoading" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="refFloorHidesClearAirByDefaultAndToggleRestoresFive" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="loadingLabelShowsPlayingNotShowingNewest" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="turningOffThenOnRestoresTheLastPickedCount" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="playerDwellMsForSkipsTheHoldWhileLoadingThenAppliesAfter" classname="com.william.radar.nativeapp.V075Test" time="0.001"/>
+  <testcase name="lutHonorsTheRefFloor" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="versionIs075" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="omegaCountsDefaultAndMigrations" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="speedChipLabelsUseActualFrameMs" classname="com.william.radar.nativeapp.V075Test" time="0.0"/>
+  <testcase name="holdHeadingReadsOnePointFiveUnderACommaLocale" classname="com.william.radar.nativeapp.V075Test" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V070r1AndroidTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:29.628Z" hostname="grok-bot-vm-414098929" time="1.962">
+  <properties/>
+  <testcase name="threeDDragIsConflatedAndTheDrawerNeverSticks" classname="com.william.radar.nativeapp.V070r1AndroidTest" time="1.448"/>
+  <testcase name="netWatchPicksUpDataSaverAndCapabilities" classname="com.william.radar.nativeapp.V070r1AndroidTest" time="0.034"/>
+  <testcase name="refusedHourKeepsArrowsAndCachedHoursStayReachable" classname="com.william.radar.nativeapp.V070r1AndroidTest" time="0.475"/>
+  <system-out><![CDATA[3D drag of 50 events over 500 ms (render ≈ 40 ms): 11 renders started, 11 drawn, 10 during the drag, max 1 at once
+]]></system-out>
+  <system-err><![CDATA[Intent = Intent { act=android.net.conn.RESTRICT_BACKGROUND_CHANGED }; Matching wrappers: [Wrapper[receiver=[com.william.radar.nativeapp.NetWatch$saver$1@23f92e12], context=[android.app.ContextImpl@1187e26c], intentFilter=[android.content.IntentFilter@7278e909]]]
+Intent = Intent { act=android.net.conn.RESTRICT_BACKGROUND_CHANGED }; Matching wrappers: []
+]]></system-err>
+</testsuite>

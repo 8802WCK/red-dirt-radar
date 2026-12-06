@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V072Test" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:33.618Z" hostname="grok-bot-vm-414098929" time="0.07">
+  <properties/>
+  <testcase name="solsticesAndDaylight" classname="com.william.radar.nativeapp.V072Test" time="0.006"/>
+  <testcase name="printedDaylightEqualsPrintedSunsetMinusSunrise" classname="com.william.radar.nativeapp.V072Test" time="0.01"/>
+  <testcase name="printedMinutesMatchUsno" classname="com.william.radar.nativeapp.V072Test" time="0.029"/>
+  <testcase name="dialAndFormatting" classname="com.william.radar.nativeapp.V072Test" time="0.001"/>
+  <testcase name="versionIs072" classname="com.william.radar.nativeapp.V072Test" time="0.0"/>
+  <testcase name="placeFallsBackFromGoodFixToLastFixToSite" classname="com.william.radar.nativeapp.V072Test" time="0.001"/>
+  <testcase name="moonMatchesUsnoEveryDayIncludingNoRiseNoSet" classname="com.william.radar.nativeapp.V072Test" time="0.011"/>
+  <testcase name="hmRoundsToNearestMinute" classname="com.william.radar.nativeapp.V072Test" time="0.001"/>
+  <testcase name="shootingHoursAreHalfAnHourEachSide" classname="com.william.radar.nativeapp.V072Test" time="0.001"/>
+  <testcase name="sunMatchesUsnoEveryDay" classname="com.william.radar.nativeapp.V072Test" time="0.009"/>
+  <testcase name="dstChangeoverDaysInCentralTime" classname="com.william.radar.nativeapp.V072Test" time="0.001"/>
+  <system-out><![CDATA[printed-minute mismatches vs USNO over 64 days (379 times): {first light=1, sunrise=3, sunset=5, last light=1, moonrise=5, moonset=7}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

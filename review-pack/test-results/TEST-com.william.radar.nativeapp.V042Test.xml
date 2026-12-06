@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V042Test" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:25.380Z" hostname="grok-bot-vm-414098929" time="0.003">
+  <properties/>
+  <testcase name="fixAgeUsesElapsedNanos" classname="com.william.radar.nativeapp.V042Test" time="0.0"/>
+  <testcase name="vtecOfficeKeyIncludesYear" classname="com.william.radar.nativeapp.V042Test" time="0.001"/>
+  <testcase name="svrAndFfwUpgradeNotOnTornadoChannel" classname="com.william.radar.nativeapp.V042Test" time="0.001"/>
+  <testcase name="versionIs042" classname="com.william.radar.nativeapp.V042Test" time="0.0"/>
+  <testcase name="tornado88FollowUpAfterUpgradeIsSilentThenCatastrophicRings" classname="com.william.radar.nativeapp.V042Test" time="0.001"/>
+  <testcase name="upgradeCancelsOlderNotification" classname="com.william.radar.nativeapp.V042Test" time="0.0"/>
+  <testcase name="afterTwoMissesStillInForceSilentRepost" classname="com.william.radar.nativeapp.V042Test" time="0.0"/>
+  <testcase name="pointUrlMatchesOfficialParams" classname="com.william.radar.nativeapp.V042Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

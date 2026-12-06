@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V072AndroidTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:32.480Z" hostname="grok-bot-vm-414098929" time="1.136">
+  <properties/>
+  <testcase name="cardShowsSunThenMoonAndStaysCompact" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.324"/>
+  <testcase name="windySliderSameWidthInsideOutside448Font13" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.104"/>
+  <testcase name="windyNoteWholeWhileDragging360Font10" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.086"/>
+  <testcase name="windyNoteWholeWhileDragging360Font13" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.084"/>
+  <testcase name="bottomBarNeverClipsOnNarrowPhoneWithLargeText" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.148"/>
+  <testcase name="bottomBarKeepsWeightsOnPixel" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.103"/>
+  <testcase name="windyNoteWholeWhileDragging448Font13" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.088"/>
+  <testcase name="windySliderSameWidthInsideOutside360Font13" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.081"/>
+  <testcase name="windySliderWidthNeverChanges" classname="com.william.radar.nativeapp.V072AndroidTest" time="0.111"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

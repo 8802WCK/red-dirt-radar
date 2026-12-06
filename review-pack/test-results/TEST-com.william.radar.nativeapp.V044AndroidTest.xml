@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V044AndroidTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:27.245Z" hostname="grok-bot-vm-414098929" time="7.922">
+  <properties/>
+  <testcase name="prefsDefaults" classname="com.william.radar.nativeapp.V044AndroidTest" time="2.882"/>
+  <testcase name="startForegroundFailureIsRecordedNotACrash" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.034"/>
+  <testcase name="oldTornadoChannelRetiredOnlyWhenNothingShowsOnIt" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.031"/>
+  <testcase name="tornadoChannelIsANewAlarmChannel" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.014"/>
+  <testcase name="meterStartsWhenViewModelIsCreated" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.086"/>
+  <testcase name="crossfadeOnByDefaultOnceThenUserChoiceKept" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.018"/>
+  <testcase name="callerSideStartFailureIsRecorded" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.02"/>
+  <testcase name="dndButtonOpensTheNewChannel" classname="com.william.radar.nativeapp.V044AndroidTest" time="0.015"/>
+  <testcase name="publishesStepWithFramesNoFalseGaps" classname="com.william.radar.nativeapp.V044AndroidTest" time="4.718"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

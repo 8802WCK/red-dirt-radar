@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0362Test" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:31:28.617Z" hostname="grok-bot-vm-414098929" time="14.46">
+  <properties/>
+  <testcase name="loopAt0646IsWilliamsFromRealFiles" classname="com.william.radar.nativeapp.V0362Test" time="3.886"/>
+  <testcase name="rangeAnswerMustStartAtFrom" classname="com.william.radar.nativeapp.V0362Test" time="0.003"/>
+  <testcase name="rolledOverFileKeepsGrowingUntilComplete" classname="com.william.radar.nativeapp.V0362Test" time="4.436"/>
+  <testcase name="compositeRefreshKeepsLoadedLayers" classname="com.william.radar.nativeapp.V0362Test" time="0.003"/>
+  <testcase name="partialSweepIsNeverAFrame" classname="com.william.radar.nativeapp.V0362Test" time="1.393"/>
+  <testcase name="versionIs0362" classname="com.william.radar.nativeapp.V0362Test" time="0.002"/>
+  <testcase name="holeRetryReallyFetches" classname="com.william.radar.nativeapp.V0362Test" time="4.737"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

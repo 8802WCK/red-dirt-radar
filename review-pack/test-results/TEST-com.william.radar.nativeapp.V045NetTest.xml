@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V045NetTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:36:40.325Z" hostname="grok-bot-vm-414098929" time="0.058">
+  <properties/>
+  <testcase name="budgetCapsPerMinuteHourDayAndBytes" classname="com.william.radar.nativeapp.V045NetTest" time="0.004"/>
+  <testcase name="fetcherRejectsWrongBytes" classname="com.william.radar.nativeapp.V045NetTest" time="0.005"/>
+  <testcase name="budgetBacksOffAfterFailuresButNotAfter404" classname="com.william.radar.nativeapp.V045NetTest" time="0.002"/>
+  <testcase name="offMeansZeroRequests" classname="com.william.radar.nativeapp.V045NetTest" time="0.003"/>
+  <testcase name="parsesRealHrrrAndGfsInventories" classname="com.william.radar.nativeapp.V045NetTest" time="0.002"/>
+  <testcase name="latestRunFallsBackWhenNewestIsNotPublished" classname="com.william.radar.nativeapp.V045NetTest" time="0.002"/>
+  <testcase name="noaaFileNames" classname="com.william.radar.nativeapp.V045NetTest" time="0.001"/>
+  <testcase name="spansMergeOnlyAdjacentOrWithinGap" classname="com.william.radar.nativeapp.V045NetTest" time="0.001"/>
+  <testcase name="budgetIsSingleFlightAndOffSwitchWinsMidway" classname="com.william.radar.nativeapp.V045NetTest" time="0.034"/>
+  <testcase name="fetcherGetsExactlyTheWantedMessages" classname="com.william.radar.nativeapp.V045NetTest" time="0.003"/>
+  <testcase name="subMessagesShareTheirRangeAndBadLinesAreSkipped" classname="com.william.radar.nativeapp.V045NetTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

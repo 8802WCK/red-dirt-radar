@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V041Test" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:25.244Z" hostname="grok-bot-vm-414098929" time="0.133">
+  <properties/>
+  <testcase name="threatTagsRoundTripInSeen" classname="com.william.radar.nativeapp.V041Test" time="0.001"/>
+  <testcase name="parseFeatureCollectionEmptyIsEmptyNotFailed" classname="com.william.radar.nativeapp.V041Test" time="0.003"/>
+  <testcase name="zoneOnlyTornadoWatchStartsStormModeWithoutNotification" classname="com.william.radar.nativeapp.V041Test" time="0.001"/>
+  <testcase name="twoMissesThenCancelButSeenKept24h" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="twoOfficesSameNumberBothRingLoud" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="considerableToCatastrophicRingsLoudAgainSameId" classname="com.william.radar.nativeapp.V041Test" time="0.001"/>
+  <testcase name="pollIsSingleFlight" classname="com.william.radar.nativeapp.V041Test" time="0.125"/>
+  <testcase name="versionIs041" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="radarIndicatedToObservedRingsLoudAgain" classname="com.william.radar.nativeapp.V041Test" time="0.001"/>
+  <testcase name="fixAgeThirtyMinutes" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="vtecKeyStillOfficeLessForWatchDissolve" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="emptyPollThenSameAlertDoesNotRering" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="pointUrlFormatAndMaxPoints" classname="com.william.radar.nativeapp.V041Test" time="0.001"/>
+  <testcase name="zoneOnlyTornadoWarningNotifiesAndStartsStormMode" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="failedPollKeepsNotificationsAndSeen" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <testcase name="endedOrExpiredCancelsImmediately" classname="com.william.radar.nativeapp.V041Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

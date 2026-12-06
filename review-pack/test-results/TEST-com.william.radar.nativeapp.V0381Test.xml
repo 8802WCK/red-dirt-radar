@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0381Test" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:33:51.215Z" hostname="grok-bot-vm-414098929" time="0.073">
+  <properties/>
+  <testcase name="threeChunkFailsFallBackToArchive" classname="com.william.radar.nativeapp.V0381Test" time="0.042"/>
+  <testcase name="offWhileLoopingHides" classname="com.william.radar.nativeapp.V0381Test" time="0.001"/>
+  <testcase name="nexradStickinessWhileHealthy" classname="com.william.radar.nativeapp.V0381Test" time="0.01"/>
+  <testcase name="pickEvenRetryOnlyK0" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="probeFetchesChunkAndResetsArchiveSinceOnFail" classname="com.william.radar.nativeapp.V0381Test" time="0.01"/>
+  <testcase name="noDoubleDrawDuringLoopSteps" classname="com.william.radar.nativeapp.V0381Test" time="0.001"/>
+  <testcase name="empty404BackoffLogShowsDelayUsed" classname="com.william.radar.nativeapp.V0381Test" time="0.006"/>
+  <testcase name="tickRemovesOrphans" classname="com.william.radar.nativeapp.V0381Test" time="0.001"/>
+  <testcase name="versionIs0381" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="compAheadRuleGone" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="playDwellUsesCurrentFrameFirst" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="gateOnlyWhenCold" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="hideClearsDeferredAndGate" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <testcase name="gateSkippedWhileLooping" classname="com.william.radar.nativeapp.V0381Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

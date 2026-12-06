@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V045MapSeamTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:36:40.296Z" hostname="grok-bot-vm-414098929" time="0.027">
+  <properties/>
+  <testcase name="destroyDropsThePortAndIgnoresLateCalls" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.016"/>
+  <testcase name="seamApiHasNoMapLibreTypes" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.009"/>
+  <testcase name="startRunsOnceAndPortArrivesWithGateMirror" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.0"/>
+  <testcase name="compositeSyncUsesThePort" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.001"/>
+  <testcase name="uploadLoopAndShowL2GoThroughThePort" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.001"/>
+  <testcase name="trimLevelsThatFreeTheMap" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.0"/>
+  <testcase name="lifecycleForwardingAndRefreshOnReturn" classname="com.william.radar.nativeapp.V045MapSeamTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

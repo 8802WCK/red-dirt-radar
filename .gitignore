@@ -1,0 +1,43 @@
+# Android / Gradle
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Keystore / signing (never commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+key.properties
+
+# Logs, env, caches, archives
+*.log
+.env
+.env.*
+.DS_Store
+node_modules/
+bak-*/
+*.zip

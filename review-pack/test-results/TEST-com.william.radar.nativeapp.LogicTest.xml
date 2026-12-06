@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.LogicTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:29:24.974Z" hostname="grok-bot-vm-414098929" time="0.008">
+  <properties/>
+  <testcase name="nearestGrandJunctionIsGJX" classname="com.william.radar.nativeapp.LogicTest" time="0.002"/>
+  <testcase name="ctFormat" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="tdwrOkc" classname="com.william.radar.nativeapp.LogicTest" time="0.001"/>
+  <testcase name="nearestDenverIsFTG" classname="com.william.radar.nativeapp.LogicTest" time="0.001"/>
+  <testcase name="colors" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="ageText" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="parsesMeta" classname="com.william.radar.nativeapp.LogicTest" time="0.001"/>
+  <testcase name="alertAreaIncludesNeighbors" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="parsesAllSites" classname="com.william.radar.nativeapp.LogicTest" time="0.001"/>
+  <testcase name="nearestPuebloIsPUX" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="nearestYukonIsTLX" classname="com.william.radar.nativeapp.LogicTest" time="0.0"/>
+  <testcase name="compositeUrls" classname="com.william.radar.nativeapp.LogicTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V045GribTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:36:39.861Z" hostname="grok-bot-vm-414098929" time="0.432">
+  <properties/>
+  <testcase name="malformedAndUnsupportedFailLoudly" classname="com.william.radar.nativeapp.V045GribTest" time="0.004"/>
+  <testcase name="simplePackingLatLonNorthToSouth" classname="com.william.radar.nativeapp.V045GribTest" time="0.001"/>
+  <testcase name="realHrrrAndGfsFieldsMatchEcCodes" classname="com.william.radar.nativeapp.V045GribTest" time="0.416"/>
+  <testcase name="complexPackingEveryOrderAndMissingMode" classname="com.william.radar.nativeapp.V045GribTest" time="0.009"/>
+  <testcase name="simplePackingConstantFieldAndSouthToNorthScan" classname="com.william.radar.nativeapp.V045GribTest" time="0.0"/>
+  <testcase name="bitmapPutsNaNWhereOff" classname="com.william.radar.nativeapp.V045GribTest" time="0.001"/>
+  <testcase name="complexPackingWithBitmapAndNegativeDifferences" classname="com.william.radar.nativeapp.V045GribTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

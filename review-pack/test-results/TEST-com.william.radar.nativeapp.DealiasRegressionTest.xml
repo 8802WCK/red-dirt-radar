@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.DealiasRegressionTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:28:40.661Z" hostname="grok-bot-vm-414098929" time="10.052">
+  <properties/>
+  <testcase name="allArchiveCasesNoRegression" classname="com.william.radar.nativeapp.DealiasRegressionTest" time="9.506"/>
+  <testcase name="elReno2305NoDoubleShift" classname="com.william.radar.nativeapp.DealiasRegressionTest" time="0.546"/>
+  <system-out><![CDATA[REG 20130531_224223 jumps old 329 new 329 | >2Vn old 1 new 0 | min/max -97/105 kt
+REG 20130531_224659 jumps old 237 new 239 | >2Vn old 1 new 0 | min/max -102/102 kt
+REG 20130531_225137 jumps old 247 new 247 | >2Vn old 1 new 0 | min/max -98/106 kt
+REG 20130531_225611 jumps old 270 new 269 | >2Vn old 3 new 0 | min/max -95/90 kt
+REG 20130531_230048 jumps old 263 new 263 | >2Vn old 0 new 0 | min/max -83/84 kt
+REG 20130531_230523 jumps old 370 new 312 | >2Vn old 117 new 1 | min/max -111/107 kt
+REG 20130531_230957 jumps old 295 new 293 | >2Vn old 7 new 0 | min/max -89/106 kt
+REG 20130531_231434 jumps old 304 new 308 | >2Vn old 3 new 2 | min/max -121/108 kt
+REG 20130531_231911 jumps old 297 new 295 | >2Vn old 2 new 1 | min/max -80/117 kt
+REG 20130531_232345 jumps old 334 new 334 | >2Vn old 0 new 0 | min/max -102/107 kt
+REG 20130531_232823 jumps old 311 new 311 | >2Vn old 0 new 0 | min/max -77/101 kt
+REG 20130531_233259 jumps old 238 new 242 | >2Vn old 0 new 0 | min/max -88/89 kt
+REG 20130531_233734 jumps old 283 new 282 | >2Vn old 1 new 0 | min/max -104/109 kt
+REG 20130531_234209 jumps old 297 new 297 | >2Vn old 0 new 0 | min/max -82/95 kt
+REG 20130531_234645 jumps old 322 new 321 | >2Vn old 1 new 0 | min/max -86/98 kt
+REG 20130531_235120 jumps old 450 new 453 | >2Vn old 0 new 0 | min/max -98/102 kt
+REG 20130520_195941 jumps old 206 new 206 | >2Vn old 0 new 0 | min/max -88/81 kt
+REG 20130520_200356 jumps old 210 new 206 | >2Vn old 0 new 0 | min/max -90/99 kt
+REG 20130520_200811 jumps old 193 new 193 | >2Vn old 0 new 0 | min/max -87/89 kt
+REG 20130520_201229 jumps old 197 new 195 | >2Vn old 0 new 0 | min/max -88/81 kt
+REG 20130520_201643 jumps old 326 new 326 | >2Vn old 0 new 0 | min/max -94/82 kt
+REG 20130520_202058 jumps old 224 new 224 | >2Vn old 1 new 0 | min/max -97/87 kt
+REG 230523 |v|>2Vn old 117 new 1 | near-track(10 km) >2Vn 0, min/max -54/58 kt | max|v| 111 kt | jumps old 370 new 312
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V034Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:43.208Z" hostname="grok-bot-vm-414098929" time="4.026">
+  <properties/>
+  <testcase name="loadingAndWiring" classname="com.william.radar.nativeapp.V034Test" time="0.001"/>
+  <testcase name="stiDbzTable" classname="com.william.radar.nativeapp.V034Test" time="0.001"/>
+  <testcase name="beforeAfterMedia" classname="com.william.radar.nativeapp.V034Test" time="4.013"/>
+  <testcase name="geojsonMinimal" classname="com.william.radar.nativeapp.V034Test" time="0.003"/>
+  <testcase name="realSceneSmart" classname="com.william.radar.nativeapp.V034Test" time="0.006"/>
+  <testcase name="rankingAndCap" classname="com.william.radar.nativeapp.V034Test" time="0.002"/>
+  <system-out><![CDATA[TOKC 1:23 PM CT STI cells 15: L0=61@4.6 L1=57@4.9 X0=61@1.1 D1=55@6.3 B1=53@5.9 I1=49@7.4 M1=51@9.6 A1=63@4.9 O1=56@2.3 P1=49@1.6 Z0=47@1.9 N1=59@2.1 S0=46@2.4 Y0=38@3.3 Q1=47@1.0
+wrote /workspace/radar/l2-verify/v034/tokc_before_v033.png
+wrote /workspace/radar/l2-verify/v034/tokc_after_v034_smart.png
+wrote /workspace/radar/l2-verify/v034/ktlx_before_v033.png
+wrote /workspace/radar/l2-verify/v034/ktlx_after_v034_smart.png
+TOKC 1:23 PM CT: 15 cells, TVS 0, MD 0, Smart → X0 [61 dBZ, 12 mi from you]; L0 [61 dBZ, 20 mi from you]; O1 [56 dBZ, 18 mi from you]; N1 [59 dBZ, 21 mi from you]; A1 [63 dBZ]
+KTLX 1:15 PM CT: 19 cells, TVS 0, MD 0, Smart → K1 [58 dBZ, 11 mi from you]; X0 [63 dBZ, 17 mi from you]; B1 [62 dBZ, 24 mi from you]; O1 [65 dBZ]; P1 [59 dBZ]
+pick: [B, G, C, E, D]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V044Test" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:35.172Z" hostname="grok-bot-vm-414098929" time="124.548">
+  <properties/>
+  <testcase name="readoutShowsRawValueAndFiltered" classname="com.william.radar.nativeapp.V044Test" time="0.152"/>
+  <testcase name="velMaskBeforeDealiasAndOffSwitch" classname="com.william.radar.nativeapp.V044Test" time="0.38"/>
+  <testcase name="setupCardOnlyWhenSomethingIsLeft" classname="com.william.radar.nativeapp.V044Test" time="0.0"/>
+  <testcase name="netCountsBytes" classname="com.william.radar.nativeapp.V044Test" time="0.0"/>
+  <testcase name="tdwrLongKeepsVelAndSwFrames" classname="com.william.radar.nativeapp.V044Test" time="4.574"/>
+  <testcase name="gateTickOnlyWhenNeeded" classname="com.william.radar.nativeapp.V044Test" time="0.021"/>
+  <testcase name="compositeSetThenSync" classname="com.william.radar.nativeapp.V044Test" time="0.001"/>
+  <testcase name="ktlxSailsRendersAllProducts" classname="com.william.radar.nativeapp.V044Test" time="8.116"/>
+  <testcase name="velWithin2NyquistOnAllRealVolumes" classname="com.william.radar.nativeapp.V044Test" time="14.793"/>
+  <testcase name="tokcSpokeAndStubMasked" classname="com.william.radar.nativeapp.V044Test" time="0.529"/>
+  <testcase name="meterBaselineAtStart" classname="com.william.radar.nativeapp.V044Test" time="0.0"/>
+  <testcase name="realStormsUnchangedByMask" classname="com.william.radar.nativeapp.V044Test" time="90.261"/>
+  <testcase name="tokcRendersAllProductsLongAndAll" classname="com.william.radar.nativeapp.V044Test" time="4.857"/>
+  <testcase name="versionIs044OrLater" classname="com.william.radar.nativeapp.V044Test" time="0.0"/>
+  <testcase name="diagnosticLines" classname="com.william.radar.nativeapp.V044Test" time="0.007"/>
+  <testcase name="stormFirstPollWithin5s" classname="com.william.radar.nativeapp.V044Test" time="0.002"/>
+  <testcase name="cpuRendererIsTheOldPath" classname="com.william.radar.nativeapp.V044Test" time="0.851"/>
+  <testcase name="stormStartNoticeWheneverRecorded" classname="com.william.radar.nativeapp.V044Test" time="0.001"/>
+  <system-out><![CDATA[RENDER KTLX KTLX20240428_024012_V06 REF el1: drawn=79607 sampled=401 agree=401 values 5.0..54.0
+RENDER KTLX KTLX20240428_024012_V06 REF el5: drawn=80503 sampled=401 agree=401 values 5.0..53.0
+RENDER KTLX KTLX20240428_024012_V06 REF el11: drawn=81445 sampled=402 agree=402 values 5.0..59.0
+RENDER KTLX KTLX20240428_024012_V06 REF el17: drawn=81841 sampled=402 agree=402 values 5.0..55.0
+VEL KTLX KTLX20240428_024012_V06 el2 VEL: 385590 gates, worst |v|/Nyquist = 2.47, over 2 Vn: 15 (known 15)
+RENDER KTLX KTLX20240428_024012_V06 el2 VEL: drawn=61929 sampled=403 agree=403 values -93.30451..71.922226
+RENDER KTLX KTLX20240428_024012_V06 el2 SRV: drawn=61929 sampled=403 agree=403 values -102.05181..104.967575
+RENDER KTLX KTLX20240428_024012_V06 el2 SW: drawn=48203 sampled=402 agree=402 values 0.0..29.15766
+VEL KTLX KTLX20240428_024012_V06 el6 VEL: 388855 gates, worst |v|/Nyquist = 2.18, over 2 Vn: 10 (known 10)
+RENDER KTLX KTLX20240428_024012_V06 el6 VEL: drawn=62645 sampled=402 agree=402 values -82.613365..78.72568
+RENDER KTLX KTLX20240428_024012_V06 el6 SRV: drawn=62645 sampled=402 agree=402 values -92.33259..103.99565
+RENDER KTLX KTLX20240428_024012_V06 el6 SW: drawn=48928 sampled=402 agree=402 values 0.0..27.213816
+VEL KTLX KTLX20240428_024012_V06 el12 VEL: 388323 gates, worst |v|/Nyquist = 2.32, over 2 Vn: 11 (known 11)
+RENDER KTLX KTLX20240428_024012_V06 el12 VEL: drawn=62882 sampled=401 agree=401 values -77.75376..86.50105
+RENDER KTLX KTLX20240428_024012_V06 el12 SRV: drawn=62882 sampled=401 agree=401 values -91.360664..119.5464
+RENDER KTLX KTLX20240428_024012_V06 el12 SW: drawn=49044 sampled=402 agree=402 values 0.0..24.29805
+VEL KTLX KTLX20240428_024012_V06 el18 VEL: 389958 gates, worst |v|/Nyquist = 2.13, over 2 Vn: 4 (known 4)
+RENDER KTLX KTLX20240428_024012_V06 el18 VEL: drawn=63261 sampled=401 agree=401 values -86.50105..73.86607
+RENDER KTLX KTLX20240428_024012_V06 el18 SRV: drawn=63261 sampled=401 agree=401 values -116.63064..107.88334
+RENDER KTLX KTLX20240428_024012_V06 el18 SW: drawn=49130 sampled=403 agree=403 values 0.0..24.29805
+RENDER KTLX KTLX20261101_193422_V06 REF el1: drawn=13964 sampled=411 agree=411 values 5.0..23.0
+VEL KTLX KTLX20261101_193422_V06 el2 VEL: 242766 gates, worst |v|/Nyquist = 1.30, over 2 Vn: 0 (known 0)
+RENDER KTLX KTLX20261101_193422_V06 el2 VEL: drawn=19288 sampled=402 agree=402 values -46.652256..46.652256
+RENDER KTLX KTLX20261101_193422_V06 el2 SRV: drawn=19288 sampled=402 agree=402 values -73.86607..76.78184
+RENDER KTLX KTLX20261101_193422_V06 el2 SW: drawn=19058 sampled=406 agree=406 values 0.0..27.213816
+VEL KTLX20261101_193422_V06 el2: 242766 gates, worst |v|/Nyquist = 1.30, over 2 Vn: 0 (known 0)
+VEL KTLX20240428_024012_V06 el2: 385590 gates, worst |v|/Nyquist = 2.47, over 2 Vn: 15 (known 15)
+VEL KTLX20240428_024012_V06 el6: 388855 gates, worst |v|/Nyquist = 2.18, over 2 Vn: 10 (known 10)
+VEL KTLX20240428_024012_V06 el12: 388323 gates, worst |v|/Nyquist = 2.32, over 2 Vn: 11 (known 11)
+VEL KTLX20240428_024012_V06 el18: 389958 gates, worst |v|/Nyquist = 2.13, over 2 Vn: 4 (known 4)
+VEL KFDR20130531_231045_V06.gz el2: 165803 gates, worst |v|/Nyquist = 1.82, over 2 Vn: 0 (known 0)
+VEL KFDR20130531_231524_V06.gz el2: 164287 gates, worst |v|/Nyquist = 2.56, over 2 Vn: 160 (known 160)
+VEL KFDR20130531_232002_V06.gz el2: 163314 gates, worst |v|/Nyquist = 1.88, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_224223_V06.gz el2: 238482 gates, worst |v|/Nyquist = 1.91, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_224659_V06.gz el2: 240901 gates, worst |v|/Nyquist = 1.86, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_225137_V06.gz el2: 237867 gates, worst |v|/Nyquist = 1.93, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_225611_V06.gz el2: 237942 gates, worst |v|/Nyquist = 1.74, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_230048_V06.gz el2: 237974 gates, worst |v|/Nyquist = 1.54, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_230523_V06.gz el2: 239253 gates, worst |v|/Nyquist = 2.02, over 2 Vn: 1 (known 1)
+VEL KTLX20130531_230957_V06.gz el2: 237957 gates, worst |v|/Nyquist = 1.93, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_231434_V06.gz el2: 238192 gates, worst |v|/Nyquist = 2.21, over 2 Vn: 2 (known 2)
+VEL KTLX20130531_231911_V06.gz el2: 237394 gates, worst |v|/Nyquist = 2.14, over 2 Vn: 1 (known 1)
+VEL KTLX20130531_232345_V06.gz el2: 234041 gates, worst |v|/Nyquist = 1.95, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_232823_V06.gz el2: 230292 gates, worst |v|/Nyquist = 1.84, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_233259_V06.gz el2: 227004 gates, worst |v|/Nyquist = 1.63, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_233734_V06.gz el2: 224255 gates, worst |v|/Nyquist = 1.98, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_234209_V06.gz el2: 219319 gates, worst |v|/Nyquist = 1.74, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_234645_V06.gz el2: 213981 gates, worst |v|/Nyquist = 1.79, over 2 Vn: 0 (known 0)
+VEL KTLX20130531_235120_V06.gz el2: 210802 gates, worst |v|/Nyquist = 1.86, over 2 Vn: 0 (known 0)
+VEL TOKC_20261103_015207.bz2 el2: radar-unfolded (TDWR), 169416 gates passed through
+VEL TOKC_20261103_015207.bz2 el6: radar-unfolded (TDWR), 170256 gates passed through
+VEL TOKC_20261103_015207.bz2 el10: radar-unfolded (TDWR), 172513 gates passed through
+VEL TOKC_20261103_015207.bz2 el14: radar-unfolded (TDWR), 173217 gates passed through
+VEL TOKC_20261103_015207.bz2 el18: radar-unfolded (TDWR), 172957 gates passed through
+VEL TOKC_20261103_015207.bz2 el22: radar-unfolded (TDWR), 172449 gates passed through
+VEL TOKC_20261103_015807.bz2 el2: radar-unfolded (TDWR), 170471 gates passed through
+VEL TOKC_20261103_015807.bz2 el6: radar-unfolded (TDWR), 171427 gates passed through
+VEL TOKC_20261103_015807.bz2 el10: radar-unfolded (TDWR), 174017 gates passed through
+VEL TOKC_20261103_015807.bz2 el14: radar-unfolded (TDWR), 175065 gates passed through
+VEL TOKC_20261103_015807.bz2 el18: radar-unfolded (TDWR), 173698 gates passed through
+VEL TOKC_20261103_015807.bz2 el22: radar-unfolded (TDWR), 171591 gates passed through
+VEL TOKC_20261103_020407.bz2 el2: radar-unfolded (TDWR), 169770 gates passed through
+VEL TOKC_20261103_020407.bz2 el6: radar-unfolded (TDWR), 171049 gates passed through
+VEL TOKC_20261103_020407.bz2 el10: radar-unfolded (TDWR), 173489 gates passed through
+VEL TOKC_20261103_020407.bz2 el14: radar-unfolded (TDWR), 174793 gates passed through
+VEL TOKC_20261103_020407.bz2 el18: radar-unfolded (TDWR), 176356 gates passed through
+VEL TOKC_20261103_020407.bz2 el22: radar-unfolded (TDWR), 175827 gates passed through
+VEL TOKC_20261103_021007.bz2 el2: radar-unfolded (TDWR), 174131 gates passed through
+VEL TOKC_20261103_021007.bz2 el6: radar-unfolded (TDWR), 173830 gates passed through
+VEL TOKC_20261103_021007.bz2 el10: radar-unfolded (TDWR), 175483 gates passed through
+VEL TOKC_20261103_021007.bz2 el14: radar-unfolded (TDWR), 175465 gates passed through
+VEL TOKC_20261103_021007.bz2 el18: radar-unfolded (TDWR), 174985 gates passed through
+VEL TOKC_20261103_021007.bz2 el22: radar-unfolded (TDWR), 174161 gates passed through
+VEL TOKC_20261103_021607.bz2 el2: radar-unfolded (TDWR), 171922 gates passed through
+VEL TOKC_20261103_021607.bz2 el6: radar-unfolded (TDWR), 172472 gates passed through
+VEL TOKC_20261103_021607.bz2 el10: radar-unfolded (TDWR), 174401 gates passed through
+VEL TOKC_20261103_021607.bz2 el14: radar-unfolded (TDWR), 175194 gates passed through
+VEL TOKC_20261103_021607.bz2 el18: radar-unfolded (TDWR), 175575 gates passed through
+VEL TOKC_20261103_021607.bz2 el22: radar-unfolded (TDWR), 175879 gates passed through
+VEL TOKC_20261103_022206.bz2 el2: radar-unfolded (TDWR), 174432 gates passed through
+VEL TOKC_20261103_022206.bz2 el6: radar-unfolded (TDWR), 175137 gates passed through
+VEL TOKC_20261103_022206.bz2 el10: radar-unfolded (TDWR), 177953 gates passed through
+VEL TOKC_20261103_022206.bz2 el14: radar-unfolded (TDWR), 178814 gates passed through
+VEL TOKC_20261103_022206.bz2 el18: radar-unfolded (TDWR), 178711 gates passed through
+VEL TOKC_20261103_022206.bz2 el22: radar-unfolded (TDWR), 177718 gates passed through
+VEL TOKC_20261103_022806.bz2 el2: radar-unfolded (TDWR), 175863 gates passed through
+VEL TOKC_20261103_022806.bz2 el6: radar-unfolded (TDWR), 175828 gates passed through
+VEL TOKC_20261103_022806.bz2 el10: radar-unfolded (TDWR), 176635 gates passed through
+VEL TOKC_20261103_022806.bz2 el14: radar-unfolded (TDWR), 176757 gates passed through
+VEL TOKC_20261103_022806.bz2 el18: radar-unfolded (TDWR), 178737 gates passed through
+VEL TOKC_20261103_022806.bz2 el22: radar-unfolded (TDWR), 176460 gates passed through
+VEL TOKC_20261103_023406.bz2 el2: radar-unfolded (TDWR), 176221 gates passed through
+VEL TOKC_20261103_023406.bz2 el6: radar-unfolded (TDWR), 176574 gates passed through
+VEL TOKC_20261103_023406.bz2 el10: radar-unfolded (TDWR), 178517 gates passed through
+VEL TOKC_20261103_023406.bz2 el14: radar-unfolded (TDWR), 179038 gates passed through
+VEL TOKC_20261103_023406.bz2 el18: radar-unfolded (TDWR), 180491 gates passed through
+VEL TOKC_20261103_023406.bz2 el22: radar-unfolded (TDWR), 178418 gates passed through
+VEL TOKC_20261103_024006.bz2 el2: radar-unfolded (TDWR), 178238 gates passed through
+VEL TOKC_20261103_024006.bz2 el6: radar-unfolded (TDWR), 178647 gates passed through
+VEL TOKC_20261103_024006.bz2 el10: radar-unfolded (TDWR), 179936 gates passed through
+VEL TOKC_20261103_024006.bz2 el14: radar-unfolded (TDWR), 179856 gates passed through
+VEL TOKC_20261103_024006.bz2 el18: radar-unfolded (TDWR), 180978 gates passed through
+VEL TOKC_20261103_024006.bz2 el22: radar-unfolded (TDWR), 178332 gates passed through
+VEL TOKC_20261103_024606.bz2 el2: radar-unfolded (TDWR), 176852 gates passed through
+VEL TOKC_20261103_024606.bz2 el6: radar-unfolded (TDWR), 176898 gates passed through
+VEL TOKC_20261103_024606.bz2 el10: radar-unfolded (TDWR), 177497 gates passed through
+VEL TOKC_20261103_024606.bz2 el14: radar-unfolded (TDWR), 176888 gates passed through
+VEL TOKC_20261103_024606.bz2 el18: radar-unfolded (TDWR), 179075 gates passed through
+VEL TOKC_20261103_024606.bz2 el22: radar-unfolded (TDWR), 176603 gates passed through
+VEL TOKC_20261103_025206.bz2 el2: radar-unfolded (TDWR), 176382 gates passed through
+VEL TOKC_20261103_025206.bz2 el6: radar-unfolded (TDWR), 177130 gates passed through
+VEL TOKC_20261103_025206.bz2 el10: radar-unfolded (TDWR), 177465 gates passed through
+VEL TOKC_20261103_025206.bz2 el14: radar-unfolded (TDWR), 178007 gates passed through
+VEL TOKC_20261103_025206.bz2 el18: radar-unfolded (TDWR), 179905 gates passed through
+VEL TOKC_20261103_025206.bz2 el22: radar-unfolded (TDWR), 178512 gates passed through
+P0-2: 90 VEL sweeps, 17595916 gates; known misfold gates 204
+TOKC l2/tokc-spike/TOKC_20261112_031139.bz2 az 301.24512: visible ≥30 km 902 → 1 (other radials: p95 7, max 18) masked 1148
+TOKC l2/tokc-spike/TOKC_20261112_031139.bz2 az 302.2119: visible ≥30 km 1144 → 1 (other radials: p95 7, max 18) masked 1237
+RENDER TOKC spike l2/tokc-spike/TOKC_20261112_031139.bz2 after: drawn=190 sampled=190 agree=190 values 5.0..19.5
+TOKC l2/tokc-spike/TOKC_20261112_030539.bz2 az 301.24512: visible ≥30 km 1031 → 3 (other radials: p95 9, max 26) masked 1180
+TOKC l2/tokc-spike/TOKC_20261112_030539.bz2 az 302.2119: visible ≥30 km 1213 → 7 (other radials: p95 9, max 26) masked 1264
+RENDER TOKC spike l2/tokc-spike/TOKC_20261112_030539.bz2 after: drawn=227 sampled=227 agree=227 values 5.0..28.0
+MASK real storms: 305 cuts, 62035487 filled gates, 0 masked
+RENDER TOKC Long REF TOKC_20261103_020407.bz2 el1: drawn=28499 sampled=402 agree=402 values 5.0..46.0
+RENDER TOKC Long REF TOKC_20261103_023406.bz2 el1: drawn=28535 sampled=402 agree=402 values 5.0..46.0
+RENDER TOKC Long REF TOKC_20261103_025206.bz2 el22: drawn=7618 sampled=401 agree=401 values 5.0..47.5
+VEL TOKC Long VEL TOKC_20261103_021607.bz2 el14: radar-unfolded (TDWR), 175194 gates passed through
+RENDER TOKC Long VEL TOKC_20261103_021607.bz2 el14: drawn=12508 sampled=404 agree=404 values -48.5961..57.343395
+VEL TOKC Long VEL TOKC_20261103_023406.bz2 el22: radar-unfolded (TDWR), 178418 gates passed through
+RENDER TOKC Long VEL TOKC_20261103_023406.bz2 el22: drawn=12968 sampled=406 agree=406 values -42.76457..59.28724
+VEL TOKC Long VEL TOKC_20261103_025206.bz2 el22: radar-unfolded (TDWR), 178512 gates passed through
+RENDER TOKC Long VEL TOKC_20261103_025206.bz2 el22: drawn=13509 sampled=410 agree=410 values -60.259163..50.539944
+RENDER TOKC Long SRV TOKC_20261103_021607.bz2 el14: drawn=12508 sampled=404 agree=404 values -42.76457..92.33259
+RENDER TOKC Long SRV TOKC_20261103_023406.bz2 el22: drawn=12968 sampled=406 agree=406 values -50.539944..88.4449
+RENDER TOKC Long SRV TOKC_20261103_025206.bz2 el22: drawn=13509 sampled=410 agree=410 values -80.669525..83.58529
+RENDER TOKC Long SW TOKC_20261103_021607.bz2 el14: drawn=12306 sampled=411 agree=411 values 0.0..9.71922
+RENDER TOKC Long SW TOKC_20261103_023406.bz2 el22: drawn=12800 sampled=400 agree=400 values 0.0..8.747298
+RENDER TOKC Long SW TOKC_20261103_025206.bz2 el22: drawn=13147 sampled=411 agree=411 values 0.0..8.747298
+RENDER TOKC All REF TOKC_20261103_021607.bz2 el14: drawn=8469 sampled=404 agree=404 values 5.0..48.0
+RENDER TOKC All REF TOKC_20261103_023406.bz2 el22: drawn=7592 sampled=422 agree=422 values 5.0..46.5
+RENDER TOKC All REF TOKC_20261103_025206.bz2 el22: drawn=7618 sampled=401 agree=401 values 5.0..47.5
+VEL TOKC All VEL TOKC_20261103_021607.bz2 el14: radar-unfolded (TDWR), 175194 gates passed through
+RENDER TOKC All VEL TOKC_20261103_021607.bz2 el14: drawn=12508 sampled=404 agree=404 values -48.5961..57.343395
+VEL TOKC All VEL TOKC_20261103_023406.bz2 el22: radar-unfolded (TDWR), 178418 gates passed through
+RENDER TOKC All VEL TOKC_20261103_023406.bz2 el22: drawn=12968 sampled=406 agree=406 values -42.76457..59.28724
+VEL TOKC All VEL TOKC_20261103_025206.bz2 el22: radar-unfolded (TDWR), 178512 gates passed through
+RENDER TOKC All VEL TOKC_20261103_025206.bz2 el22: drawn=13509 sampled=410 agree=410 values -60.259163..50.539944
+RENDER TOKC All SRV TOKC_20261103_021607.bz2 el14: drawn=12508 sampled=404 agree=404 values -42.76457..92.33259
+RENDER TOKC All SRV TOKC_20261103_023406.bz2 el22: drawn=12968 sampled=406 agree=406 values -50.539944..88.4449
+RENDER TOKC All SRV TOKC_20261103_025206.bz2 el22: drawn=13509 sampled=410 agree=410 values -80.669525..83.58529
+RENDER TOKC All SW TOKC_20261103_021607.bz2 el14: drawn=12306 sampled=411 agree=411 values 0.0..9.71922
+RENDER TOKC All SW TOKC_20261103_023406.bz2 el22: drawn=12800 sampled=400 agree=400 values 0.0..8.747298
+RENDER TOKC All SW TOKC_20261103_025206.bz2 el22: drawn=13147 sampled=411 agree=411 values 0.0..8.747298
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

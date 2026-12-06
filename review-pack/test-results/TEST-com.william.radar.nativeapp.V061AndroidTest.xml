@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V061AndroidTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:14.694Z" hostname="grok-bot-vm-414098929" time="2.477">
+  <properties/>
+  <testcase name="arrowsFollowTheCameraFromTheCachedGrids" classname="com.william.radar.nativeapp.V061AndroidTest" time="0.215"/>
+  <testcase name="cameraRebuildKeepsTheSameFieldImage" classname="com.william.radar.nativeapp.V061AndroidTest" time="0.229"/>
+  <testcase name="readoutSampledFromEachFrameCarriesThatFramesTime" classname="com.william.radar.nativeapp.V061AndroidTest" time="2.029"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

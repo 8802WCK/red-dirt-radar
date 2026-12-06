@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0363Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:31:43.081Z" hostname="grok-bot-vm-414098929" time="0.01">
+  <properties/>
+  <testcase name="gapOrStepChangeIsLogged" classname="com.william.radar.nativeapp.V0363Test" time="0.003"/>
+  <testcase name="newestCompositeFallback" classname="com.william.radar.nativeapp.V0363Test" time="0.001"/>
+  <testcase name="versionIs0363" classname="com.william.radar.nativeapp.V0363Test" time="0.0"/>
+  <testcase name="preloadingLayersAtMostOnePerL2Frame" classname="com.william.radar.nativeapp.V0363Test" time="0.003"/>
+  <testcase name="noNewestFlashWhileLooping" classname="com.william.radar.nativeapp.V0363Test" time="0.001"/>
+  <testcase name="marksUseTheStepOfTheFramesShown" classname="com.william.radar.nativeapp.V0363Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

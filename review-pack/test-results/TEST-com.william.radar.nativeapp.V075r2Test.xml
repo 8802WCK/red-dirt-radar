@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V075r2Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:32.367Z" hostname="grok-bot-vm-414098929" time="12.79">
+  <properties/>
+  <testcase name="playerParksWithoutResettingTheIndex" classname="com.william.radar.nativeapp.V075r2Test" time="0.015"/>
+  <testcase name="togglingClearAirOnVelDoesNotRerender" classname="com.william.radar.nativeapp.V075r2Test" time="1.923"/>
+  <testcase name="prependWhilePlayingDoesNotJumpBackwardWithoutATick" classname="com.william.radar.nativeapp.V075r2Test" time="0.017"/>
+  <testcase name="togglingClearAirRerendersDetailAndArchiveFrames" classname="com.william.radar.nativeapp.V075r2Test" time="10.832"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

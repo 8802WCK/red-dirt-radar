@@ -1,0 +1,2177 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0036c8d050b9698b7d0118770b0be224de604185.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -100,
+                            35.58
+                        ],
+                        [
+                            -99.73,
+                            35.87
+                        ],
+                        [
+                            -99.71,
+                            35.86
+                        ],
+                        [
+                            -99.66,
+                            35.85
+                        ],
+                        [
+                            -99.64,
+                            35.84
+                        ],
+                        [
+                            -99.62,
+                            35.84
+                        ],
+                        [
+                            -99.6,
+                            35.86
+                        ],
+                        [
+                            -99.56,
+                            35.86
+                        ],
+                        [
+                            -99.55,
+                            35.9
+                        ],
+                        [
+                            -99.53,
+                            35.91
+                        ],
+                        [
+                            -99.56,
+                            35.53
+                        ],
+                        [
+                            -100,
+                            35.33
+                        ],
+                        [
+                            -100,
+                            35.58
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0036c8d050b9698b7d0118770b0be224de604185.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.0036c8d050b9698b7d0118770b0be224de604185.001.1",
+                "areaDesc": "Roger Mills; Beckham",
+                "geocode": {
+                    "SAME": [
+                        "040129",
+                        "040009"
+                    ],
+                    "UGC": [
+                        "OKZ014",
+                        "OKZ021"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ014",
+                    "https://api.weather.gov/zones/forecast/OKZ021"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:33:00-06:00",
+                "effective": "2026-11-02T13:33:00-06:00",
+                "onset": "2026-11-02T13:33:00-06:00",
+                "expires": "2026-11-02T14:00:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:33PM CST by NWS Norman OK",
+                "description": "At 132 PM CST, Doppler radar was tracking strong thunderstorms along\na line extending from 3 miles southwest of Roll to 5 miles southwest\nof Sweetwater. Movement was northeast at 40 mph.\n\nHAZARD...Wind gusts up to 50 mph and nickel size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects. Minor damage to outdoor objects is\npossible.\n\nLocations impacted include...\nCheyenne, Reydon, Sweetwater, Strong City, Roll, and Dempsey.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.\n\nThese storms may intensify, so be certain to monitor NOAA Weather\nRadio, local radio stations or available television stations for\nadditional information and possible warnings from the National\nWeather Service.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021933"
+                    ],
+                    "NWSheadline": [
+                        "Strong thunderstorms will impact portions of western Roger Mills and northwestern Beckham Counties through 200 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:32:00-00:00...storm...233DEG...36KT...35.75,-99.75 35.37,-99.98"
+                    ],
+                    "maxWindGust": [
+                        "50 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.88"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8789b2a0b434d94060d69604b4510976ecbe82d8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -96.92,
+                            36.29
+                        ],
+                        [
+                            -96.92,
+                            36.25
+                        ],
+                        [
+                            -96.85,
+                            36.25
+                        ],
+                        [
+                            -96.82,
+                            36.23
+                        ],
+                        [
+                            -96.82,
+                            36.16
+                        ],
+                        [
+                            -96.69,
+                            36.16
+                        ],
+                        [
+                            -96.93,
+                            35.87
+                        ],
+                        [
+                            -97.25,
+                            36.06
+                        ],
+                        [
+                            -97.03,
+                            36.33
+                        ],
+                        [
+                            -97.01,
+                            36.33
+                        ],
+                        [
+                            -96.92,
+                            36.29
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8789b2a0b434d94060d69604b4510976ecbe82d8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.8789b2a0b434d94060d69604b4510976ecbe82d8.001.1",
+                "areaDesc": "Noble; Payne; Lincoln",
+                "geocode": {
+                    "SAME": [
+                        "040103",
+                        "040119",
+                        "040081"
+                    ],
+                    "UGC": [
+                        "OKZ013",
+                        "OKZ020",
+                        "OKZ026"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ013",
+                    "https://api.weather.gov/zones/forecast/OKZ020",
+                    "https://api.weather.gov/zones/forecast/OKZ026"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:31:00-06:00",
+                "effective": "2026-11-02T13:31:00-06:00",
+                "onset": "2026-11-02T13:31:00-06:00",
+                "expires": "2026-11-02T14:00:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:31PM CST by NWS Norman OK",
+                "description": "At 131 PM CST, Doppler radar was tracking a strong thunderstorm 7\nmiles northeast of Coyle, moving northeast at 40 mph.\n\nHAZARD...Penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nStillwater, Perkins, Morrison, Glencoe, Tryon, Ripley, Quay, Lake\nCarl Blackwell, and Ingalls.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021931"
+                    ],
+                    "NWSheadline": [
+                        "A strong thunderstorm will impact portions of north central Lincoln, southeastern Noble and Payne Counties through 200 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:31:00-00:00...storm...242DEG...36KT...36.04,-97.16"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.75"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32e89039f09ecf0b800749238a1822bdc7e13b49.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.54,
+                            35.14
+                        ],
+                        [
+                            -97.64,
+                            35.22
+                        ],
+                        [
+                            -97.46,
+                            35.47
+                        ],
+                        [
+                            -97.15,
+                            35.45
+                        ],
+                        [
+                            -97.15,
+                            35.26
+                        ],
+                        [
+                            -97.54,
+                            35.14
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32e89039f09ecf0b800749238a1822bdc7e13b49.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.32e89039f09ecf0b800749238a1822bdc7e13b49.001.1",
+                "areaDesc": "Cleveland, OK; McClain, OK; Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040027",
+                        "040087",
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC027",
+                        "OKC087",
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC027",
+                    "https://api.weather.gov/zones/county/OKC087",
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:29:00-06:00",
+                "effective": "2026-11-02T13:29:00-06:00",
+                "onset": "2026-11-02T13:29:00-06:00",
+                "expires": "2026-11-02T14:15:00-06:00",
+                "ends": "2026-11-02T14:15:00-06:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Severe Thunderstorm Warning issued November 2 at 1:29PM CST until November 2 at 2:15PM CST by NWS Norman OK",
+                "description": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nSoutheastern Oklahoma County in central Oklahoma...\nNorthern Cleveland County in central Oklahoma...\nNorthwestern McClain County in central Oklahoma...\n\n* Until 215 PM CST.\n\n* At 129 PM CST, a severe thunderstorm was located over western\nNorman, or 5 miles northwest of Goldsby, moving northeast at 45\nmph.\n\nHAZARD...60 mph wind gusts and quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Hail damage to vehicles is expected. Expect wind damage\nto roofs, siding, and trees.\n\n* Locations impacted include...\nSoutheastern Oklahoma City, Norman, Moore, Midwest City, Del City,\nNewcastle, Choctaw, Goldsby, Valley Brook, Stella, Tinker Air Force\nBase, Stanley Draper Lake, Newalla, Lake Thunderbird, Smith\nVillage, and Little Axe.",
+                "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.\n\nA Tornado Watch remains in effect for the warned area.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVROUN"
+                    ],
+                    "WMOidentifier": [
+                        "WUUS54 KOUN 021929"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:29:00-00:00...storm...223DEG...38KT...35.22,-97.52"
+                    ],
+                    "windThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxWindGust": [
+                        "60 MPH"
+                    ],
+                    "hailThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxHailSize": [
+                        "1.00"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KOUN.SV.W.0981.261102T1929Z-261102T2015Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T14:15:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVR"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.343029e3786a450eb63314ca4a51d5720d433e7d.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.21,
+                            36.03
+                        ],
+                        [
+                            -96.89,
+                            35.89
+                        ],
+                        [
+                            -97.19,
+                            35.39
+                        ],
+                        [
+                            -97.53,
+                            35.41
+                        ],
+                        [
+                            -97.21,
+                            36.03
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.343029e3786a450eb63314ca4a51d5720d433e7d.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.343029e3786a450eb63314ca4a51d5720d433e7d.001.1",
+                "areaDesc": "Logan; Payne; Oklahoma; Lincoln",
+                "geocode": {
+                    "SAME": [
+                        "040083",
+                        "040119",
+                        "040109",
+                        "040081"
+                    ],
+                    "UGC": [
+                        "OKZ019",
+                        "OKZ020",
+                        "OKZ025",
+                        "OKZ026"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ019",
+                    "https://api.weather.gov/zones/forecast/OKZ020",
+                    "https://api.weather.gov/zones/forecast/OKZ025",
+                    "https://api.weather.gov/zones/forecast/OKZ026"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:27:00-06:00",
+                "effective": "2026-11-02T13:27:00-06:00",
+                "onset": "2026-11-02T13:27:00-06:00",
+                "expires": "2026-11-02T14:00:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:27PM CST by NWS Norman OK",
+                "description": "At 127 PM CST, Doppler radar was tracking strong thunderstorms along\na line extending from 4 miles southwest of Meridian to near Oklahoma\nCity. Movement was northeast at 40 mph.\n\nHAZARD...Penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nOklahoma City, eastern Edmond, Midwest City, Del City, Choctaw,\nHarrah, Spencer, Jones, Nicoma Park, Langston, Luther, Wellston,\nCarney, Tryon, Coyle, Arcadia, Warwick, Meridian, Fallis, and Tinker\nAir Force Base.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021927"
+                    ],
+                    "NWSheadline": [
+                        "Strong thunderstorms will impact portions of eastern Oklahoma, northwestern Lincoln, southeastern Logan and southwestern Payne Counties through 200 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:27:00-00:00...storm...230DEG...33KT...35.81,-97.32 35.41,-97.5"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.75"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bccb31da7cbddad9dd41db90c0dd558e4b17fae2.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bccb31da7cbddad9dd41db90c0dd558e4b17fae2.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.bccb31da7cbddad9dd41db90c0dd558e4b17fae2.001.1",
+                "areaDesc": "Alfalfa, OK; Beckham, OK; Blaine, OK; Caddo, OK; Canadian, OK; Carter, OK; Cleveland, OK; Comanche, OK; Cotton, OK; Custer, OK; Dewey, OK; Ellis, OK; Garfield, OK; Garvin, OK; Grady, OK; Grant, OK; Greer, OK; Harmon, OK; Jackson, OK; Jefferson, OK; Kay, OK; Kingfisher, OK; Kiowa, OK; Lincoln, OK; Logan, OK; Love, OK; McClain, OK; Major, OK; Murray, OK; Noble, OK; Oklahoma, OK; Payne, OK; Pottawatomie, OK; Roger Mills, OK; Stephens, OK; Tillman, OK; Washita, OK; Woods, OK; Woodward, OK; Archer, TX; Baylor, TX; Clay, TX; Foard, TX; Hardeman, TX; Knox, TX; Wichita, TX; Wilbarger, TX",
+                "geocode": {
+                    "SAME": [
+                        "040003",
+                        "040009",
+                        "040011",
+                        "040015",
+                        "040017",
+                        "040019",
+                        "040027",
+                        "040031",
+                        "040033",
+                        "040039",
+                        "040043",
+                        "040045",
+                        "040047",
+                        "040049",
+                        "040051",
+                        "040053",
+                        "040055",
+                        "040057",
+                        "040065",
+                        "040067",
+                        "040071",
+                        "040073",
+                        "040075",
+                        "040081",
+                        "040083",
+                        "040085",
+                        "040087",
+                        "040093",
+                        "040099",
+                        "040103",
+                        "040109",
+                        "040119",
+                        "040125",
+                        "040129",
+                        "040137",
+                        "040141",
+                        "040149",
+                        "040151",
+                        "040153",
+                        "048009",
+                        "048023",
+                        "048077",
+                        "048155",
+                        "048197",
+                        "048275",
+                        "048485",
+                        "048487"
+                    ],
+                    "UGC": [
+                        "OKC003",
+                        "OKC009",
+                        "OKC011",
+                        "OKC015",
+                        "OKC017",
+                        "OKC019",
+                        "OKC027",
+                        "OKC031",
+                        "OKC033",
+                        "OKC039",
+                        "OKC043",
+                        "OKC045",
+                        "OKC047",
+                        "OKC049",
+                        "OKC051",
+                        "OKC053",
+                        "OKC055",
+                        "OKC057",
+                        "OKC065",
+                        "OKC067",
+                        "OKC071",
+                        "OKC073",
+                        "OKC075",
+                        "OKC081",
+                        "OKC083",
+                        "OKC085",
+                        "OKC087",
+                        "OKC093",
+                        "OKC099",
+                        "OKC103",
+                        "OKC109",
+                        "OKC119",
+                        "OKC125",
+                        "OKC129",
+                        "OKC137",
+                        "OKC141",
+                        "OKC149",
+                        "OKC151",
+                        "OKC153",
+                        "TXC009",
+                        "TXC023",
+                        "TXC077",
+                        "TXC155",
+                        "TXC197",
+                        "TXC275",
+                        "TXC485",
+                        "TXC487"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC003",
+                    "https://api.weather.gov/zones/county/OKC009",
+                    "https://api.weather.gov/zones/county/OKC011",
+                    "https://api.weather.gov/zones/county/OKC015",
+                    "https://api.weather.gov/zones/county/OKC017",
+                    "https://api.weather.gov/zones/county/OKC019",
+                    "https://api.weather.gov/zones/county/OKC027",
+                    "https://api.weather.gov/zones/county/OKC031",
+                    "https://api.weather.gov/zones/county/OKC033",
+                    "https://api.weather.gov/zones/county/OKC039",
+                    "https://api.weather.gov/zones/county/OKC043",
+                    "https://api.weather.gov/zones/county/OKC045",
+                    "https://api.weather.gov/zones/county/OKC047",
+                    "https://api.weather.gov/zones/county/OKC049",
+                    "https://api.weather.gov/zones/county/OKC051",
+                    "https://api.weather.gov/zones/county/OKC053",
+                    "https://api.weather.gov/zones/county/OKC055",
+                    "https://api.weather.gov/zones/county/OKC057",
+                    "https://api.weather.gov/zones/county/OKC065",
+                    "https://api.weather.gov/zones/county/OKC067",
+                    "https://api.weather.gov/zones/county/OKC071",
+                    "https://api.weather.gov/zones/county/OKC073",
+                    "https://api.weather.gov/zones/county/OKC075",
+                    "https://api.weather.gov/zones/county/OKC081",
+                    "https://api.weather.gov/zones/county/OKC083",
+                    "https://api.weather.gov/zones/county/OKC085",
+                    "https://api.weather.gov/zones/county/OKC087",
+                    "https://api.weather.gov/zones/county/OKC093",
+                    "https://api.weather.gov/zones/county/OKC099",
+                    "https://api.weather.gov/zones/county/OKC103",
+                    "https://api.weather.gov/zones/county/OKC109",
+                    "https://api.weather.gov/zones/county/OKC119",
+                    "https://api.weather.gov/zones/county/OKC125",
+                    "https://api.weather.gov/zones/county/OKC129",
+                    "https://api.weather.gov/zones/county/OKC137",
+                    "https://api.weather.gov/zones/county/OKC141",
+                    "https://api.weather.gov/zones/county/OKC149",
+                    "https://api.weather.gov/zones/county/OKC151",
+                    "https://api.weather.gov/zones/county/OKC153",
+                    "https://api.weather.gov/zones/county/TXC009",
+                    "https://api.weather.gov/zones/county/TXC023",
+                    "https://api.weather.gov/zones/county/TXC077",
+                    "https://api.weather.gov/zones/county/TXC155",
+                    "https://api.weather.gov/zones/county/TXC197",
+                    "https://api.weather.gov/zones/county/TXC275",
+                    "https://api.weather.gov/zones/county/TXC485",
+                    "https://api.weather.gov/zones/county/TXC487"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:27:00-06:00",
+                "effective": "2026-11-02T13:27:00-06:00",
+                "onset": "2026-11-02T13:27:00-06:00",
+                "expires": "2026-11-02T22:00:00-06:00",
+                "ends": "2026-11-02T22:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Extreme",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Tornado Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Tornado Watch issued November 2 at 1:27PM CST until November 2 at 10:00PM CST by NWS Norman OK",
+                "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 701 IN\nEFFECT UNTIL 10 PM CST THIS EVENING FOR THE FOLLOWING AREAS\n\nIN OKLAHOMA THIS WATCH INCLUDES 39 COUNTIES\n\nIN CENTRAL OKLAHOMA\n\nCANADIAN              CLEVELAND             GRADY\nKINGFISHER            LINCOLN               LOGAN\nMCCLAIN               OKLAHOMA              PAYNE\nPOTTAWATOMIE\n\nIN NORTHERN OKLAHOMA\n\nGARFIELD              GRANT                 KAY\nNOBLE\n\nIN NORTHWEST OKLAHOMA\n\nALFALFA               BLAINE                DEWEY\nELLIS                 MAJOR                 WOODS\nWOODWARD\n\nIN SOUTHERN OKLAHOMA\n\nCARTER                GARVIN                JEFFERSON\nLOVE                  MURRAY                STEPHENS\n\nIN SOUTHWEST OKLAHOMA\n\nCADDO                 COMANCHE              COTTON\nGREER                 HARMON                JACKSON\nKIOWA                 TILLMAN\n\nIN WESTERN OKLAHOMA\n\nBECKHAM               CUSTER                ROGER MILLS\nWASHITA\n\nIN TEXAS THIS WATCH INCLUDES 8 COUNTIES\n\nIN NORTHERN TEXAS\n\nARCHER                BAYLOR                CLAY\nFOARD                 HARDEMAN              KNOX\nWICHITA               WILBARGER\n\nTHIS INCLUDES THE CITIES OF ALTUS, ALVA, ANADARKO, ARCHER CITY,\nARDMORE, ARNETT, BLACKWELL, BLANCHARD, BURNS FLAT, CARMEN,\nCHANDLER, CHEROKEE, CHEYENNE, CHICKASHA, CLINTON, CONCHO,\nCORDELL, CROWELL, DAVENPORT, DAVIS, DUNCAN, EL RENO, ELK CITY,\nENID, FAIRVIEW, FARGO, FREDERICK, GAGE, GEARY, GRANITE, GUTHRIE,\nHAMMON, HELENA, HENNESSEY, HENRIETTA, HINTON, HOBART, HOLLIDAY,\nHOLLIS, KINGFISHER, KNOX CITY, LAKESIDE CITY, LAMONT, LAWTON,\nLEEDEY, LINDSAY, MANGUM, MARIETTA, MEDFORD, MEEKER, MOORE,\nMUNDAY, MUSTANG, NEWCASTLE, NORMAN, OKARCHE, OKEENE,\nOKLAHOMA CITY, PAULS VALLEY, PERRY, PONCA CITY, POND CREEK,\nPRAGUE, PURCELL, QUANAH, RINGLING, RYAN, SAYRE, SCOTLAND,\nSEILING, SENTINEL, SEYMOUR, SHATTUCK, SHAWNEE, SHEPPARD AFB,\nSNYDER, STILLWATER, STROUD, SULPHUR, TALOGA, TEMPLE,\nTHACKERVILLE, TUTTLE, VERNON, VICI, WAKITA, WALTERS, WATONGA,\nWAURIKA, WEATHERFORD, WELLSTON, WICHITA FALLS, WOODWARD,\nWYNNEWOOD, AND YUKON.",
+                "instruction": null,
+                "response": "Monitor",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "WCNOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS64 KOUN 021927"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KOUN.TO.A.0701.261102T1927Z-261103T0400Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T22:00:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "TOA"
+                    ],
+                    "NationalWeatherService": [
+                        "TOA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.62,
+                            35.38
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.26,
+                            35.38
+                        ],
+                        [
+                            -97.62,
+                            35.38
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "areaDesc": "Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:59:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T13:04:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T13:20:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T13:26:00-06:00",
+                "effective": "2026-11-02T13:26:00-06:00",
+                "onset": "2026-11-02T13:26:00-06:00",
+                "expires": "2026-11-02T13:41:27-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Cancel",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Observed",
+                "urgency": "Past",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "The Severe Thunderstorm Warning has been cancelled.",
+                "description": "The Severe Thunderstorm Warning has been cancelled and is no longer in effect.",
+                "instruction": null,
+                "response": "AllClear",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021926"
+                    ],
+                    "NWSheadline": [
+                        "THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN OKLAHOMA COUNTY IS CANCELLED"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:25:00-00:00...storm...224DEG...43KT...35.57,-97.4"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CAN.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c97214818bf94b02b9759657b5f0888da100b7.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.6,
+                            35.09
+                        ],
+                        [
+                            -97.72,
+                            35.16
+                        ],
+                        [
+                            -97.42,
+                            35.55
+                        ],
+                        [
+                            -97.14,
+                            35.33
+                        ],
+                        [
+                            -97.14,
+                            35.31
+                        ],
+                        [
+                            -97.6,
+                            35.09
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c97214818bf94b02b9759657b5f0888da100b7.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.e0c97214818bf94b02b9759657b5f0888da100b7.001.1",
+                "areaDesc": "Oklahoma; Grady; McClain; Cleveland",
+                "geocode": {
+                    "SAME": [
+                        "040109",
+                        "040051",
+                        "040087",
+                        "040027"
+                    ],
+                    "UGC": [
+                        "OKZ025",
+                        "OKZ027",
+                        "OKZ028",
+                        "OKZ029"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ025",
+                    "https://api.weather.gov/zones/forecast/OKZ027",
+                    "https://api.weather.gov/zones/forecast/OKZ028",
+                    "https://api.weather.gov/zones/forecast/OKZ029"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:22:00-06:00",
+                "effective": "2026-11-02T13:22:00-06:00",
+                "onset": "2026-11-02T13:22:00-06:00",
+                "expires": "2026-11-02T14:00:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:22PM CST by NWS Norman OK",
+                "description": "At 122 PM CST, Doppler radar was tracking a strong thunderstorm 5\nmiles north of Cole, moving northeast at 50 mph.\n\nHAZARD...Nickel size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nEastern Oklahoma City, Norman, Moore, Midwest City, Del City,\nNewcastle, Blanchard, Choctaw, Spencer, Nicoma Park, Goldsby, Valley\nBrook, Cole, Stella, Tinker Air Force Base, Stanley Draper Lake,\nnorthwestern Lake Thunderbird, Forest Park, and Smith Village.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.\n\nThis storm may intensify, so be certain to monitor NOAA Weather\nRadio, local radio stations or available television stations for\nadditional information and possible warnings from the National\nWeather Service.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021922"
+                    ],
+                    "NWSheadline": [
+                        "A strong thunderstorm will impact portions of east central Grady, south central Oklahoma, northern Cleveland and northwestern McClain Counties through 200 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:22:00-00:00...storm...225DEG...44KT...35.17,-97.57"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.88"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.62,
+                            35.38
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.26,
+                            35.38
+                        ],
+                        [
+                            -97.62,
+                            35.38
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.001.1",
+                "areaDesc": "Cleveland, OK",
+                "geocode": {
+                    "SAME": [
+                        "040027"
+                    ],
+                    "UGC": [
+                        "OKC027"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC027"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:59:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T13:04:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T13:20:00-06:00",
+                "effective": "2026-11-02T13:20:00-06:00",
+                "onset": "2026-11-02T13:20:00-06:00",
+                "expires": "2026-11-02T13:35:43-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Cancel",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Observed",
+                "urgency": "Past",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "The Severe Thunderstorm Warning has been cancelled.",
+                "description": "The Severe Thunderstorm Warning has been cancelled and is no longer in effect.",
+                "instruction": null,
+                "response": "AllClear",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021920"
+                    ],
+                    "NWSheadline": [
+                        "THE SEVERE THUNDERSTORM WARNING FOR NORTHERN CLEVELAND COUNTY IS CANCELLED"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:20:00-00:00...storm...217DEG...34KT...35.52,-97.46"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CAN.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.62,
+                            35.38
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.26,
+                            35.38
+                        ],
+                        [
+                            -97.62,
+                            35.38
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.18693615ad2476c78c85bfdeea9b74d710fda4d5.002.1",
+                "areaDesc": "Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:59:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T13:04:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T13:20:00-06:00",
+                "effective": "2026-11-02T13:20:00-06:00",
+                "onset": "2026-11-02T13:20:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Severe Thunderstorm Warning issued November 2 at 1:20PM CST until November 2 at 1:45PM CST by NWS Norman OK",
+                "description": "At 120 PM CST, a severe thunderstorm was located 4 miles west of\nSpencer, moving northeast at 40 mph.\n\nHAZARD...Quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Damage to vehicles is expected.\n\nLocations impacted include...\nOklahoma City, Midwest City, Del City, The Village, Spencer, Nichols\nHills, Valley Brook, Tinker Air Force Base, Forest Park, Lake Aluma,\nand Smith Village.",
+                "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021920"
+                    ],
+                    "NWSheadline": [
+                        "A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 145 PM CST FOR SOUTHWESTERN OKLAHOMA COUNTY"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:20:00-00:00...storm...217DEG...34KT...35.52,-97.46"
+                    ],
+                    "windThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxWindGust": [
+                        "Up to 50 MPH"
+                    ],
+                    "hailThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxHailSize": [
+                        "1.00"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "replacedAt": "2026-11-02T13:26:00-06:00"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4574afebf6c30503f739d038feaa3cc79ae3fa4.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.14,
+                            35.92
+                        ],
+                        [
+                            -97.14,
+                            35.75
+                        ],
+                        [
+                            -97.44,
+                            35.54
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.38,
+                            35.99
+                        ],
+                        [
+                            -97.14,
+                            35.92
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4574afebf6c30503f739d038feaa3cc79ae3fa4.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.f4574afebf6c30503f739d038feaa3cc79ae3fa4.001.1",
+                "areaDesc": "Logan; Oklahoma",
+                "geocode": {
+                    "SAME": [
+                        "040083",
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKZ019",
+                        "OKZ025"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ019",
+                    "https://api.weather.gov/zones/forecast/OKZ025"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:17:00-06:00",
+                "effective": "2026-11-02T13:17:00-06:00",
+                "onset": "2026-11-02T13:17:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:17PM CST by NWS Norman OK",
+                "description": "At 117 PM CST, Doppler radar was tracking a strong thunderstorm over\nnorthwestern Edmond, moving northeast at 35 mph.\n\nHAZARD...Penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nNorthern Oklahoma City, Edmond, Guthrie, Langston, Coyle, Arcadia,\nMeridian, and Downtown Edmond.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021917"
+                    ],
+                    "NWSheadline": [
+                        "A strong thunderstorm will impact portions of north central Oklahoma and southeastern Logan Counties through 145 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:17:00-00:00...storm...232DEG...31KT...35.69,-97.42"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.75"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8445d7b4898f1ba411956a80e737910011f7cd54.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -98.09,
+                            34.79
+                        ],
+                        [
+                            -98.09,
+                            34.81
+                        ],
+                        [
+                            -97.63,
+                            35.3
+                        ],
+                        [
+                            -97.4,
+                            35.11
+                        ],
+                        [
+                            -97.4,
+                            35.09
+                        ],
+                        [
+                            -97.38,
+                            35.08
+                        ],
+                        [
+                            -97.35,
+                            35.05
+                        ],
+                        [
+                            -97.99,
+                            34.69
+                        ],
+                        [
+                            -98.09,
+                            34.79
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8445d7b4898f1ba411956a80e737910011f7cd54.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.8445d7b4898f1ba411956a80e737910011f7cd54.001.1",
+                "areaDesc": "Grady; McClain",
+                "geocode": {
+                    "SAME": [
+                        "040051",
+                        "040087"
+                    ],
+                    "UGC": [
+                        "OKZ027",
+                        "OKZ028"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ027",
+                    "https://api.weather.gov/zones/forecast/OKZ028"
+                ],
+                "references": [],
+                "sent": "2026-11-02T13:08:00-06:00",
+                "effective": "2026-11-02T13:08:00-06:00",
+                "onset": "2026-11-02T13:08:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 1:08PM CST by NWS Norman OK",
+                "description": "At 108 PM CST, Doppler radar was tracking a strong thunderstorm near\nRush Springs, moving northeast at 25 mph.\n\nHAZARD...Penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nNewcastle, Blanchard, Purcell, Goldsby, Rush Springs, Dibble,\nWashington, Cole, Alex, Bradley, Agawam, Criner, Middleberg, Tabler,\nNinnekah, and Acme.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.\n\nThis storm may intensify, so be certain to monitor NOAA Weather\nRadio, local radio stations or available television stations for\nadditional information and possible warnings from the National\nWeather Service.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021908"
+                    ],
+                    "NWSheadline": [
+                        "A strong thunderstorm will impact portions of southern Grady and southwestern McClain Counties through 145 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:08:00-00:00...storm...224DEG...21KT...34.79,-98.01"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.75"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.19,
+                            35.32
+                        ],
+                        [
+                            -97.57,
+                            35.29
+                        ],
+                        [
+                            -97.64,
+                            35.31
+                        ],
+                        [
+                            -97.67,
+                            35.43
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.19,
+                            35.32
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.002.1",
+                "areaDesc": "Cleveland, OK; Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040027",
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC027",
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC027",
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:59:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T13:04:00-06:00",
+                "effective": "2026-11-02T13:04:00-06:00",
+                "onset": "2026-11-02T13:04:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Severe Thunderstorm Warning issued November 2 at 1:04PM CST until November 2 at 1:45PM CST by NWS Norman OK",
+                "description": "At 103 PM CST, a severe thunderstorm was located over southwestern\nOklahoma City, or near Will Rogers Airport, moving northeast at 50\nmph.\n\nHAZARD...Golf ball size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...People and animals outdoors will be injured. Expect damage\nto roofs, siding, windows, and vehicles.\n\nLocations impacted include...\nOklahoma City, northern Norman, Moore, Midwest City, Del City,\nNewcastle, Bethany, Warr Acres, The Village, Spencer, Nichols Hills,\nValley Brook, Stella, Tinker Air Force Base, Stanley Draper Lake,\nForest Park, Lake Aluma, and Smith Village.",
+                "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021904"
+                    ],
+                    "NWSheadline": [
+                        "A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 145 PM CST FOR SOUTHWESTERN OKLAHOMA AND NORTHERN CLEVELAND COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:03:00-00:00...storm...224DEG...43KT...35.38,-97.58"
+                    ],
+                    "windThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxWindGust": [
+                        "Up to 50 MPH"
+                    ],
+                    "hailThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxHailSize": [
+                        "1.75"
+                    ],
+                    "thunderstormDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "replacedAt": "2026-11-02T13:26:00-06:00"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.19,
+                            35.32
+                        ],
+                        [
+                            -97.57,
+                            35.29
+                        ],
+                        [
+                            -97.64,
+                            35.31
+                        ],
+                        [
+                            -97.67,
+                            35.43
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.19,
+                            35.32
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a3cd7345a6466040a26f925894944cb38222d521.001.1",
+                "areaDesc": "Canadian, OK; Grady, OK; McClain, OK",
+                "geocode": {
+                    "SAME": [
+                        "040017",
+                        "040051",
+                        "040087"
+                    ],
+                    "UGC": [
+                        "OKC017",
+                        "OKC051",
+                        "OKC087"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC017",
+                    "https://api.weather.gov/zones/county/OKC051",
+                    "https://api.weather.gov/zones/county/OKC087"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:59:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T13:04:00-06:00",
+                "effective": "2026-11-02T13:04:00-06:00",
+                "onset": "2026-11-02T13:04:00-06:00",
+                "expires": "2026-11-02T13:19:20-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Cancel",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Observed",
+                "urgency": "Past",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "The Severe Thunderstorm Warning has been cancelled.",
+                "description": "The Severe Thunderstorm Warning has been cancelled and is no longer in effect.",
+                "instruction": null,
+                "response": "AllClear",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021904"
+                    ],
+                    "NWSheadline": [
+                        "THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN GRADY... SOUTHEASTERN CANADIAN AND NORTHWESTERN MCCLAIN COUNTIES IS CANCELLED"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T19:03:00-00:00...storm...224DEG...43KT...35.38,-97.58"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CAN.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.69,
+                            35.25
+                        ],
+                        [
+                            -97.72,
+                            35.36
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.19,
+                            35.32
+                        ],
+                        [
+                            -97.69,
+                            35.25
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.0710dfe5c94f00e728cc7292fcb45645de625323.001.1",
+                "areaDesc": "Canadian, OK; Cleveland, OK; Grady, OK; McClain, OK; Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040017",
+                        "040027",
+                        "040051",
+                        "040087",
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC017",
+                        "OKC027",
+                        "OKC051",
+                        "OKC087",
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC017",
+                    "https://api.weather.gov/zones/county/OKC027",
+                    "https://api.weather.gov/zones/county/OKC051",
+                    "https://api.weather.gov/zones/county/OKC087",
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-02T12:54:00-06:00"
+                    }
+                ],
+                "sent": "2026-11-02T12:59:00-06:00",
+                "effective": "2026-11-02T12:59:00-06:00",
+                "onset": "2026-11-02T12:59:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Severe Thunderstorm Warning issued November 2 at 12:59PM CST until November 2 at 1:45PM CST by NWS Norman OK",
+                "description": "At 1259 PM CST, a severe thunderstorm was located over southwestern\nOklahoma City, or near Will Rogers Airport, moving northeast at 50\nmph.\n\nHAZARD...Ping pong ball size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...People and animals outdoors will be injured. Expect damage\nto roofs, siding, windows, and vehicles.\n\nLocations impacted include...\nOklahoma City, northern Norman, Moore, Midwest City, Del City,\nNewcastle, Bethany, Mustang, Warr Acres, The Village, Tuttle,\nSpencer, Nichols Hills, Valley Brook, Stella, Tinker Air Force Base,\nStanley Draper Lake, Forest Park, Lake Aluma, and Smith Village.",
+                "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS54 KOUN 021859"
+                    ],
+                    "NWSheadline": [
+                        "A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 145 PM CST FOR NORTHEASTERN GRADY...SOUTHWESTERN OKLAHOMA...NORTHERN CLEVELAND...SOUTHEASTERN CANADIAN AND NORTHWESTERN MCCLAIN COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T18:59:00-00:00...storm...224DEG...43KT...35.34,-97.63"
+                    ],
+                    "windThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxWindGust": [
+                        "Up to 50 MPH"
+                    ],
+                    "hailThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxHailSize": [
+                        "1.50"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KOUN.SV.W.0980.000000T0000Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "replacedAt": "2026-11-02T13:26:00-06:00"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.69,
+                            35.22
+                        ],
+                        [
+                            -97.83,
+                            35.3
+                        ],
+                        [
+                            -97.54,
+                            35.63
+                        ],
+                        [
+                            -97.19,
+                            35.32
+                        ],
+                        [
+                            -97.69,
+                            35.22
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.04b1e8e45e3c90c5853f6f02ed5e2b922ee2ecd1.001.1",
+                "areaDesc": "Canadian, OK; Cleveland, OK; Grady, OK; McClain, OK; Oklahoma, OK",
+                "geocode": {
+                    "SAME": [
+                        "040017",
+                        "040027",
+                        "040051",
+                        "040087",
+                        "040109"
+                    ],
+                    "UGC": [
+                        "OKC017",
+                        "OKC027",
+                        "OKC051",
+                        "OKC087",
+                        "OKC109"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/OKC017",
+                    "https://api.weather.gov/zones/county/OKC027",
+                    "https://api.weather.gov/zones/county/OKC051",
+                    "https://api.weather.gov/zones/county/OKC087",
+                    "https://api.weather.gov/zones/county/OKC109"
+                ],
+                "references": [],
+                "sent": "2026-11-02T12:54:00-06:00",
+                "effective": "2026-11-02T12:54:00-06:00",
+                "onset": "2026-11-02T12:54:00-06:00",
+                "expires": "2026-11-02T13:45:00-06:00",
+                "ends": "2026-11-02T13:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Severe Thunderstorm Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Severe Thunderstorm Warning issued November 2 at 12:54PM CST until November 2 at 1:45PM CST by NWS Norman OK",
+                "description": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nNortheastern Grady County in central Oklahoma...\nSouthwestern Oklahoma County in central Oklahoma...\nNorthern Cleveland County in central Oklahoma...\nSoutheastern Canadian County in central Oklahoma...\nNorthwestern McClain County in central Oklahoma...\n\n* Until 145 PM CST.\n\n* At 1253 PM CST, a severe thunderstorm was located near Tuttle,\nmoving northeast at 50 mph.\n\nHAZARD...Quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Damage to vehicles is expected.\n\n* Locations impacted include...\nOklahoma City, northern Norman, Moore, Midwest City, Del City,\nNewcastle, Bethany, Mustang, Warr Acres, The Village, Tuttle,\nSpencer, Nichols Hills, Valley Brook, Stella, Tinker Air Force\nBase, Stanley Draper Lake, Forest Park, Woodlawn Park, and Lake\nAluma.",
+                "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVROUN"
+                    ],
+                    "WMOidentifier": [
+                        "WUUS54 KOUN 021854"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T18:53:00-00:00...storm...224DEG...43KT...35.29,-97.69"
+                    ],
+                    "windThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxWindGust": [
+                        "Up to 50 MPH"
+                    ],
+                    "hailThreat": [
+                        "RADAR INDICATED"
+                    ],
+                    "maxHailSize": [
+                        "1.00"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KOUN.SV.W.0980.261102T1854Z-261102T1945Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-11-02T13:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVR"
+                    ],
+                    "NationalWeatherService": [
+                        "SVW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4ad2390db294b119449cac16a43c0b241e0e8d0.001.1",
+                "replacedAt": "2026-11-02T13:26:00-06:00"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7314bc0bfb7671012c20632bba902ba8e61d77d0.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -97.81,
+                            35.13
+                        ],
+                        [
+                            -97.9,
+                            35.3
+                        ],
+                        [
+                            -97.53,
+                            35.73
+                        ],
+                        [
+                            -97.14,
+                            35.36
+                        ],
+                        [
+                            -97.81,
+                            35.13
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7314bc0bfb7671012c20632bba902ba8e61d77d0.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7314bc0bfb7671012c20632bba902ba8e61d77d0.001.1",
+                "areaDesc": "Canadian; Oklahoma; Grady; McClain; Cleveland",
+                "geocode": {
+                    "SAME": [
+                        "040017",
+                        "040109",
+                        "040051",
+                        "040087",
+                        "040027"
+                    ],
+                    "UGC": [
+                        "OKZ024",
+                        "OKZ025",
+                        "OKZ027",
+                        "OKZ028",
+                        "OKZ029"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/OKZ024",
+                    "https://api.weather.gov/zones/forecast/OKZ025",
+                    "https://api.weather.gov/zones/forecast/OKZ027",
+                    "https://api.weather.gov/zones/forecast/OKZ028",
+                    "https://api.weather.gov/zones/forecast/OKZ029"
+                ],
+                "references": [],
+                "sent": "2026-11-02T12:48:00-06:00",
+                "effective": "2026-11-02T12:48:00-06:00",
+                "onset": "2026-11-02T12:48:00-06:00",
+                "expires": "2026-11-02T13:15:00-06:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Norman OK",
+                "headline": "Special Weather Statement issued November 2 at 12:48PM CST by NWS Norman OK",
+                "description": "At 1247 PM CST, Doppler radar was tracking a strong thunderstorm near\nBridge Creek, moving northeast at 55 mph.\n\nHAZARD...Half inch hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nOklahoma City, northwestern Norman, western Edmond, Moore, Midwest\nCity, Del City, Newcastle, Yukon, Bethany, Mustang, Choctaw, Warr\nAcres, The Village, Tuttle, Spencer, Nichols Hills, Nicoma Park,\nValley Brook, Bridge Creek, and Stanley Draper Lake.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSOUN"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KOUN 021848"
+                    ],
+                    "NWSheadline": [
+                        "A strong thunderstorm will impact portions of northeastern Grady, southwestern Oklahoma, northern Cleveland, southeastern Canadian and northwestern McClain Counties through 115 PM CST"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-11-02T18:47:00-00:00...storm...218DEG...47KT...35.26,-97.76"
+                    ],
+                    "maxWindGust": [
+                        "Up to 30 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.50"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Watches, warnings, and advisories issued between Mon, Nov 2, 2026 6:30:00 PM +0000 and Mon, Nov 2, 2026 7:35:00 PM +0000 for Oklahoma",
+    "updated": "2026-11-02T19:33:12+00:00",
+    "pagination": {
+        "next": "https://api.weather.gov/alerts?start=2026-11-02T18:30:00Z&end=2026-11-02T19:35:00Z&area%5B0%5D=OK&limit=500&cursor=eyJ0IjoxNzkzNjQ1MjgwLCJpIjoidXJuOm9pZDoyLjQ5LjAuMS44NDAuMC43MzE0YmMwYmZiNzY3MTAxMmMyMDYzMmJiYTkwMmJhOGU2MWQ3N2QwLjAwMS4xIn0%3D"
+    }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V078Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:45:12.769Z" hostname="grok-bot-vm-414098929" time="3.727">
+  <properties/>
+  <testcase name="scope2_mapCenterNearestHysteresisAndPrefs" classname="com.william.radar.nativeapp.V078Test" time="0.016"/>
+  <testcase name="scope1_fastStartPlaysInOrderThenNonWeatherFillsBehind" classname="com.william.radar.nativeapp.V078Test" time="1.881"/>
+  <testcase name="versionIs078" classname="com.william.radar.nativeapp.V078Test" time="0.014"/>
+  <testcase name="scope0_loadingSequenceMonotonicAndLoadingMatchesPublishedFrames" classname="com.william.radar.nativeapp.V078Test" time="1.814"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

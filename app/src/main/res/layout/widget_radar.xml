@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.8.0-beta (C3): home-screen widget: the last loop's newest radar frame + the storm-timer line (no background polling) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#E60C1016" android:padding="6dp">
+  <ImageView android:id="@+id/widget_img" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+      android:scaleType="fitCenter" android:contentDescription="@string/widget_img_desc"/>
+  <TextView android:id="@+id/widget_time" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:textColor="#FFFFFFFF" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+  <TextView android:id="@+id/widget_timer" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:textColor="#FFFFD84A" android:textSize="11sp" android:maxLines="3" android:ellipsize="end"/>
+</LinearLayout>

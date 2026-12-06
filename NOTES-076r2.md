@@ -1,0 +1,26 @@
+# 0.7.6-r2 / 0.7.7 (versionCode 37) Notes
+
+- **Date:** 2026-11-25 (America/Chicago)
+- **Version:** `versionCode 37`, `versionName "0.7.7"` (bumped from `0.7.6-r2` because `V044Test.versionIs044OrLater` parses the 3rd dotted segment with `toInt()`; disclosed).
+- **Steering updates applied:**
+  - Checklist items 16 & 17 added to `PRE-REVIEW-CHECKLIST.md`.
+  - Non-weather filter (`Level2.kt`, `RadarRenderer.kt`, `Smooth.kt`):
+    - Isotropic `±3.0 km` strong-echo shield (`>= 40.0 dBZ`, range-aware `azHalf = atan(3km/r)` clamped `2..12 deg`).
+    - 3×5 smoothed CC, tiered thresholds (`<20 dBZ` at `0.88`, `20..30 dBZ` at `0.80`), `>=30.0 dBZ` cap (`CC_MAX_DBZ = 30.0f`).
+    - Floor-aware despeckle (`5 dBZ` clear-air vs `15 dBZ` standard) and per-`Cut` mask caching (`nonWeatherMasks[2]`, `mergedMasks[8]`).
+    - `GateSample.maskKind` (`0 = none`, `1 = interference`, `2 = non-weather`).
+    - `deriveVel` slimmed to keep only `moms[VEL]` (avoids pinning stale `REF`/`RHO` moments in derived velocity frames).
+  - Header & UI (`Header.kt`, `Logic.kt`, `MainActivity.kt`, `RadarVm.kt`):
+    - Compact front-bar time (`ctCompact` without `" CT"`, `"7:00a"` / `"Mon 9:12p"` / `"11/22 9:12p"`) + `9.5.sp` tabular numerals + `"Sat 00:00p"` / `"000/000"` pads so `320 dp × 2.0` worst-case fits on 1 line with zero clipping/ellipsizing.
+    - Expanded dropdown body `.clickable(onClick = onToggle)` (`TAG_HEADER_DROPDOWN`).
+    - `headerContentDescription` reports `"stale data"` on radar age only; `StateDescription = Expanded/Collapsed`; chevron hidden from TalkBack; `Legend` displays `" · non-weather hidden"`.
+    - `LoopPlayerEffect` `resetKey = l2LoopResetKey(Logic.icao(site), l2On, l2Loop)` (`Triple(icao, l2On, l2Loop > 1)`).
+    - `softOn` snapshotted once per pass (`val so = softOn`); `Locale.US` on UI/readout formatting.
+- **Verified real-data & heap results:**
+  - Moore 2013-05-20 (`KTLX20130520_201643_V06.gz`, 3 km): `275` gates, `47 >= 40 dBZ`, `3` masked (`1.09%`).
+  - El Reno 2013-05-31 (`KTLX20130531_231911_V06.gz`, 3 km): `212` gates, `164 >= 40 dBZ`, `0` masked.
+  - KTLX 2026-11-01 clear-air: `8461/8500` clutter masked, `0` masked `>= 30 dBZ`.
+  - KTLX 2023-02-27 cool-season storm: `161/91463` (`0.18%` masked, `99.82%` preserved), `0` masked `>= 30 dBZ`.
+  - 200-frame `V074HeapProofTest` with 1192-gate `RHO`: ON peak `+133 MB` / retained `+119 MB` / `24.8 s` vs OFF peak `+131 MB` / retained `+116 MB` / `14.5 s`; `REF -> VEL` restore peak `+212.9 MB` (reduced from `+222.4 MB` by slimming `deriveVel`; `retained <= 125.0`, `sw.peakMb <= 225.0`).
+- **All 15 revert proofs (`R01..R15` incl. `R04a` + `R04b` pixel check)** verified RED and restored byte-for-byte in `review-pack/revert-076r2/`.
+- **Gate status:** Running clean full gate after fixing `V074AndroidTest.kt:176` (`Nov 23 1:12 AM CT` -> compact `Mon 1:12a` + TalkBack `Nov 23 1:12 AM CT`), then building zip, release APK (`versionCode 37`), cert check, and litterbox uploads.

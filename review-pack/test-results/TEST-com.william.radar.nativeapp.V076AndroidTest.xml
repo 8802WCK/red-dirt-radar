@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V076AndroidTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:50.715Z" hostname="grok-bot-vm-414098929" time="2.283">
+  <properties/>
+  <testcase name="headerWorstCase448_Font20_200FramesOldTimestamp" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.222"/>
+  <testcase name="talkBackSymbolTextsHiddenInAccessibilityTree" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.066"/>
+  <testcase name="header360_Font10" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.036"/>
+  <testcase name="header360_Font13" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.196"/>
+  <testcase name="header360_Font20" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.173"/>
+  <testcase name="header448_Font10" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.039"/>
+  <testcase name="header448_Font13" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.164"/>
+  <testcase name="header448_Font20" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.158"/>
+  <testcase name="headerExpandedDropdownTapBodyClosesAndTalkBackSemantics" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.044"/>
+  <testcase name="playbackCounterAndTimeDoNotJiggleHorizontally" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.035"/>
+  <testcase name="headerWorstCase320_Font20_200FramesOldTimestamp" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.17"/>
+  <testcase name="captureBeforeAfter320dpFont20ComparisonPng" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.241"/>
+  <testcase name="headerWorstCase360_Font20_200FramesOldTimestamp" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.176"/>
+  <testcase name="loopPlayerParksOnShortListAndResetsOnResetKey" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.033"/>
+  <testcase name="loopOffResetKeyResetsShownScanAndIndex" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.024"/>
+  <testcase name="header320_Font10" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.033"/>
+  <testcase name="header320_Font13" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.182"/>
+  <testcase name="header320_Font20" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.176"/>
+  <testcase name="hideNonWeatherDefaultOnAndPersists" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.03"/>
+  <testcase name="headerExpandedDropdownShowsAgeNewestVcpHintLoading" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.038"/>
+  <testcase name="legendShowsNonWeatherHiddenAndUsesLocaleUs" classname="com.william.radar.nativeapp.V076AndroidTest" time="0.039"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V078AndroidTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:28:22.104Z" hostname="grok-bot-vm-414098929" time="6.438">
+  <properties/>
+  <testcase name="scope3_and_scope4_compactSettingsSectionsAndLoopFrameCount" classname="com.william.radar.nativeapp.V078AndroidTest" time="5.136"/>
+  <testcase name="scope0_backfillPrependDuringSlowArchiveDecodeCompletesNotCancelled" classname="com.william.radar.nativeapp.V078AndroidTest" time="0.111"/>
+  <testcase name="scope0_headerChevronVectorNoDanglingDashAt320Font20" classname="com.william.radar.nativeapp.V078AndroidTest" time="0.195"/>
+  <testcase name="priorRegressions_staleRadarOnlyAndWorstCase320Font20Header" classname="com.william.radar.nativeapp.V078AndroidTest" time="0.19"/>
+  <testcase name="scope0_loadingSequenceAndAll14FramesIncludingLiteReachable" classname="com.william.radar.nativeapp.V078AndroidTest" time="0.159"/>
+  <testcase name="scope4_frameCountQuickControlNextToPlayOpensMenu" classname="com.william.radar.nativeapp.V078AndroidTest" time="0.189"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

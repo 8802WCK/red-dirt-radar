@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074r1SecondReviewTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:42:12.891Z" hostname="grok-bot-vm-414098929" time="7.45">
+  <properties/>
+  <testcase name="cappedLoopHeaderNote" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="0.0"/>
+  <testcase name="decodePoolIsBestFit" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="0.0"/>
+  <testcase name="diskCacheListsTheStoreOnlyWhenOverBudgetOrDue" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="0.042"/>
+  <testcase name="blockTagsMatchedOnBytes" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="0.001"/>
+  <testcase name="histBytesIsWhatIsHeld" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="2.201"/>
+  <testcase name="liteImageWithReusedDeflaterAndInflaterIsIdentical" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="0.058"/>
+  <testcase name="restoredVolumeReenteringTheDetailTierIsReadInFull" classname="com.william.radar.nativeapp.V074r1SecondReviewTest" time="5.147"/>
+  <system-out><![CDATA[V074r1 disk cache: 80 puts under budget → 1 directory listing(s) (0.7.4: 80)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V036RenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:31:43.094Z" hostname="grok-bot-vm-414098929" time="1.035">
+  <properties/>
+  <testcase name="watchBeforeAfter" classname="com.william.radar.nativeapp.V036RenderTest" time="1.035"/>
+  <system-out><![CDATA[watch render: /workspace/radar/l2-verify/v036/watch_compare.png, Tornado Watch zones 47 → 1, REF 3:57 PM CT
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

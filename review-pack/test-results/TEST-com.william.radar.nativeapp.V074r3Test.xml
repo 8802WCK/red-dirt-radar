@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074r3Test" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:28.091Z" hostname="grok-bot-vm-414098929" time="0.763">
+  <properties/>
+  <testcase name="opacitySliderMarksTheUserSettingOnceForLightMaps" classname="com.william.radar.nativeapp.V074r3Test" time="0.015"/>
+  <testcase name="prefetchAfterReleaseAllocatesNothing" classname="com.william.radar.nativeapp.V074r3Test" time="0.058"/>
+  <testcase name="poolCountersAreVolatile" classname="com.william.radar.nativeapp.V074r3Test" time="0.013"/>
+  <testcase name="unpauseOnAnArchiveFrameStartsDecodeAheadAtOnce" classname="com.william.radar.nativeapp.V074r3Test" time="0.038"/>
+  <testcase name="mainNeverWaitsForThePoolMonitor" classname="com.william.radar.nativeapp.V074r3Test" time="0.045"/>
+  <testcase name="releaseDuringAnInFlightDecodeShowsNothingAndPrefetchesNothing" classname="com.william.radar.nativeapp.V074r3Test" time="0.353"/>
+  <testcase name="bitmapReturnsShownWithoutRedecode" classname="com.william.radar.nativeapp.V074r3Test" time="0.024"/>
+  <testcase name="decodeAheadRunsInLaunchOrder" classname="com.william.radar.nativeapp.V074r3Test" time="0.161"/>
+  <testcase name="wrapAroundFromTheNewestFrameIsADecodeAheadHit" classname="com.william.radar.nativeapp.V074r3Test" time="0.031"/>
+  <testcase name="destroyCancelsTheDecodeAheadScope" classname="com.william.radar.nativeapp.V074r3Test" time="0.022"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

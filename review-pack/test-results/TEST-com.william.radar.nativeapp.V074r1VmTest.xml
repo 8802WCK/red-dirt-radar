@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074r1VmTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:42:22.228Z" hostname="grok-bot-vm-414098929" time="41.86">
+  <properties/>
+  <testcase name="roughFixDoesNotOverwriteAGoodStoredFix" classname="com.william.radar.nativeapp.V074r1VmTest" time="0.045"/>
+  <testcase name="loopCapRecomputedFromMeasuredImagesAndResetWhenOff" classname="com.william.radar.nativeapp.V074r1VmTest" time="10.0"/>
+  <testcase name="diskCacheFollowsTheLoopLength" classname="com.william.radar.nativeapp.V074r1VmTest" time="0.024"/>
+  <testcase name="srvMotionChangeKeepsTheArchiveFrames" classname="com.william.radar.nativeapp.V074r1VmTest" time="13.315"/>
+  <testcase name="tdwrProductSwitchKeepsItsFramesWhenTgftpMovesOn" classname="com.william.radar.nativeapp.V074r1VmTest" time="18.469"/>
+  <system-out><![CDATA[V074r1 cap: start 143 (estimate), after the load 0 (0 = not shortened), 57 frames, Non-weather mask: 0.0 ms (0 gates across 0 radials)
+V074r1 50-frame SRV load: 51 render passes, 19 frame lists posted to the screen (0.7.4: one per pass)
+V074r1 SRV motion change at 50 frames: min 50 frames during it, restored 0, read 0 kB
+V074r1 TOKC: REF loop 25 frames (asked 50, TDWR cap 25), 7 history files, 0 compacted; VEL reference 25 frames
+V074r1 TOKC: after REF → VEL with only the 2 newest files served: 25 frames (reference 25), restored 0, read 0 kB
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

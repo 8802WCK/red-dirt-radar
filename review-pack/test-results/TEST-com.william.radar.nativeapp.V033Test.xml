@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V033Test" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:34.171Z" hostname="grok-bot-vm-414098929" time="9.025">
+  <properties/>
+  <testcase name="pacingSchedule" classname="com.william.radar.nativeapp.V033Test" time="0.001"/>
+  <testcase name="videoCaseCrawlThenLeap" classname="com.william.radar.nativeapp.V033Test" time="0.001"/>
+  <testcase name="playerFollowsScanWhenListChanges" classname="com.william.radar.nativeapp.V033Test" time="0.0"/>
+  <testcase name="selectionStableAsSweepsArrive" classname="com.william.radar.nativeapp.V033Test" time="0.002"/>
+  <testcase name="todaysStormsMedia" classname="com.william.radar.nativeapp.V033Test" time="9.017"/>
+  <testcase name="unevenTdwrBecomesEven" classname="com.william.radar.nativeapp.V033Test" time="0.001"/>
+  <testcase name="nexradVolumesAllKept" classname="com.william.radar.nativeapp.V033Test" time="0.003"/>
+  <system-out><![CDATA[Normal 10-frame cycle 6000 ms (v0.3.2: 7650 ms)
+video case: input gaps [1.0, 1.0, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4] → [4.4, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4]
+41 new sweeps → 48 frame changes (newest + grid roll-over)
+TOKC sweeps: 54, [12:08 PM, 12:09 PM, 12:10 PM, 12:11 PM, 12:12 PM, 12:13 PM, 12:14 PM, 12:15 PM, 12:16 PM, 12:17 PM, 12:18 PM, 12:19 PM, 12:20 PM, 12:21 PM, 12:22 PM, 12:23 PM, 12:24 PM, 12:25 PM, 12:26 PM, 12:27 PM, 12:28 PM, 12:29 PM, 12:30 PM, 12:31 PM, 12:32 PM, 12:33 PM, 12:34 PM, 12:35 PM, 12:36 PM, 12:37 PM, 12:38 PM, 12:39 PM, 12:40 PM, 12:41 PM, 12:42 PM, 12:43 PM, 12:44 PM, 12:45 PM, 12:46 PM, 12:47 PM, 12:48 PM, 12:49 PM, 12:50 PM, 12:51 PM, 12:52 PM, 12:53 PM, 12:54 PM, 12:55 PM, 12:56 PM, 12:57 PM, 12:58 PM, 12:59 PM, 1:00 PM, 1:01 PM]
+TOKC v0.3.2 frames: [12:52 PM, 12:53 PM, 12:54 PM, 12:55 PM, 12:56 PM, 12:57 PM, 12:58 PM, 12:59 PM, 1:00 PM, 1:01 PM,  gaps , 1.1, 1.0, 1.0, 0.6, 1.3, 1.0, 1.1, 1.0, 1.0]
+TOKC v0.3.3 frames: [12:23 PM, 12:27 PM, 12:31 PM, 12:35 PM, 12:39 PM, 12:43 PM, 12:47 PM, 12:51 PM, 12:55 PM, 1:01 PM,  gaps , 3.9, 4.1, 4.0, 3.9, 4.1, 4.0, 3.9, 4.1, 6.0]
+KTLX v0.3.3 frames: [12:19 PM, 12:23 PM, 12:27 PM, 12:31 PM, 12:35 PM, 12:40 PM, 12:44 PM, 12:49 PM, 12:53 PM, 12:58 PM,  gaps , 4.4, 4.1, 4.1, 4.2, 4.4, 4.6, 4.3, 4.6, 4.6]
+v0.3.2 last-10 gaps (min): [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+v0.3.3 even-grid gaps (min): [4.0, 6.0, 6.0, 4.0, 5.0, 5.0, 5.0, 5.0, 3.0] span 43.0 min
+v0.3.3 rapid gaps (min): [2.0, 2.0, 3.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+KTLX gaps (min): [4.4, 4.1, 4.1, 4.2, 4.4, 4.6, 4.4, 4.6, 4.6]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

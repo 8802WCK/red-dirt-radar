@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V038Test" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:33:51.290Z" hostname="grok-bot-vm-414098929" time="33.92">
+  <properties/>
+  <testcase name="compFrameForNoLongAheadRule" classname="com.william.radar.nativeapp.V038Test" time="0.001"/>
+  <testcase name="versionIs038" classname="com.william.radar.nativeapp.V038Test" time="0.0"/>
+  <testcase name="pickLoopKeeps0372LongPlusShort" classname="com.william.radar.nativeapp.V038Test" time="4.605"/>
+  <testcase name="histDoneForTargetUsesVcpWheneverPresent" classname="com.william.radar.nativeapp.V038Test" time="0.0"/>
+  <testcase name="readinessConstantAndHidden" classname="com.william.radar.nativeapp.V038Test" time="0.0"/>
+  <testcase name="compKeepNullValidDoesNotWipe" classname="com.william.radar.nativeapp.V038Test" time="0.0"/>
+  <testcase name="ktlxChunksReplayFillsLoop" classname="com.william.radar.nativeapp.V038Test" time="0.516"/>
+  <testcase name="pickEvenEmptySlotRetryFillsGap" classname="com.william.radar.nativeapp.V038Test" time="0.0"/>
+  <testcase name="tokcAllMomentsLongAndAll" classname="com.william.radar.nativeapp.V038Test" time="28.798"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

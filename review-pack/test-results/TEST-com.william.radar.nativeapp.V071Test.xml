@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V071Test" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:32.466Z" hostname="grok-bot-vm-414098929" time="0.011">
+  <properties/>
+  <testcase name="midpointJitterNeverFlips" classname="com.william.radar.nativeapp.V071Test" time="0.005"/>
+  <testcase name="versionIs071" classname="com.william.radar.nativeapp.V071Test" time="0.001"/>
+  <testcase name="noPermissionOrNoFixKeepsTheLastSite" classname="com.william.radar.nativeapp.V071Test" time="0.0"/>
+  <testcase name="nearestKnownCoordsAndTdwrNeverPicked" classname="com.william.radar.nativeapp.V071Test" time="0.002"/>
+  <testcase name="poorOrStaleFixesNeverMoveTheSite" classname="com.william.radar.nativeapp.V071Test" time="0.0"/>
+  <testcase name="autoVsManual" classname="com.william.radar.nativeapp.V071Test" time="0.0"/>
+  <testcase name="thresholdJustUnderAndOver" classname="com.william.radar.nativeapp.V071Test" time="0.001"/>
+  <testcase name="nearestEdgesOfTheListAndTies" classname="com.william.radar.nativeapp.V071Test" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

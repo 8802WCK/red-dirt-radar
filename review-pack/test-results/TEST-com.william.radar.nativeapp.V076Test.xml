@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V076Test" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:44:53.005Z" hostname="grok-bot-vm-414098929" time="19.76">
+  <properties/>
+  <testcase name="versionIs076r2" classname="com.william.radar.nativeapp.V076Test" time="0.016"/>
+  <testcase name="moore2013TornadoDebrisPreservedByNonWeatherFilter" classname="com.william.radar.nativeapp.V076Test" time="0.495"/>
+  <testcase name="midPassNonWeatherSnapshotAlwaysMatchesLabelAndPixels" classname="com.william.radar.nativeapp.V076Test" time="2.959"/>
+  <testcase name="ccFilterEdgesStrongEchoDilationFloorDespeckleAndMaskCaching" classname="com.william.radar.nativeapp.V076Test" time="0.021"/>
+  <testcase name="elLabelLocaleSafeAndCompactTime" classname="com.william.radar.nativeapp.V076Test" time="0.011"/>
+  <testcase name="headerHealthStaleOver15MinTurnsAmberAndRed" classname="com.william.radar.nativeapp.V076Test" time="0.008"/>
+  <testcase name="elReno2013TornadoDebrisPreservedByNonWeatherFilter" classname="com.william.radar.nativeapp.V076Test" time="0.263"/>
+  <testcase name="midPassFilterAndFoldedDealiasSnapshotsAlwaysMatchLabel" classname="com.william.radar.nativeapp.V076Test" time="5.019"/>
+  <testcase name="vendoredKtlx1101AndCoolSeason2023Preserved" classname="com.william.radar.nativeapp.V076Test" time="2.355"/>
+  <testcase name="sigClearAirAndNonWeatherMatchDisplayedFrame" classname="com.william.radar.nativeapp.V076Test" time="0.02"/>
+  <testcase name="togglingHideNonWeatherRerendersDetailAndArchiveFramesAndPixels" classname="com.william.radar.nativeapp.V076Test" time="6.562"/>
+  <testcase name="missingCcFallsBackUnfilteredNoCrash" classname="com.william.radar.nativeapp.V076Test" time="0.02"/>
+  <testcase name="midPassSoftOnSnapshotAlwaysMatchesLabelAndColorHash" classname="com.william.radar.nativeapp.V076Test" time="1.943"/>
+  <testcase name="nonWeatherMaskHidesLowCcKeepsPrecipAndHighZAndDespeckles" classname="com.william.radar.nativeapp.V076Test" time="0.064"/>
+  <system-out><![CDATA[REAL-DATA Moore 2013-05-20 20:16 UTC (within 3 km of 35.335,-97.485): total=275, strong>=40=47, masked=3, rho=true
+REAL-DATA El Reno 2013-05-31 23:19 UTC (within 3 km of 35.45309,-97.94048): total=212, strong>=40=164, masked=0, rho=true
+REAL-DATA KTLX20261101_193422 (clear-air): <25 dBZ CC<0.75 total=8500 masked=8461, >=30 dBZ masked=0
+REAL-DATA KTLX20230227_035534 (cool-season): 20-35 dBZ CC>=0.85 total=91463 masked=161, >=30 dBZ masked=0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

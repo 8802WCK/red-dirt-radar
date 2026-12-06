@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V036SimTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:31:44.133Z" hostname="grok-bot-vm-414098929" time="14.795">
+  <properties/>
+  <testcase name="tdwrThreeHours" classname="com.william.radar.nativeapp.V036SimTest" time="2.393"/>
+  <testcase name="nexradThreeHours" classname="com.william.radar.nativeapp.V036SimTest" time="12.402"/>
+  <system-out><![CDATA[T5 TDWR seed 1: 376 polls, 2 pauses, 12 injected failures, worst fail run 2, worst gap 0.00 steps, hist ≤ 9 (82 kB), downloaded 360 kB, refetched 0, 862 ms
+T5 TDWR seed 2: 373 polls, 2 pauses, 16 injected failures, worst fail run 1, worst gap 0.00 steps, hist ≤ 9 (82 kB), downloaded 371 kB, refetched 0, 781 ms
+T5 TDWR seed 3: 281 polls, 2 pauses, 20 injected failures, worst fail run 1, worst gap 0.00 steps, hist ≤ 9 (82 kB), downloaded 368 kB, refetched 0, 743 ms
+T5 NEXRAD seed 1: 200 polls, 3 pauses, 16 injected failures, worst fail run 2, worst gap 1.00 steps, hist ≤ 9 (298 kB), downloaded 1578 kB, pauses after E 3, archive 1060 kB, refetched 0, jumps 3, 4232 ms
+T5 NEXRAD seed 2: 184 polls, 3 pauses, 14 injected failures, worst fail run 2, worst gap 1.00 steps, hist ≤ 9 (298 kB), downloaded 1260 kB, pauses after E 2, archive 825 kB, refetched 0, jumps 3, 4088 ms
+T5 NEXRAD seed 3: 215 polls, 3 pauses, 19 injected failures, worst fail run 2, worst gap 1.00 steps, hist ≤ 9 (298 kB), downloaded 1468 kB, pauses after E 2, archive 928 kB, refetched 0, jumps 3, 4073 ms
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

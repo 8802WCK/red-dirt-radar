@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V070Test" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:19.523Z" hostname="grok-bot-vm-414098929" time="10.101">
+  <properties/>
+  <testcase name="realElRenoSupercellIn3D" classname="com.william.radar.nativeapp.V070Test" time="0.268"/>
+  <testcase name="compassAndReadoutText" classname="com.william.radar.nativeapp.V070Test" time="0.001"/>
+  <testcase name="offerOnlyForTornadoThreats" classname="com.william.radar.nativeapp.V070Test" time="0.0"/>
+  <testcase name="syntheticStormSceneHasItsTopsAndStaysInTheCylinder" classname="com.william.radar.nativeapp.V070Test" time="1.355"/>
+  <testcase name="lightModeReadsLessAndStillRollsOver" classname="com.william.radar.nativeapp.V070Test" time="2.873"/>
+  <testcase name="runWithoutGustStillLoads" classname="com.william.radar.nativeapp.V070Test" time="0.072"/>
+  <testcase name="renderTurnsTiltsAndThresholds" classname="com.william.radar.nativeapp.V070Test" time="0.377"/>
+  <testcase name="relaunchBackfillComesFromDisk" classname="com.william.radar.nativeapp.V070Test" time="2.737"/>
+  <testcase name="diskCacheKeepsReplacesAgesAndTrimsLeastRecentlyUsed" classname="com.william.radar.nativeapp.V070Test" time="0.002"/>
+  <testcase name="bandsDrawTheSamePixelsFaster" classname="com.william.radar.nativeapp.V070Test" time="2.113"/>
+  <testcase name="recentRateIsTheSteadyStateNotTheColdStart" classname="com.william.radar.nativeapp.V070Test" time="0.001"/>
+  <testcase name="pointWindAndGustFromRealHrrr" classname="com.william.radar.nativeapp.V070Test" time="0.047"/>
+  <testcase name="versionIs070" classname="com.william.radar.nativeapp.V070Test" time="0.0"/>
+  <testcase name="lightTiltsMergeVcpAngles" classname="com.william.radar.nativeapp.V070Test" time="0.0"/>
+  <testcase name="lightDataDecisionAndLoopCap" classname="com.william.radar.nativeapp.V070Test" time="0.002"/>
+  <testcase name="netBudgetByteCapFollowsLightData" classname="com.william.radar.nativeapp.V070Test" time="0.002"/>
+  <testcase name="forecastHoursLoadWithGustAndComeBackFromDisk" classname="com.william.radar.nativeapp.V070Test" time="0.243"/>
+  <testcase name="diskCacheFailuresAreIgnored" classname="com.william.radar.nativeapp.V070Test" time="0.001"/>
+  <testcase name="cachedRangeServesPrefixesAppendsAndSkipsHoles" classname="com.william.radar.nativeapp.V070Test" time="0.006"/>
+  <system-out><![CDATA[El Reno 3D at az 0° 124 km: 34631 points (stride 1), 14 tilts, top ≥20 15.3 km, ≥50 8.3 km; scene 22 ms, view 14 ms (JVM)
+synthetic storm: 8493 points, top ≥20 12.0 km, ≥50 7.3 km
+light data, KTLX volumes 40–43 live: 14901 kB normal vs 4972 kB light (33 %)
+disk cache: first launch 5 range downloads (7500 kB), relaunch 0 (7500 kB from disk, 7500 kB stored)
+render bands, Classic full layout KTLX REF (JVM, 8 cores, median of 5): 4-band 35 ms → 8-band 19 ms
+render bands, Smooth full layout KTLX REF (JVM, 8 cores, median of 5): 4-band 44 ms → 8-band 31 ms
+session average 71 MB/h vs last 15 min 30 MB/h
+HRRR 12z+1 at 35.47,-97.52: Wind Thu 7 AM CT (HRRR +1 h): calm (1 kt), gusts 5 kt
+HRRR 12z+1 at 34.0,-98.5: Wind Thu 7 AM CT (HRRR +1 h): from W (279°) 5 kt, gusts 9 kt
+HRRR 12z+1 at 36.7,-95.9: Wind Thu 7 AM CT (HRRR +1 h): from NNW (336°) 6 kt, gusts 8 kt
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

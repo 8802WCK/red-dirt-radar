@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V031ExportTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:18.497Z" hostname="grok-bot-vm-414098929" time="1.804">
+  <properties/>
+  <testcase name="exportNormanCase" classname="com.william.radar.nativeapp.V031ExportTest" time="1.804"/>
+  <system-out><![CDATA[V031 export: 9 tiles, scan 9:55 PM CT, 28 cells
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

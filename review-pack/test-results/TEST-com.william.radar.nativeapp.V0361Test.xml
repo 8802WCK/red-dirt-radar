@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0361Test" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:54.192Z" hostname="grok-bot-vm-414098929" time="5.626">
+  <properties/>
+  <testcase name="watchFromTwoOfficesIsOneOutline" classname="com.william.radar.nativeapp.V0361Test" time="0.046"/>
+  <testcase name="warningsAtRechecksCancelAndExpiry" classname="com.william.radar.nativeapp.V0361Test" time="0.001"/>
+  <testcase name="volumeBehindPrevComesFromChunks" classname="com.william.radar.nativeapp.V0361Test" time="0.814"/>
+  <testcase name="prevPullStopsAfterLastTargetCut" classname="com.william.radar.nativeapp.V0361Test" time="0.555"/>
+  <testcase name="onlyWarningsOpenTheSheet" classname="com.william.radar.nativeapp.V0361Test" time="0.001"/>
+  <testcase name="newestIntervalUsesTwoSteps" classname="com.william.radar.nativeapp.V0361Test" time="0.001"/>
+  <testcase name="warningAndWatchZonesFetchedFirst" classname="com.william.radar.nativeapp.V0361Test" time="0.005"/>
+  <testcase name="alertsQueryAsksForActualAlertsAndUpdates" classname="com.william.radar.nativeapp.V0361Test" time="0.0"/>
+  <testcase name="cancelledWarningsAreNotDrawnOrCounted" classname="com.william.radar.nativeapp.V0361Test" time="0.006"/>
+  <testcase name="keepDecisionWithAndWithoutVcp" classname="com.william.radar.nativeapp.V0361Test" time="0.874"/>
+  <testcase name="versionIs0361" classname="com.william.radar.nativeapp.V0361Test" time="0.001"/>
+  <testcase name="nearIsFifteenSeconds" classname="com.william.radar.nativeapp.V0361Test" time="0.0"/>
+  <testcase name="vcpFromMessage5MatchesRadials" classname="com.william.radar.nativeapp.V0361Test" time="2.028"/>
+  <testcase name="unfinishedNexradRetireIsExtended" classname="com.william.radar.nativeapp.V0361Test" time="1.29"/>
+  <testcase name="watchDissolvesOnlyWhenEveryZoneLoaded" classname="com.william.radar.nativeapp.V0361Test" time="0.004"/>
+  <testcase name="compositeCoversTheLoop" classname="com.william.radar.nativeapp.V0361Test" time="0.0"/>
+  <system-out><![CDATA[Q5: prev stops after 13 of 55 chunks, 1238 of 3740 kB (33 %)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

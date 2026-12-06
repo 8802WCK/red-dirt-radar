@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V036Test" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:31:58.929Z" hostname="grok-bot-vm-414098929" time="28.333">
+  <properties/>
+  <testcase name="siteByIdFallsBack" classname="com.william.radar.nativeapp.V036Test" time="0.001"/>
+  <testcase name="versionAndProjectName" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="tdwrTenFramesFromColdStart" classname="com.william.radar.nativeapp.V036Test" time="2.067"/>
+  <testcase name="tracksMigrate" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="sailsFramesStableAcrossRetire" classname="com.william.radar.nativeapp.V036Test" time="4.01"/>
+  <testcase name="alertClasses" classname="com.william.radar.nativeapp.V036Test" time="0.117"/>
+  <testcase name="pausedSliderFollowsScan" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="holeRetryFillsLateListing" classname="com.william.radar.nativeapp.V036Test" time="0.653"/>
+  <testcase name="longPauseRecovers" classname="com.william.radar.nativeapp.V036Test" time="1.607"/>
+  <testcase name="nexradRolloverNoRefetch" classname="com.william.radar.nativeapp.V036Test" time="3.136"/>
+  <testcase name="smartHysteresis" classname="com.william.radar.nativeapp.V036Test" time="0.001"/>
+  <testcase name="autoSiteHysteresis" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="tapReadout" classname="com.william.radar.nativeapp.V036Test" time="0.001"/>
+  <testcase name="compFrameFor" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="gapMarksAndHoles" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="userAgentNamesVersionAndContact" classname="com.william.radar.nativeapp.V036Test" time="0.0"/>
+  <testcase name="seenIsPruned" classname="com.william.radar.nativeapp.V036Test" time="7.832"/>
+  <testcase name="nexradJumpsAfterPause" classname="com.william.radar.nativeapp.V036Test" time="1.088"/>
+  <testcase name="clearAirTenFrames" classname="com.william.radar.nativeapp.V036Test" time="0.772"/>
+  <testcase name="eventLogRing" classname="com.william.radar.nativeapp.V036Test" time="0.001"/>
+  <testcase name="scanIdsSurviveTdwrRollover" classname="com.william.radar.nativeapp.V036Test" time="2.163"/>
+  <testcase name="holeRetryGivesUp" classname="com.william.radar.nativeapp.V036Test" time="0.655"/>
+  <testcase name="unfinishedTdwrRetireIsExtended" classname="com.william.radar.nativeapp.V036Test" time="1.926"/>
+  <testcase name="longPauseRecoversOldListedFile" classname="com.william.radar.nativeapp.V036Test" time="2.303"/>
+  <system-out><![CDATA[F4 TDWR: 10 frames, step 240 s, gaps [233, 245, 241, 234, 245, 241, 234, 245, 360]
+F10: SAILS sweeps [9:40 PM CT, 9:41 PM CT, 9:43 PM CT, 9:45 PM CT] before and after retire
+F9: [(Special Weather Statement, 0), (Wind Advisory, 1), (Tornado Watch, 1), (Severe Thunderstorm Warning, 2), (Severe Thunderstorm Warning, 2)]
+F8: late listing filled after 2 retries
+F1 case 1: 8 frames, step 240 s, worst gap 245 s; log:
+  1:32:05 PM CT tgftp rollover → TOKC_20261102_180811.bz2 (prev none)
+  1:32:06 PM CT tgftp: live file TOKC_20261102_180811.bz2 stale (gone from dir.list); dropped
+  1:32:06 PM CT tgftp rollover → TOKC_20261102_185010.bz2 (prev TOKC_20261102_184410.bz2)
+  1:32:06 PM CT backfill TOKC_20261102_183810.bz2: 2527 kB from tgftp
+  1:32:07 PM CT backfill TOKC_20261102_183210.bz2: 2484 kB from tgftp
+  1:32:07 PM CT backfill TOKC_20261102_182611.bz2: 2458 kB from tgftp
+F2: history 20261102_111314: 1238 kB of 3740 kB (33 %)
+F2: history 20261102_111645: 1243 kB of 3720 kB (33 %)
+F4 clear air: 10 frames, gaps [10, 10, 10, 10, 10, 10, 10, 10, 10] min
+F5 (L2Live ids): new ids 1 (new [1793645787000@1])
+F1 case 2: 10 frames, step 240 s, worst gap 299 s
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

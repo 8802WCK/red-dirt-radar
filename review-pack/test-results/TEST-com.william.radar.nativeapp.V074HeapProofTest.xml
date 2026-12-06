@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074HeapProofTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:39.003Z" hostname="grok-bot-vm-414098929" time="73.947">
+  <properties/>
+  <testcase name="twoHundredFramesFitThePhoneHeap" classname="com.william.radar.nativeapp.V074HeapProofTest" time="73.945"/>
+  <system-out><![CDATA[V074 heap feed: 205 archive volumes, 10 MB compressed; max heap 2147 MB
+V074 heap REF → VEL at 200 frames: 200 frames (200 VEL), peak +174 MB during the restore, at most 10 history volumes decoded, 10.1 MB read again (no disk cache in unit tests: worst case), 16 s, loading shown=true · Non-weather mask: 22.4 ms (115234 gates across 720 radials)
+V074 heap loop=200 detail=10 nw=true: 200 frames (190 archive, 2.2 MB images), 9 history volumes decoded, peak +136 MB, retained +118 MB, 22 s, 21 MB read · Non-weather mask: 22.4 ms (115234 gates across 720 radials)
+V074 heap loop=10 detail=10 nw=true: 10 frames (0 archive, 0.0 MB images), 9 history volumes decoded, peak +119 MB, retained +109 MB, 2 s, 1 MB read · Non-weather mask: 35.0 ms (115200 gates across 720 radials)
+V074 heap T1: retained 200 frames +118.3 MB − 10 frames +109.0 MB = 9.3 MB
+V074 heap loop=25 detail=25 nw=true: 25 frames (0 archive, 0.0 MB images), 24 history volumes decoded, peak +157 MB, retained +152 MB, 5 s, 1 MB read · Non-weather mask: 23.2 ms (115200 gates across 720 radials)
+V074 heap 0.7.3 design: 6.07 MB retained per frame → ~1215 MB at 200 frames; 0.7.4 at 200 frames: 118 MB retained, 136 MB peak
+V074 heap loop=200 detail=10 nw=false: 200 frames (190 archive, 2.1 MB images), 9 history volumes decoded, peak +136 MB, retained +116 MB, 15 s, 11 MB read · Non-weather mask: inactive
+V076-r2 RHO filter cost at 200 frames: ON peak +136 MB / retained +118 MB / 21.6 s vs OFF peak +136 MB / retained +116 MB / 15.2 s
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

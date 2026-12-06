@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V043Test" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:25.388Z" hostname="grok-bot-vm-414098929" time="1.846">
+  <properties/>
+  <testcase name="silentRepostOnlyWhenThisMessageWasTakenDown" classname="com.william.radar.nativeapp.V043Test" time="0.001"/>
+  <testcase name="syntheticDoubleSpikeRemoved" classname="com.william.radar.nativeapp.V043Test" time="0.018"/>
+  <testcase name="squallLineKept" classname="com.william.radar.nativeapp.V043Test" time="0.025"/>
+  <testcase name="vtecOfficeKeyFallsBackToSentWhenEndIsZeros" classname="com.william.radar.nativeapp.V043Test" time="0.0"/>
+  <testcase name="versionIs043OrLater" classname="com.william.radar.nativeapp.V043Test" time="0.0"/>
+  <testcase name="syntheticMidRangeSpikeRemoved" classname="com.william.radar.nativeapp.V043Test" time="0.008"/>
+  <testcase name="syntheticSingleSpikeRemoved" classname="com.william.radar.nativeapp.V043Test" time="0.01"/>
+  <testcase name="upgradeCancelsOldImmediatelyAndDoesNotRepostEveryPoll" classname="com.william.radar.nativeapp.V043Test" time="0.001"/>
+  <testcase name="ktlxReplayGateCountBarelyChanges" classname="com.william.radar.nativeapp.V043Test" time="1.152"/>
+  <testcase name="zeroBeginUpdateDoesNotReringOrLeaveOldNotice" classname="com.william.radar.nativeapp.V043Test" time="0.001"/>
+  <testcase name="broadEchoKept" classname="com.william.radar.nativeapp.V043Test" time="0.031"/>
+  <testcase name="filledAreaAdjacentToSpike" classname="com.william.radar.nativeapp.V043Test" time="0.018"/>
+  <testcase name="svr980UpdateAt1259DoesNotRing" classname="com.william.radar.nativeapp.V043Test" time="0.005"/>
+  <testcase name="isolatedSmallCellKept" classname="com.william.radar.nativeapp.V043Test" time="0.004"/>
+  <testcase name="vtecOfficeKeyUsesEndYearNotZeroBegin" classname="com.william.radar.nativeapp.V043Test" time="0.001"/>
+  <testcase name="tokcLiveSpikeRemovedIfVolumePresent" classname="com.william.radar.nativeapp.V043Test" time="0.569"/>
+  <system-out><![CDATA[KTLX 0.5° REF spike filter: 275698 → 275698 gates, removed 0.0% in 3.36 ms (stats radials=0 gates=0)
+KTLX 0.5° REF render 9 tiles after filter: 100.4 ms
+TOKC top radials before filter: [(297, 302.2119, 1388), (296, 301.24512, 1379), (121, 126.21094, 377), (347, 352.22168, 364), (91, 96.240234, 354), (97, 102.2168, 353), (135, 140.22949, 353), (146, 151.21582, 353), (147, 152.22656, 353), (140, 145.23926, 352)]
+TOKC longest: i=297 az=302.2119 ng=1390 gs=300 first=0 filled=1388 / 1390 radials=360
+TOKC range bins: [0-50km self=99% neigh=99%,99%,99%,99%, 50-100km self=100% neigh=93%,100%,90%,86%, 100-150km self=100% neigh=3%,98%,8%,2%, 150-200km self=100% neigh=0%,99%,0%,0%, 200-250km self=100% neigh=0%,99%,0%,0%, 250-300km self=100% neigh=0%,100%,0%,0%, 300-350km self=100% neigh=0%,100%,0%,0%, 350-400km self=100% neigh=0%,99%,0%,0%, 400-450km self=100% neigh=0%,100%,0%,0%]
+  neighbor az=299.22363 dAz=-2.99 filled=331
+  neighbor az=300.23438 dAz=-1.98 filled=326
+  neighbor az=301.24512 dAz=-0.97 filled=1379
+  neighbor az=303.22266 dAz=1.01 filled=329
+  neighbor az=304.2334 dAz=2.02 filled=312
+TOKC 9:11 PM CT: 113069 → 110684 gates, removed 2.109331470164236% (longest radial had 1388 filled gates; stats SpikeStats(radials=2, gates=2385, ms=1.668283))
+TOKC 9:11 PM CT moment 1: 203644 → 203644 gates, removed 0.0% (stats SpikeStats(radials=0, gates=0, ms=0.708201))
+TOKC 9:11 PM CT moment 2: 203644 → 203644 gates, removed 0.0% (stats SpikeStats(radials=0, gates=0, ms=0.708593))
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V032Test" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:25.704Z" hostname="grok-bot-vm-414098929" time="8.463">
+  <properties/>
+  <testcase name="loopStepsUploadNothing" classname="com.william.radar.nativeapp.V032Test" time="0.002"/>
+  <testcase name="lutRenderIdenticalAndFaster" classname="com.william.radar.nativeapp.V032Test" time="3.817"/>
+  <testcase name="foregroundIsVolatile" classname="com.william.radar.nativeapp.V032Test" time="0.016"/>
+  <testcase name="cancelAbortsHangingRequest" classname="com.william.radar.nativeapp.V032Test" time="4.314"/>
+  <testcase name="alertLayersSortByZ" classname="com.william.radar.nativeapp.V032Test" time="0.003"/>
+  <testcase name="bunkersMatchesMetPyOnOun20130531" classname="com.william.radar.nativeapp.V032Test" time="0.0"/>
+  <testcase name="alertsDrawWarningsOnTop" classname="com.william.radar.nativeapp.V032Test" time="0.004"/>
+  <testcase name="openMeteoProfileParse" classname="com.william.radar.nativeapp.V032Test" time="0.002"/>
+  <testcase name="cancelledParentCancelsRequest" classname="com.william.radar.nativeapp.V032Test" time="0.305"/>
+  <testcase name="mapStepsOnlyTouchOpacity" classname="com.william.radar.nativeapp.V032Test" time="0.0"/>
+  <testcase name="bunkersAnalyticProfile" classname="com.william.radar.nativeapp.V032Test" time="0.0"/>
+  <system-out><![CDATA[render benchmark (JVM, 9 tiles) REF full: direct 144 ms, LUT cold 206 ms, LUT warm 94 ms, 0/5107204 px differ
+render benchmark (JVM, 9 tiles) REF half: direct 54 ms, LUT cold 73 ms, LUT warm 37 ms, 0/1632832 px differ
+render benchmark (JVM, 9 tiles) VEL full: direct 123 ms, LUT cold 185 ms, LUT warm 79 ms, 0/5107204 px differ
+render benchmark (JVM, 9 tiles) VEL half: direct 40 ms, LUT cold 63 ms, LUT warm 27 ms, 0/1632832 px differ
+geometry LUT memory for both layouts: 40 MB; differing pixels 0 of 13480072
+hung request: v0.3.1 blocked 4101 ms (until its read timeout); v0.3.2 cancelled in 209 ms
+OUN 2013-05-31 18Z  Bunkers RM (NPW) from 262° at 21.6 kt; PW (MetPy) from 260° at 19.8 kt; v0.3.1 estimate from 262° at 25.6 kt (mean from 237° at 32.6 kt)
+v0.3.1 vs Bunkers RM vector difference 2.04 m/s
+v0.3.1 paint order (first = bottom): [Tornado Warning, Tornado Warning, Severe Thunderstorm Warning, Flash Flood Warning, Tornado Watch, Severe Thunderstorm Watch, Special Weather Statement, Flood Advisory, Wind Advisory, Flash Flood Watch, Extreme Wind Warning]
+v0.3.2 paint order (first = bottom): [Special Weather Statement, Flood Advisory, Wind Advisory, Tornado Watch, Severe Thunderstorm Watch, Flash Flood Watch, Extreme Wind Warning, Flash Flood Warning, Severe Thunderstorm Warning, Tornado Warning, Tornado Warning]
+Open-Meteo GFS 07Z (1 AM CST) Yukon-area profile: 11 levels to 9273 m AGL; Bunkers RM from 264° at 12 kt
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

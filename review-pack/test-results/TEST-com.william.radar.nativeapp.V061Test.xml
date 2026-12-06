@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V061Test" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:17.176Z" hostname="grok-bot-vm-414098929" time="0.535">
+  <properties/>
+  <testcase name="windyPushSendsTheFieldOnlyWhenItChanges" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="zoomedInArrowsStayDense" classname="com.william.radar.nativeapp.V061Test" time="0.168"/>
+  <testcase name="lowZoomSpacingAndLengthEvenAcrossLatitudes" classname="com.william.radar.nativeapp.V061Test" time="0.046"/>
+  <testcase name="zoomedInSpacingStopsAtTheHrrrGrid" classname="com.william.radar.nativeapp.V061Test" time="0.038"/>
+  <testcase name="orderRepairLiftsTheWindyLayersBackOverTheRadar" classname="com.william.radar.nativeapp.V061Test" time="0.003"/>
+  <testcase name="repairRunsAtTheEndOfABatch" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="latticeStaysPutWhenPanning" classname="com.william.radar.nativeapp.V061Test" time="0.004"/>
+  <testcase name="radarReAddedAfterTheArrowsGoesUnderThem" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="anchorIsAlwaysALayerInTheStyle" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="aThrowingBatchIsNotMaskedAndNotRepaired" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="inspectFollowsTheShownFrameAndSamplesOncePerFrame" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="staleCacheNeverHandsMapLibreAMissingAnchor" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="cachedListMatchesTheRealListInsideABatch" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="versionIs061" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="lastViolationClearsOnceTheOrderIsGood" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="arrowsKeepScreenSpacingAtEveryZoom" classname="com.william.radar.nativeapp.V061Test" time="0.134"/>
+  <testcase name="aBatchReadsTheLayerListTwice" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="rebuildOnlyOnAZoomStepOrABigPan" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="violationsReadTheRealList" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="windyViewIsVolatile" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <testcase name="inspectKeepsAStormSampleAndNothingMeansNoText" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="realOrderAfterEverySequence" classname="com.william.radar.nativeapp.V061Test" time="0.002"/>
+  <testcase name="zoomRebuildsFromTheCachedGridsWithoutDownloading" classname="com.william.radar.nativeapp.V061Test" time="0.132"/>
+  <testcase name="arrowLengthAndCalm" classname="com.william.radar.nativeapp.V061Test" time="0.001"/>
+  <testcase name="missingAnchorPutsALayerOnTopInMapLibre" classname="com.william.radar.nativeapp.V061Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,83 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.plugin.compose' }
+def ks = new Properties(); def kf = file('../../android/keystore/keystore.properties'); if (kf.exists()) ks.load(new FileInputStream(kf))
+android {
+  namespace 'com.william.radar.nativeapp'
+  compileSdk 37
+  defaultConfig { applicationId 'com.william.radar.nativeapp'; minSdk 26; targetSdk 37; versionCode 51; versionName '0.8.5-beta'
+    ndk { abiFilters 'arm64-v8a' } }
+  signingConfigs { release { storeFile file('../../android/keystore/release.jks'); storePassword ks['storePassword']; keyAlias ks['keyAlias']; keyPassword ks['keyPassword'] } }
+  buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release }
+    debug { applicationIdSuffix '.debug' } }
+  buildFeatures { compose true; buildConfig true }   // v0.3.6 (S3): BuildConfig.VERSION_NAME in the NWS User-Agent
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  testOptions { unitTests.returnDefaultValues = true; unitTests.includeAndroidResources = true }
+}
+dependencies {
+  implementation platform('androidx.compose:compose-bom:2026.09.00')
+  implementation 'androidx.compose.material3:material3'
+  implementation 'androidx.compose.ui:ui'
+  implementation 'androidx.activity:activity-compose:1.13.0'
+  implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.11.0'
+  implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0'
+  implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
+  implementation 'androidx.work:work-runtime-ktx:2.10.5'
+  implementation 'org.maplibre.gl:android-sdk:13.7.1'
+  implementation 'com.squareup.okhttp3:okhttp:5.5.1'
+  implementation 'org.apache.commons:commons-compress:1.28.0'
+  implementation 'org.locationtech.jts:jts-core:1.20.0'   // v0.3.6: dissolve watch county zones into one outline
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.robolectric:robolectric:4.17'
+  testImplementation platform('androidx.compose:compose-bom:2026.09.00')
+  testImplementation 'androidx.compose.ui:ui-test-junit4'
+  debugImplementation 'androidx.compose.ui:ui-test-manifest'
+  testImplementation 'org.json:json:20250517'
+  testImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0'
+}
+
+// ---------- v0.3.6: real-data test fixtures (public NOAA / Unidata archive files, checksummed) ----------
+// ./gradlew fetchFixtures          download what is missing into fixtures/ (or -PfixturesDir=/path), verify every sha256
+// ./gradlew fetchFixtures -PfixturesOnly=l3/norman   only paths starting with that prefix
+// Unit tests read the same directory (system property fixtures.dir). A missing fixture SKIPS locally and FAILS with -Pci (v0.3.6 T2).
+// Live-network tests run only with -Plive (system property live=1).
+def fixturesDir = file(project.findProperty('fixturesDir') ?: "$rootDir/fixtures")
+android.testOptions.unitTests.all {
+  // v0.4.4: the real-data render/mask checks (V044Test) parse every TOKC/KTLX/El Reno volume; Gradle's default 512 MB
+  // test heap ran out late in the full suite (OutOfMemoryError), so the test JVM gets 2 GB. App code is not affected.
+  maxHeapSize = '2g'
+  systemProperty 'fixtures.dir', fixturesDir.absolutePath
+  if (project.hasProperty('live')) systemProperty 'live', '1'
+  if (project.hasProperty('ci')) systemProperty 'ci', '1'      // v0.3.6 (T2): missing fixtures fail instead of skip
+  if (project.hasProperty('v035probe')) systemProperty 'v035probe', '1'
+}
+tasks.register('fetchFixtures') {
+  group 'verification'; description 'Download and checksum-verify the real-data unit-test fixtures (fixtures-manifest.tsv)'
+  doLast {
+    def manifest = file("$rootDir/fixtures-manifest.tsv"); def only = project.findProperty('fixturesOnly') ?: ''
+    def sha = { byte[] b -> java.security.MessageDigest.getInstance('SHA-256').digest(b).encodeHex().toString() }
+    def get = { String u ->
+      def range = null; if (u.contains('#bytes=')) { range = u.substring(u.indexOf('#bytes=') + 7); u = u.substring(0, u.indexOf('#')) }
+      def c = (HttpURLConnection) new URL(u).openConnection(); c.setRequestProperty('User-Agent', 'RedDirtRadar fixtures (trey1979@mail.grokbot.com)')
+      c.connectTimeout = 30000; c.readTimeout = 120000; if (range) c.setRequestProperty('Range', "bytes=$range")
+      if (c.responseCode >= 300) throw new GradleException("HTTP ${c.responseCode} for $u"); c.inputStream.withStream { it.bytes } }
+    int ok = 0, got = 0; def bad = [], noSrc = []
+    manifest.eachLine { line ->
+      if (line.startsWith('#') || line.trim().isEmpty()) return
+      def (rel, want, size, url) = line.split('\t') as List
+      if (!rel.startsWith(only)) return
+      def f = new File(fixturesDir, rel)
+      if (f.exists() && f.length() == size as long && sha(f.bytes) == want) { ok++; return }
+      // v0.3.6.2: url '-' = saved by the author, no permanent public source (tgftp rotates files out)
+      if (url == '-') { noSrc << rel; return }
+      byte[] b
+      if (url == 'vendored') b = file("src/test/fixtures-vendored/$rel").bytes
+      else { def out = new ByteArrayOutputStream(); url.split(' \\+ ').each { out.write(get(it.trim())) }; b = out.toByteArray() }
+      if (sha(b) != want) { bad << rel; return }
+      f.parentFile.mkdirs(); f.bytes = b; got++
+    }
+    logger.lifecycle("fixtures in ${fixturesDir}: ${ok} already present, ${got} downloaded, ${bad.size()} failed")
+    if (noSrc) logger.lifecycle("${noSrc.size()} fixtures have no public source (url '-'); their tests skip, or fail with -Pci")
+    if (bad) throw new GradleException("checksum mismatch: ${bad.join(', ')}")
+  }
+}
+// v0.3.6 (T2): the spec's name for the same task
+tasks.register('fetchTestData') { group 'verification'; description 'Alias of fetchFixtures'; dependsOn 'fetchFixtures' }

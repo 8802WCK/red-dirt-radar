@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.TokcProbeTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:30:16.377Z" hostname="grok-bot-vm-414098929" time="0.114">
+  <properties/>
+  <testcase name="probe" classname="com.william.radar.nativeapp.TokcProbeTest" time="0.114"/>
+  <system-out><![CDATA[TOKC TOKC_20261102_051547.bz2: icao TOKC lat 35.2760009765625 lon -97.51000213623047 h 398 vcp 90 records 43 cuts 14 complete false
+  cut 1 el 0.48 radials 360 complete true moments [REF] nyq 4.3383303 azRes 2 REF:ng 1390 first 0 gs 300 max 417 km
+  cut 2 el 0.48 radials 360 complete true moments [REF, SW, VEL] nyq 15.864712 azRes 2 REF:ng 592 first 0 gs 150 max 88 km | VEL:ng 592 first 0 gs 150 max 88 km | SW:ng 592 first 0 gs 150 max 88 km
+  cut 3 el 0.97 radials 360 complete true moments [REF, SW, VEL] nyq 15.864712 azRes 2 REF:ng 592 first 0 gs 150 max 88 km | VEL:ng 592 first 0 gs 150 max 88 km | SW:ng 592 first 0 gs 150 max 88 km
+  cut 4 el 2.46 radials 360 complete true moments [REF, SW, VEL] nyq 15.864712 azRes 2 REF:ng 592 first 0 gs 150 max 88 km | VEL:ng 592 first 0 gs 150 max 88 km | SW:ng 592 first 0 gs 150 max 88 km
+  cut 5 el 5.98 radials 360 complete true moments [REF, SW, VEL] nyq 22.070356 azRes 2 REF:ng 592 first 0 gs 150 max 88 km | VEL:ng 592 first 0 gs 150 max 88 km | SW:ng 592 first 0 gs 150 max 88 km
+  cut 6 el 9.98 radials 360 complete true moments [REF, SW, VEL] nyq 22.070356 azRes 2 REF:ng 592 first 0 gs 150 max 88 km | VEL:ng 592 first 0 gs 150 max 88 km | SW:ng 592 first 0 gs 150 max 88 km
+  cut 7 el 14.99 radials 360 complete true moments [REF, SW, VEL] nyq 15.864712 azRes 2 REF:ng 538 first 0 gs 150 max 80 km | VEL:ng 538 first 0 gs 150 max 80 km | SW:ng 538 first 0 gs 150 max 80 km
+  cut 8 el 20.00 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 411 first 0 gs 150 max 61 km | VEL:ng 411 first 0 gs 150 max 61 km | SW:ng 411 first 0 gs 150 max 61 km
+  cut 9 el 24.96 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 333 first 0 gs 150 max 49 km | VEL:ng 333 first 0 gs 150 max 49 km | SW:ng 333 first 0 gs 150 max 49 km
+  cut 10 el 29.97 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 280 first 0 gs 150 max 42 km | VEL:ng 280 first 0 gs 150 max 42 km | SW:ng 280 first 0 gs 150 max 42 km
+  cut 11 el 34.98 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 246 first 0 gs 150 max 36 km | VEL:ng 246 first 0 gs 150 max 36 km | SW:ng 246 first 0 gs 150 max 36 km
+  cut 12 el 39.99 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 220 first 0 gs 150 max 33 km | VEL:ng 220 first 0 gs 150 max 33 km | SW:ng 220 first 0 gs 150 max 33 km
+  cut 13 el 45.00 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 200 first 0 gs 150 max 30 km | VEL:ng 200 first 0 gs 150 max 30 km | SW:ng 200 first 0 gs 150 max 30 km
+  cut 14 el 49.97 radials 360 complete true moments [REF, SW, VEL] nyq 18.358154 azRes 2 REF:ng 185 first 0 gs 150 max 27 km | VEL:ng 185 first 0 gs 150 max 27 km | SW:ng 185 first 0 gs 150 max 27 km
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

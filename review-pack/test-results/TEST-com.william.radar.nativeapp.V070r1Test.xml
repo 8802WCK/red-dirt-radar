@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V070r1Test" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:31.593Z" hostname="grok-bot-vm-414098929" time="0.658">
+  <properties/>
+  <testcase name="renderStopsWhenCancelled" classname="com.william.radar.nativeapp.V070r1Test" time="0.358"/>
+  <testcase name="sliderLabelSaysWhatIsOnScreen" classname="com.william.radar.nativeapp.V070r1Test" time="0.0"/>
+  <testcase name="cacheCleanupRunsOffTheCallingThread" classname="com.william.radar.nativeapp.V070r1Test" time="0.001"/>
+  <testcase name="fetcherWithoutOptionalsKeepsFileOrderAndFailsWhole" classname="com.william.radar.nativeapp.V070r1Test" time="0.019"/>
+  <testcase name="aRefusalPartWayKeepsTheMessagesAlreadyDownloaded" classname="com.william.radar.nativeapp.V070r1Test" time="0.126"/>
+  <testcase name="retryWaitFollowsTheRefusal" classname="com.william.radar.nativeapp.V070r1Test" time="0.0"/>
+  <testcase name="sharedFieldsAreVolatileAndTheRequestCounterAtomic" classname="com.william.radar.nativeapp.V070r1Test" time="0.0"/>
+  <testcase name="aRefusedGustIsGustNaAndAskedAgainLater" classname="com.william.radar.nativeapp.V070r1Test" time="0.152"/>
+  <testcase name="lightDataDoesNotFlapAroundTheThreshold" classname="com.william.radar.nativeapp.V070r1Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0372Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:33:00.693Z" hostname="grok-bot-vm-414098929" time="45.874">
+  <properties/>
+  <testcase name="holdAndKeepUseSameToleranceMappedOnly" classname="com.william.radar.nativeapp.V0372Test" time="0.001"/>
+  <testcase name="newestLongRangeKeptWhenShortFollows" classname="com.william.radar.nativeapp.V0372Test" time="4.4"/>
+  <testcase name="shortRangeCueRefOnly" classname="com.william.radar.nativeapp.V0372Test" time="0.0"/>
+  <testcase name="velSrvSwUnfilteredUnderLong" classname="com.william.radar.nativeapp.V0372Test" time="9.015"/>
+  <testcase name="versionIs0372" classname="com.william.radar.nativeapp.V0372Test" time="0.001"/>
+  <testcase name="tokcReplayAllMomentsLongAndAll" classname="com.william.radar.nativeapp.V0372Test" time="32.457"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

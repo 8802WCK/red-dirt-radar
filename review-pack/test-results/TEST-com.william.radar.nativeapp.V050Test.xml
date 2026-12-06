@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V050Test" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:37:31.158Z" hostname="grok-bot-vm-414098929" time="3.748">
+  <properties/>
+  <testcase name="interferenceMaskedGatesNeverBlendIn" classname="com.william.radar.nativeapp.V050Test" time="0.096"/>
+  <testcase name="gapsAreNotBridged" classname="com.william.radar.nativeapp.V050Test" time="0.024"/>
+  <testcase name="overlapRadialsAtSweepStartAndEndAreSkipped" classname="com.william.radar.nativeapp.V050Test" time="0.067"/>
+  <testcase name="coreTileFilteringOnlyForSmoothedRefAndSw" classname="com.william.radar.nativeapp.V050Test" time="0.001"/>
+  <testcase name="rangeFoldedAndBelowThresholdEdgesStayWhereClassicHasThem" classname="com.william.radar.nativeapp.V050Test" time="0.1"/>
+  <testcase name="gpuProbeEffectKeysOnTheDiagnosticSwitchOnly" classname="com.william.radar.nativeapp.V050Test" time="0.004"/>
+  <testcase name="smoothRendererIsSmoothRenderPerTileAndTimed" classname="com.william.radar.nativeapp.V050Test" time="1.541"/>
+  <testcase name="slowGuardNeedsThreeSlowRendersInARow" classname="com.william.radar.nativeapp.V050Test" time="0.001"/>
+  <testcase name="versionIs050OrLater" classname="com.william.radar.nativeapp.V050Test" time="0.0"/>
+  <testcase name="rangeAndAzimuthAreBilinear" classname="com.william.radar.nativeapp.V050Test" time="0.055"/>
+  <testcase name="mapCoreFilterFollowsTheShownFrame" classname="com.william.radar.nativeapp.V050Test" time="0.002"/>
+  <testcase name="smoothOrClassicDecision" classname="com.william.radar.nativeapp.V050Test" time="0.0"/>
+  <testcase name="smoothDoesNotDependOnTheGpuCheck" classname="com.william.radar.nativeapp.V050Test" time="0.001"/>
+  <testcase name="velocityFoldIsNeverBlendedIntoAZeroLine" classname="com.william.radar.nativeapp.V050Test" time="0.08"/>
+  <testcase name="versionLineageCompare" classname="com.william.radar.nativeapp.V050Test" time="0.0"/>
+  <testcase name="constantFieldWithHolesIsIdenticalToClassic" classname="com.william.radar.nativeapp.V050Test" time="0.023"/>
+  <testcase name="wrapAtZeroAndThreeSixty" classname="com.william.radar.nativeapp.V050Test" time="0.007"/>
+  <testcase name="fallbackRendererDrawsTheFrameAnyway" classname="com.william.radar.nativeapp.V050Test" time="0.003"/>
+  <testcase name="noNewExtremesNoInventedCouplets" classname="com.william.radar.nativeapp.V050Test" time="0.138"/>
+  <testcase name="realTokcAndKtlxAllProducts" classname="com.william.radar.nativeapp.V050Test" time="1.604"/>
+  <system-out><![CDATA[full layout KTLX REF (JVM, warm): Classic 99 ms, Smooth 107 ms
+TOKC TOKC_20261103_025206.bz2 REF el22: drawn 24718, blended 75.8 %
+TOKC TOKC_20261103_025206.bz2 VEL el22: drawn 43860, blended 45.6 %
+TOKC TOKC_20261103_025206.bz2 SRV el22: drawn 43860, blended 46.3 %
+TOKC TOKC_20261103_025206.bz2 SW el22: drawn 42640, blended 8.2 %
+KTLX 1101 REF el1: drawn 42563, blended 65.2 %
+KTLX 1101 VEL el2: drawn 62100, blended 53.3 %
+KTLX 1101 SRV el2: drawn 62100, blended 53.7 %
+KTLX 1101 SW el2: drawn 61317, blended 46.8 %
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

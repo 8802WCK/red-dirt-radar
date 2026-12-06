@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.4.5 (alarm polish): monochrome status-bar icon for the storm-mode notice (radar sweep). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <path android:fillColor="#FFFFFFFF" android:pathData="M12,2A10,10 0,1 0,22 12h-2A8,8 0,1 1,12 4V2zM12,6A6,6 0,1 0,18 12h-2A4,4 0,1 1,12 8V6zM12,10a2,2 0,1 0,2 2h-2v-2zM12,12L21,4.5 22.3,6 12,12z"/>
+</vector>

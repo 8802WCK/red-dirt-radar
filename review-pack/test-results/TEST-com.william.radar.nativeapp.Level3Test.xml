@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.Level3Test" tests="5" skipped="1" failures="0" errors="0" timestamp="2026-11-29T19:29:20.891Z" hostname="grok-bot-vm-414098929" time="4.08">
+  <properties/>
+  <testcase name="positionsMatchTabularAzRan" classname="com.william.radar.nativeapp.Level3Test" time="0.09"/>
+  <testcase name="matchesMetPy" classname="com.william.radar.nativeapp.Level3Test" time="0.02"/>
+  <testcase name="geojsonLayers" classname="com.william.radar.nativeapp.Level3Test" time="0.01"/>
+  <testcase name="liveFilesDecode" classname="com.william.radar.nativeapp.Level3Test" time="0.004">
+    <skipped message="org.junit.AssumptionViolatedException: live-network test (run with -Plive)" type="org.junit.AssumptionViolatedException">org.junit.AssumptionViolatedException: live-network test (run with -Plive)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.william.radar.nativeapp.Fix.live(Fix.kt:35)
+	at com.william.radar.nativeapp.Level3Test.liveFilesDecode(Level3Test.kt:74)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestExecutor.runRequest(JUnitTestExecutor.java:174)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestExecutor.accept(JUnitTestExecutor.java:84)
+	at org.gradle.api.internal.tasks.testing.junit.JUnitTestExecutor.accept(JUnitTestExecutor.java:47)
+	at org.gradle.api.internal.tasks.testing.junit.AbstractJUnitTestDefinitionProcessor.processTestDefinition(AbstractJUnitTestDefinitionProcessor.java:65)
+	at org.gradle.api.internal.tasks.testing.SuiteTestDefinitionProcessor.processTestDefinition(SuiteTestDefinitionProcessor.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.dispatch.MethodInvocation.invokeOn(MethodInvocation.java:77)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:28)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:19)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:88)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.processTestDefinition(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$2.run(TestWorker.java:178)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:126)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+</skipped>
+  </testcase>
+  <testcase name="overlayOnLevel2" classname="com.william.radar.nativeapp.Level3Test" time="3.956"/>
+  <system-out><![CDATA[L3 STI graphic vs tabular AZ/RAN: 6590 cells, worst |Δaz| 0.82° (beyond 10 nm), worst |Δrange| 0.57 nm (tab is rounded to 1°/1 nm)
+L3 vs MetPy: 84 files, 1099 storm cells (pos/past/forecast), 124 TVS/MDA features identical; 0 missing
+L3 geojson kinds {past=20, fc=17, tick=35, cell=28, tvs=1, mda=1}
+L3 overlay KTLX20230227_035534_V06: 28 STI cells, 28 with ≥30 dBZ within 5 km; 1 MDA features; STI vol 9:55 PM CT, L2 scan 9:55 PM CT
+L3 overlay KTLX20240428_024012_V06: 62 STI cells, 62 with ≥30 dBZ within 5 km; 12 MDA features; STI vol 9:40 PM CT, L2 scan 9:40 PM CT
+wrote storm_tracks_archived.png
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

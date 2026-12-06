@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Polygon", "coordinates": [[[-97.62, 35.38], [-97.54, 35.63], [-97.26, 35.38], [-97.62, 35.38]]]}, "properties": {"event": "Severe Thunderstorm Warning", "sent": "2026-11-02T13:20:00-06:00", "expires": "2026-11-02T13:45:00-06:00"}}]}

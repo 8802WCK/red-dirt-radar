@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074r1Test" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:42:20.343Z" hostname="grok-bot-vm-414098929" time="1.88">
+  <properties/>
+  <testcase name="roughFixNeverReplacesAGoodStoredFix" classname="com.william.radar.nativeapp.V074r1Test" time="0.001"/>
+  <testcase name="pastDayListingCachedOnlyAfter30Minutes" classname="com.william.radar.nativeapp.V074r1Test" time="1.874"/>
+  <testcase name="archiveSlotCoordinatesOnlyForANewTile" classname="com.william.radar.nativeapp.V074r1Test" time="0.001"/>
+  <testcase name="amberNoteDropsItsSeparatorOnItsOwnLine" classname="com.william.radar.nativeapp.V074r1Test" time="0.001"/>
+  <testcase name="nextPhaseRightAfterAPhaseIsTheFollowingOne" classname="com.william.radar.nativeapp.V074r1Test" time="0.0"/>
+  <testcase name="diskCacheIsSizedToTheLoop" classname="com.william.radar.nativeapp.V074r1Test" time="0.002"/>
+  <testcase name="tdwrLoopsAreCappedAndTheHelpLineSaysSo" classname="com.william.radar.nativeapp.V074r1Test" time="0.0"/>
+  <testcase name="scrubberPrintsTheDateOnceAFrameIs12HoursOld" classname="com.william.radar.nativeapp.V074r1Test" time="0.0"/>
+  <testcase name="windyLinesCountWrappedLinesAtTheWidth" classname="com.william.radar.nativeapp.V074r1Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V073Test" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:34.787Z" hostname="grok-bot-vm-414098929" time="1.268">
+  <properties/>
+  <testcase name="noteOnlyWithinTwoHoursOfDawnOrDusk" classname="com.william.radar.nativeapp.V073Test" time="0.008"/>
+  <testcase name="elevationLabelIsTheCommandedAngle" classname="com.william.radar.nativeapp.V073Test" time="0.0"/>
+  <testcase name="clearAirHintOnlyForClearAirVcps" classname="com.william.radar.nativeapp.V073Test" time="0.0"/>
+  <testcase name="tracksPillOnlyWhenOnAndNotPlaying" classname="com.william.radar.nativeapp.V073Test" time="0.001"/>
+  <testcase name="versionIs073" classname="com.william.radar.nativeapp.V073Test" time="0.0"/>
+  <testcase name="compositeSyncHonoursCompShown" classname="com.william.radar.nativeapp.V073Test" time="0.0"/>
+  <testcase name="oneWindLineWithTheTimeOnce" classname="com.william.radar.nativeapp.V073Test" time="0.001"/>
+  <testcase name="noteOffInTheSmallHoursOnFromDawnMinusTwo" classname="com.william.radar.nativeapp.V073Test" time="0.001"/>
+  <testcase name="realKamaVolumesPrintOneTilt" classname="com.william.radar.nativeapp.V073Test" time="1.257"/>
+  <testcase name="compositeStepsAsideUnderFreshLevel2" classname="com.william.radar.nativeapp.V073Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

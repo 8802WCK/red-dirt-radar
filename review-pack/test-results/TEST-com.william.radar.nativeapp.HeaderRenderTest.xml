@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.HeaderRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:29:06.840Z" hostname="grok-bot-vm-414098929" time="5.324">
+  <properties/>
+  <testcase name="renderHeaders" classname="com.william.radar.nativeapp.HeaderRenderTest" time="5.32"/>
+  <system-out><![CDATA[HeaderRender header_collapsed.png 1344x2991
+HeaderRender header_expanded.png 1344x2991
+HeaderRender header_norman_meso_collapsed.png 1344x2991
+HeaderRender header_norman_meso_expanded.png 1344x2991
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

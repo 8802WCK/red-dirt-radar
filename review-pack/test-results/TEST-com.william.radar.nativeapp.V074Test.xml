@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074Test" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:40:52.959Z" hostname="grok-bot-vm-414098929" time="79.929">
+  <properties/>
+  <testcase name="pooledDecoderGivesTheIdenticalVolume" classname="com.william.radar.nativeapp.V074Test" time="47.401"/>
+  <testcase name="compositeGraceOnArchiveFallbackOnly" classname="com.william.radar.nativeapp.V074Test" time="0.002"/>
+  <testcase name="liteImageRoundTripsExactly" classname="com.william.radar.nativeapp.V074Test" time="0.027"/>
+  <testcase name="pooledDecoderAllocatesFarLess" classname="com.william.radar.nativeapp.V074Test" time="17.969"/>
+  <testcase name="tiltChipSelection" classname="com.william.radar.nativeapp.V074Test" time="0.001"/>
+  <testcase name="compactAndRestoreArchiveVolumes" classname="com.william.radar.nativeapp.V074Test" time="2.807"/>
+  <testcase name="versionIs074" classname="com.william.radar.nativeapp.V074Test" time="0.0"/>
+  <testcase name="nextPhaseIsAfterTheStartAndWithinAMonth" classname="com.william.radar.nativeapp.V074Test" time="0.004"/>
+  <testcase name="windyLinesFromWorstCaseOnly" classname="com.william.radar.nativeapp.V074Test" time="0.025"/>
+  <testcase name="loopBudgetCapsLongLoops" classname="com.william.radar.nativeapp.V074Test" time="0.0"/>
+  <testcase name="archiveFramesOfRealVolumes" classname="com.william.radar.nativeapp.V074Test" time="3.824"/>
+  <testcase name="headerAgeLineBothStates" classname="com.william.radar.nativeapp.V074Test" time="0.001"/>
+  <testcase name="scrubberBackLabel" classname="com.william.radar.nativeapp.V074Test" time="0.0"/>
+  <testcase name="elLabelToleranceIsQuarterDegree" classname="com.william.radar.nativeapp.V074Test" time="0.0"/>
+  <testcase name="pooledDecoderFallsBackOnDamagedRecords" classname="com.william.radar.nativeapp.V074Test" time="3.487"/>
+  <testcase name="compositeHiddenOnlyInClearAirNexrad" classname="com.william.radar.nativeapp.V074Test" time="0.0"/>
+  <testcase name="approxLocationCappedAt25Km" classname="com.william.radar.nativeapp.V074Test" time="0.001"/>
+  <testcase name="tiltChipsUseCommandedAnglesOnKama" classname="com.william.radar.nativeapp.V074Test" time="1.289"/>
+  <testcase name="archiveVolumesReadOnlyTheirFirstSweep" classname="com.william.radar.nativeapp.V074Test" time="3.072"/>
+  <testcase name="longLoopsPlayFaster" classname="com.william.radar.nativeapp.V074Test" time="0.001"/>
+  <testcase name="moonPhasesMatchUsno" classname="com.william.radar.nativeapp.V074Test" time="0.013"/>
+  <testcase name="loopLengthChoicesAndUpgrade" classname="com.william.radar.nativeapp.V074Test" time="0.002"/>
+  <system-out><![CDATA[V074 decoder pooling, 5 real volumes (22.4 MB): allocated 1573 MB → 718 MB; time 3056 ms → 2892 ms
+V074 compaction: 12 volumes, 9 MB of bytes dropped
+px 560 → 1
+px 559 → 2
+px 330 → 2
+px 329 → 3
+V074 archive images (640², real REF 0.5°): 23 kB, 23 kB, 12 kB, 5 kB, 6 kB, 13 kB; max 23 kB vs planning 120 kB
+V074 tilts KAMA20261122_061745_V06: measured [0.5, 0.8, 1.2, 1.8, 2.4, 3.0, 4.4] → chips [0.5, 0.9, 1.3, 1.8, 2.4, 3.1, 4.5] (VCP 34: [0.48339844, 0.48339844, 0.87890625, 0.87890625, 1.2744141, 1.2744141, 1.8017578, 2.4169922, 3.0761719, 4.482422])
+V074 tilts KAMA20261122_064435_V06: measured [0.4, 0.8, 1.2, 1.8, 2.4, 3.0, 4.5] → chips [0.5, 0.9, 1.3, 1.8, 2.4, 3.1, 4.5] (VCP 34: [0.48339844, 0.48339844, 0.87890625, 0.87890625, 1.2744141, 1.2744141, 1.8017578, 2.4169922, 3.0761719, 4.482422])
+V074 data per loop volume (KTLX Nov 2, 12 volumes, REF 0.5°): normal 1.50 MB, archive tier 0.80 MB (−47 %)
+V074 frameMsFor (Slow / Normal / Fast): 10 → 600 / 300 / 180, 25 → 600 / 300 / 180, 50 → 300 / 150 / 90, 100 → 200 / 100 / 80, 200 → 200 / 100 / 80
+V074 200-frame pass at Normal: 21.4 s (0.7.3 speed would be 202.0 s)
+V074 moon phases: 12 USNO phase times, worst 9.492183333333333 min; illumination at local noon vs USNO fracillum worst 0.6 points
+V074 estimates: 7 → ~27 min · first load ~10 MB, 14 → ~59 min · first load ~20 MB, 21 → ~2 h · first load ~20 MB, 30 → ~2 h · first load ~30 MB, 50 → ~4 h · first load ~50 MB, 75 → ~6 h · first load ~70 MB | clear-air 200 → ~30 h · first load ~170 MB
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

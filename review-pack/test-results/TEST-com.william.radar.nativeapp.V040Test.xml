@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V040Test" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:34:25.216Z" hostname="grok-bot-vm-414098929" time="0.026">
+  <properties/>
+  <testcase name="archiveKeyAdoption" classname="com.william.radar.nativeapp.V040Test" time="0.007"/>
+  <testcase name="dedupeSameIdDoesNotRering" classname="com.william.radar.nativeapp.V040Test" time="0.014"/>
+  <testcase name="areaParamIncludesNeighbors" classname="com.william.radar.nativeapp.V040Test" time="0.002"/>
+  <testcase name="sameVtecUpdateIsSilentRefresh" classname="com.william.radar.nativeapp.V040Test" time="0.001"/>
+  <testcase name="polygonMatchYukonNotTulsa" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="versionIs040" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="svrAndFfwOptional" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="placeStoreRoundTripAndCap" classname="com.william.radar.nativeapp.V040Test" time="0.001"/>
+  <testcase name="cancelReplacedExpiredNotHits" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="seenRoundTrip" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="tornadoWatchStartsStormModeWithoutNotification" classname="com.william.radar.nativeapp.V040Test" time="0.001"/>
+  <testcase name="pointsIncludeGpsAndPlaces" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <testcase name="uiFrameIndexFollowsShownKey" classname="com.william.radar.nativeapp.V040Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

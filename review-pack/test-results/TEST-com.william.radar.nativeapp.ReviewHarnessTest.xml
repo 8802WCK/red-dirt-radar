@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.ReviewHarnessTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:29:44.988Z" hostname="grok-bot-vm-414098929" time="31.386">
+  <properties/>
+  <testcase name="hard" classname="com.william.radar.nativeapp.ReviewHarnessTest" time="15.727"/>
+  <testcase name="azFix" classname="com.william.radar.nativeapp.ReviewHarnessTest" time="0.603"/>
+  <testcase name="harness" classname="com.william.radar.nativeapp.ReviewHarnessTest" time="15.056"/>
+  <system-out><![CDATA[seed 1 vt 45 hole 1.5 km: APP wrong    91 inflated     0 | L1 wrong    91 inflated     0
+seed 1 vt 60 hole 2.0 km: APP wrong    90 inflated     0 | L1 wrong    90 inflated     0
+seed 1 vt 70 hole 2.5 km: APP wrong   100 inflated     0 | L1 wrong   100 inflated     0
+seed 2 vt 45 hole 1.5 km: APP wrong    89 inflated     0 | L1 wrong    89 inflated     0
+seed 2 vt 60 hole 2.0 km: APP wrong    91 inflated     0 | L1 wrong    91 inflated     0
+seed 2 vt 70 hole 2.5 km: APP wrong   102 inflated     0 | L1 wrong   102 inflated     0
+seed 3 vt 45 hole 1.5 km: APP wrong    88 inflated     0 | L1 wrong    88 inflated     0
+seed 3 vt 60 hole 2.0 km: APP wrong    89 inflated     0 | L1 wrong    89 inflated     0
+seed 3 vt 70 hole 2.5 km: APP wrong    89 inflated     0 | L1 wrong    89 inflated     0
+seed 4 vt 45 hole 1.5 km: APP wrong    82 inflated     0 | L1 wrong    82 inflated     0
+seed 4 vt 60 hole 2.0 km: APP wrong    93 inflated     0 | L1 wrong    93 inflated     0
+seed 4 vt 70 hole 2.5 km: APP wrong   103 inflated     0 | L1 wrong   103 inflated     0
+seed 5 vt 45 hole 1.5 km: APP wrong    86 inflated     0 | L1 wrong    86 inflated     0
+seed 5 vt 60 hole 2.0 km: APP wrong    95 inflated     0 | L1 wrong    95 inflated     0
+seed 5 vt 70 hole 2.5 km: APP wrong    98 inflated     0 | L1 wrong    98 inflated     0
+seed 6 vt 45 hole 1.5 km: APP wrong    86 inflated     0 | L1 wrong    86 inflated     0
+seed 6 vt 60 hole 2.0 km: APP wrong    86 inflated     0 | L1 wrong    86 inflated     0
+seed 6 vt 70 hole 2.5 km: APP wrong   105 inflated     0 | L1 wrong   105 inflated     0
+seed 7 vt 45 hole 1.5 km: APP wrong    85 inflated     0 | L1 wrong    85 inflated     0
+seed 7 vt 60 hole 2.0 km: APP wrong    89 inflated     0 | L1 wrong    89 inflated     0
+seed 7 vt 70 hole 2.5 km: APP wrong    87 inflated     0 | L1 wrong    87 inflated     0
+seed 8 vt 45 hole 1.5 km: APP wrong    82 inflated     0 | L1 wrong    82 inflated     0
+seed 8 vt 60 hole 2.0 km: APP wrong    80 inflated     0 | L1 wrong    80 inflated     0
+seed 8 vt 70 hole 2.5 km: APP wrong    90 inflated     0 | L1 wrong    90 inflated     0
+worst inflated-gate count: APP 0, L1 0
+REF cut 1 app azIndex (3600 bins): radials never drawn 0/720, mean bin−radial offset -0.000°, mean |offset| 0.121°
+REF cut 1 nearest-centre (720 bins): radials never drawn 0/720, mean bin−radial offset -0.000°, mean |offset| 0.003°
+VEL cut 2 app azIndex (3600 bins): radials never drawn 0/720, mean bin−radial offset +0.017°, mean |offset| 0.128°
+VEL cut 2 nearest-centre (720 bins): radials never drawn 0/720, mean bin−radial offset +0.045°, mean |offset| 0.045°
+
+===== decode =====
+bytes 5945558 records 55 cuts 12 decode 592 ms VCP 35 icao KTLX lat 35.3333625793457 lon -97.27776336669922 h 370 complete true
+  cut 1 el 0.48 radials 720 complete true moms [REF, RHO, ZDR] nyq 8.3 azRes 1 REF(1832g 2125/250m 8b s2.0 o66.0) ZDR(1192g 2125/250m 16b s32.0 o418.0) RHO(1192g 2125/250m 8b s300.0 o-60.5)
+  cut 2 el 0.48 radials 720 complete true moms [REF, SW, VEL] nyq 23.8 azRes 1 REF(1192g 2125/250m 8b s2.0 o66.0) VEL(1192g 2125/250m 8b s2.0 o129.0) SW(1192g 2125/250m 8b s2.0 o129.0)
+  cut 3 el 0.92 radials 720 complete true moms [REF, RHO, ZDR] nyq 8.3 azRes 1 REF(1832g 2125/250m 8b s2.0 o66.0) ZDR(1192g 2125/250m 16b s32.0 o418.0) RHO(1192g 2125/250m 8b s300.0 o-60.5)
+  cut 4 el 0.92 radials 720 complete true moms [REF, SW, VEL] nyq 23.8 azRes 1 REF(1192g 2125/250m 8b s2.0 o66.0) VEL(1192g 2125/250m 8b s2.0 o129.0) SW(1192g 2125/250m 8b s2.0 o129.0)
+  cut 5 el 1.32 radials 720 complete true moms [REF, RHO, ZDR] nyq 9.0 azRes 1 REF(1712g 2125/250m 8b s2.0 o66.0) ZDR(1192g 2125/250m 16b s32.0 o418.0) RHO(1192g 2125/250m 8b s300.0 o-60.5)
+  cut 6 el 1.32 radials 720 complete true moms [REF, SW, VEL] nyq 23.8 azRes 1 REF(1192g 2125/250m 8b s2.0 o66.0) VEL(1192g 2125/250m 8b s2.0 o129.0) SW(1192g 2125/250m 8b s2.0 o129.0)
+  cut 7 el 1.86 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(1536g 2125/250m 8b s2.0 o66.0) VEL(1192g 2125/250m 8b s2.0 o129.0) SW(1192g 2125/250m 8b s2.0 o129.0) ZDR(1192g 2125/250m 16b s32.0 o418.0) RHO(1192g 2125/250m 8b s300.0 o-60.5)
+  cut 8 el 2.43 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(1336g 2125/250m 8b s2.0 o66.0) VEL(1192g 2125/250m 8b s2.0 o129.0) SW(1192g 2125/250m 8b s2.0 o129.0) ZDR(1192g 2125/250m 16b s32.0 o418.0) RHO(1192g 2125/250m 8b s300.0 o-60.5)
+  cut 9 el 3.09 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(1168g 2125/250m 8b s2.0 o66.0) VEL(1172g 2125/250m 8b s2.0 o129.0) SW(1172g 2125/250m 8b s2.0 o129.0) ZDR(1172g 2125/250m 16b s32.0 o418.0) RHO(1172g 2125/250m 8b s300.0 o-60.5)
+  cut 10 el 4.03 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(984g 2125/250m 8b s2.0 o66.0) VEL(984g 2125/250m 8b s2.0 o129.0) SW(984g 2125/250m 8b s2.0 o129.0) ZDR(984g 2125/250m 16b s32.0 o418.0) RHO(984g 2125/250m 8b s300.0 o-60.5)
+  cut 11 el 5.14 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(820g 2125/250m 8b s2.0 o66.0) VEL(820g 2125/250m 8b s2.0 o129.0) SW(820g 2125/250m 8b s2.0 o129.0) ZDR(820g 2125/250m 16b s32.0 o418.0) RHO(820g 2125/250m 8b s300.0 o-60.5)
+  cut 12 el 6.37 radials 360 complete true moms [REF, RHO, SW, VEL, ZDR] nyq 23.8 azRes 2 REF(680g 2125/250m 8b s2.0 o66.0) VEL(680g 2125/250m 8b s2.0 o129.0) SW(680g 2125/250m 8b s2.0 o129.0) ZDR(680g 2125/250m 16b s32.0 o418.0) RHO(680g 2125/250m 8b s300.0 o-60.5)
+
+===== incremental =====
+step 997: radials whole 6480 vs pieces 6480  OK
+step 65536: radials whole 6480 vs pieces 6480  OK
+step 1500000: radials whole 6480 vs pieces 6480  OK
+
+===== corrupt =====
+corrupted record 5 → no exception; records decoded before failure 54; radials 6360
+bogus length at record 5 → records 55, radials 6480 (whole file has 6480), no error raised
+
+===== geometry =====
+ground km | true lat of beam centre | app-drawn lat (centre of painted pixels) | N-S offset km
+50.0: nothing drawn
+100.0: nothing drawn
+150.0: nothing drawn
+230.0: nothing drawn
+300.0: nothing drawn
+400.0: nothing drawn
+
+===== azindex =====
+bins without radial 0; radial azimuths start [0.24719238, 0.7498169, 1.2579346, 1.7550659]; radials owning 0/1/2 bins: 0/0/0
+mean (bin centre − radial az) = -0.000° over 3600 bins
+
+===== dealias =====
+Vn 27.8 m/s; env 15 m/s from 200°; Rankine vortex at az 270°, 45 km (El Reno-like geometry from KTLX)
+vt 20 m/s (ΔV  78 kt) noise  0%: APP correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/798), gates inflated by >Vn: 0 [260 ms]
+                                  L1  correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/798), gates inflated by >Vn: 0
+vt 20 m/s (ΔV  78 kt) noise  5%: APP correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/769), gates inflated by >Vn: 0 [282 ms]
+                                  L1  correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/769), gates inflated by >Vn: 0
+vt 35 m/s (ΔV 136 kt) noise  0%: APP correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/798), gates inflated by >Vn: 0 [267 ms]
+                                  L1  correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/798), gates inflated by >Vn: 0
+vt 35 m/s (ΔV 136 kt) noise  5%: APP correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/769), gates inflated by >Vn: 0 [267 ms]
+                                  L1  correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/769), gates inflated by >Vn: 0
+vt 50 m/s (ΔV 194 kt) noise  0%: APP correct 100.00%, wrong gates 12 (within 5 km of vortex: 12/798), gates inflated by >Vn: 0 [292 ms]
+                                  L1  correct 100.00%, wrong gates 12 (within 5 km of vortex: 12/798), gates inflated by >Vn: 0
+vt 50 m/s (ΔV 194 kt) noise  5%: APP correct 100.00%, wrong gates 12 (within 5 km of vortex: 12/769), gates inflated by >Vn: 0 [290 ms]
+                                  L1  correct 100.00%, wrong gates 12 (within 5 km of vortex: 12/769), gates inflated by >Vn: 0
+vt 65 m/s (ΔV 253 kt) noise  0%: APP correct 100.00%, wrong gates 22 (within 5 km of vortex: 22/798), gates inflated by >Vn: 0 [271 ms]
+                                  L1  correct 100.00%, wrong gates 22 (within 5 km of vortex: 22/798), gates inflated by >Vn: 0
+vt 65 m/s (ΔV 253 kt) noise  5%: APP correct 100.00%, wrong gates 22 (within 5 km of vortex: 22/769), gates inflated by >Vn: 0 [295 ms]
+                                  L1  correct 100.00%, wrong gates 22 (within 5 km of vortex: 22/769), gates inflated by >Vn: 0
+vt 80 m/s (ΔV 311 kt) noise  0%: APP correct 100.00%, wrong gates 28 (within 5 km of vortex: 28/798), gates inflated by >Vn: 0 [272 ms]
+                                  L1  correct 100.00%, wrong gates 28 (within 5 km of vortex: 28/798), gates inflated by >Vn: 0
+vt 80 m/s (ΔV 311 kt) noise  5%: APP correct 100.00%, wrong gates 28 (within 5 km of vortex: 28/769), gates inflated by >Vn: 0 [269 ms]
+                                  L1  correct 100.00%, wrong gates 28 (within 5 km of vortex: 28/769), gates inflated by >Vn: 0
+vortex az 5.0 r 30.0 vt 50: APP correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/1173), gates inflated by >Vn: 0
+                          L1  correct 100.00%, wrong gates 0 (within 5 km of vortex: 0/1173), gates inflated by >Vn: 0
+vortex az 120.0 r 140.0 vt 50: APP correct 100.00%, wrong gates 14 (within 5 km of vortex: 14/246), gates inflated by >Vn: 0
+                          L1  correct 100.00%, wrong gates 14 (within 5 km of vortex: 14/246), gates inflated by >Vn: 0
+
+===== live =====
+KTLX 2026-11-01 19:34Z 0.5° VEL: Vn 23.8 m/s, 242766 valid gates, max |raw| 24.0
+radial jumps > Vn: raw 267, app 150, L1 150; gates |v|>2Vn: app 0, L1 0; app dealias 128 ms (JVM)
+render 9 tiles single-thread 210 ms; 5107204 px = 20.4 MB ARGB per full frame
+half-res frame 6.5 MB; 10-frame loop ≈ 79 MB of bitmaps
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

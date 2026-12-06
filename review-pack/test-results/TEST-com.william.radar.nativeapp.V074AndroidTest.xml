@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V074AndroidTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:39:36.061Z" hostname="grok-bot-vm-414098929" time="2.939">
+  <properties/>
+  <testcase name="headerWhileLoading320Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.119"/>
+  <testcase name="headerWhileLoading448Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.11"/>
+  <testcase name="headerWhileLoading448Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.108"/>
+  <testcase name="windCardIsOneLineOnThePixel" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.081"/>
+  <testcase name="windLineNeverOverlapsOrTruncates360Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.231"/>
+  <testcase name="windLineNeverOverlapsOrTruncates360Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.204"/>
+  <testcase name="moonTab360Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.105"/>
+  <testcase name="archivePoolReleasedOnLevelTwoOffAndDestroy" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.048"/>
+  <testcase name="archiveFrameDecodedOnceAndOffTheMainThread" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.04"/>
+  <testcase name="tracksMenuDoesNotReopenAfterTheLoop" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.314"/>
+  <testcase name="headerAgeBothStates360Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.135"/>
+  <testcase name="headerAgeBothStates360Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.14"/>
+  <testcase name="windLineNeverOverlapsOrTruncates320Font20" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.189"/>
+  <testcase name="windLineNeverOverlapsOrTruncates448Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.196"/>
+  <testcase name="windLineNeverOverlapsOrTruncates448Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.198"/>
+  <testcase name="moonTab448Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.092"/>
+  <testcase name="headerWhileLoading360Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.088"/>
+  <testcase name="headerWhileLoading360Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.084"/>
+  <testcase name="archiveFramesStreamThroughOneSlot" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.039"/>
+  <testcase name="headerAgeBothStates448Font10" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.14"/>
+  <testcase name="headerAgeBothStates448Font13" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.168"/>
+  <testcase name="archiveFrameTapReadout" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.072"/>
+  <testcase name="noBlankAtTheArchiveToDetailStep" classname="com.william.radar.nativeapp.V074AndroidTest" time="0.032"/>
+  <system-out><![CDATA[V074 wind card 360 dp ×1.0: 49.0 dp; slider 348.0 dp
+V074 wind card 360 dp ×1.3: 73.333336 dp; slider 348.0 dp
+V074 moon tab 360 dp ×1.3: 222.66667 dp (sun tab 216.66667 dp)
+V074 wind card 320 dp ×2.0: 124.0 dp; slider 308.0 dp
+V074 wind card 448 dp ×1.0: 49.0 dp; slider 436.0 dp
+V074 wind card 448 dp ×1.3: 53.666668 dp; slider 436.0 dp
+V074 moon tab 448 dp ×1.0: 170.0 dp (sun tab 179.33333 dp)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

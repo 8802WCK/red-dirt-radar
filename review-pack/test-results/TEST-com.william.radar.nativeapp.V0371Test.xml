@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.william.radar.nativeapp.V0371Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T19:32:27.266Z" hostname="grok-bot-vm-414098929" time="33.422">
+  <properties/>
+  <testcase name="tokcVelSrvSwStillHaveFramesUnderLongDefault" classname="com.william.radar.nativeapp.V0371Test" time="13.205"/>
+  <testcase name="eveningL2LiveReplayLongMode" classname="com.william.radar.nativeapp.V0371Test" time="11.19"/>
+  <testcase name="filteredLoopGetsTenFramesWithoutSpuriousHoles" classname="com.william.radar.nativeapp.V0371Test" time="4.6"/>
+  <testcase name="versionIs0371" classname="com.william.radar.nativeapp.V0371Test" time="0.001"/>
+  <testcase name="longModeNewestCanBeShortRange" classname="com.william.radar.nativeapp.V0371Test" time="4.424"/>
+  <testcase name="holdBoundedAndNextOnlyPreloadCanFailOldBound" classname="com.william.radar.nativeapp.V0371Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
